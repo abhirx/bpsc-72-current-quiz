@@ -1,9 +1,15 @@
-const CACHE_NAME = 'bpsc72-quiz-hub-v2';
+const CACHE_NAME = 'bpsc72-quiz-hub-v3';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './data/ch18_union_budget.js'
+  './data/ch16_volcanoes.js',
+  './data/ch17_nfhs6.js',
+  './data/ch18_union_budget.js',
+  './data/ch19_govt_targets.js',
+  './data/ch20_economic_survey.js',
+  './data/ch35_36_indices_reports.js',
+  './data/ch37_days_themes.js'
 ];
 
 self.addEventListener('install', (e) => {
