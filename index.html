@@ -14,20 +14,62 @@
     :root {
       --bg: #f8fafc;
       --card: #ffffff;
+      --card-sub: #f8fafc;
+      --pill-bg: #f1f5f9;
       --border: #e2e8f0;
+      --border-soft: #f1f5f9;
       --text: #0f172a;
+      --text-2: #334155;
       --muted: #64748b;
       --indigo: #4f46e5;
       --indigo-soft: #eef2ff;
+      --indigo-text: #3730a3;
       --green: #059669;
       --green-soft: #ecfdf5;
       --green-border: #6ee7b7;
+      --green-text: #065f46;
       --red: #e11d48;
       --red-soft: #fff1f2;
       --red-border: #fda4af;
+      --red-text: #9f1239;
       --amber: #d97706;
       --amber-soft: #fffbeb;
       --amber-border: #fcd34d;
+      --amber-text: #92400e;
+      --sky-soft: #e0f2fe;
+      --sky-text: #075985;
+      --dark-btn: #0f172a;
+      --dark-btn-text: #ffffff;
+    }
+    html.dark {
+      --bg: #0b1120;
+      --card: #131c31;
+      --card-sub: #0f172a;
+      --pill-bg: #1e293b;
+      --border: #26334d;
+      --border-soft: #1e293b;
+      --text: #f1f5f9;
+      --text-2: #cbd5e1;
+      --muted: #94a3b8;
+      --indigo: #6366f1;
+      --indigo-soft: #1e1b4b;
+      --indigo-text: #c7d2fe;
+      --green: #10b981;
+      --green-soft: #064e3b;
+      --green-border: #059669;
+      --green-text: #a7f3d0;
+      --red: #f43f5e;
+      --red-soft: #4c0519;
+      --red-border: #be123c;
+      --red-text: #fecdd3;
+      --amber: #f59e0b;
+      --amber-soft: #451a03;
+      --amber-border: #b45309;
+      --amber-text: #fde68a;
+      --sky-soft: #0c4a6e;
+      --sky-text: #bae6fd;
+      --dark-btn: #e2e8f0;
+      --dark-btn-text: #0f172a;
     }
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -35,16 +77,17 @@
       color: var(--text);
       line-height: 1.5;
       -webkit-tap-highlight-color: transparent;
-      padding-bottom: 36px;
+      padding-bottom: 40px;
+      transition: background 0.18s, color 0.18s;
     }
-    .container { max-width: 820px; margin: 0 auto; padding: 12px; }
+    .container { max-width: 840px; margin: 0 auto; padding: 12px; }
     @media (min-width: 640px) { .container { padding: 20px; } }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 16px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
       margin-bottom: 12px;
     }
     .topbar {
@@ -65,96 +108,107 @@
       display: inline-flex; align-items: center; padding: 2px 9px;
       border-radius: 999px; font-size: 11px; font-weight: 700;
     }
-    .b-indigo { background: var(--indigo-soft); color: #3730a3; }
-    .b-slate { background: #f1f5f9; color: #475569; font-weight: 600; }
-    .b-amber { background: #fef3c7; color: #92400e; }
-    .b-red { background: #ffe4e6; color: #9f1239; }
-    .b-green { background: #d1fae5; color: #065f46; }
-    .b-sky { background: #e0f2fe; color: #075985; }
+    .b-indigo { background: var(--indigo-soft); color: var(--indigo-text); }
+    .b-slate { background: var(--pill-bg); color: var(--text-2); font-weight: 600; }
+    .b-amber { background: var(--amber-soft); color: var(--amber-text); }
+    .b-red { background: var(--red-soft); color: var(--red-text); }
+    .b-green { background: var(--green-soft); color: var(--green-text); }
+    .b-sky { background: var(--sky-soft); color: var(--sky-text); }
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-      border: 1px solid var(--border); background: #fff; color: #334155;
-      padding: 8px 13px; border-radius: 10px; font-size: 12.5px; font-weight: 600;
+      border: 1px solid var(--border); background: var(--card); color: var(--text-2);
+      padding: 8px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 600;
       cursor: pointer; touch-action: manipulation; transition: all 0.12s;
     }
     .btn:active:not(:disabled) { transform: scale(0.98); }
     .btn:disabled { opacity: 0.4; cursor: not-allowed; }
     .btn-primary { background: var(--indigo); border-color: var(--indigo); color: #fff; }
-    .btn-dark { background: #0f172a; border-color: #0f172a; color: #fff; }
+    .btn-dark { background: var(--dark-btn); border-color: var(--dark-btn); color: var(--dark-btn-text); }
     .btn-red { background: var(--red); border-color: var(--red); color: #fff; }
-    .btn-amber-on { background: var(--amber-soft); border-color: var(--amber-border); color: #78350f; }
+    .btn-green { background: var(--green); border-color: var(--green); color: #fff; }
+    .btn-amber-on { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber-text); }
+    .btn-indigo-on { background: var(--indigo-soft); border-color: var(--indigo); color: var(--indigo-text); }
     .seg-group {
-      display: inline-flex; background: #f1f5f9; padding: 3px;
+      display: inline-flex; background: var(--pill-bg); padding: 3px;
       border-radius: 10px; border: 1px solid var(--border);
     }
     .seg-btn {
       border: 0; background: transparent; padding: 6px 11px; border-radius: 7px;
-      font-size: 12px; font-weight: 600; color: #475569; cursor: pointer;
+      font-size: 12px; font-weight: 600; color: var(--muted); cursor: pointer;
     }
-    .seg-btn.active { background: #fff; color: var(--indigo); box-shadow: 0 1px 2px rgba(0,0,0,0.06); }
+    .seg-btn.active { background: var(--card); color: var(--indigo); box-shadow: 0 1px 2px rgba(0,0,0,0.08); }
     .stats-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
     @media (min-width: 560px) { .stats-grid { grid-template-columns: repeat(4, 1fr); } }
-    .stat-box { border-radius: 12px; padding: 10px 12px; border: 1px solid var(--border); background: #f8fafc; }
-    .stat-box.green { background: var(--green-soft); border-color: #d1fae5; color: #065f46; }
-    .stat-box.red { background: var(--red-soft); border-color: #ffe4e6; color: #9f1239; }
-    .stat-box.indigo { background: var(--indigo-soft); border-color: #e0e7ff; color: #3730a3; }
-    .stat-box.amber { background: var(--amber-soft); border-color: #fde68a; color: #92400e; }
+    .stat-box { border-radius: 12px; padding: 10px 12px; border: 1px solid var(--border); background: var(--card-sub); }
+    .stat-box.green { background: var(--green-soft); border-color: var(--green-border); color: var(--green-text); }
+    .stat-box.red { background: var(--red-soft); border-color: var(--red-border); color: var(--red-text); }
+    .stat-box.indigo { background: var(--indigo-soft); border-color: var(--indigo); color: var(--indigo-text); }
+    .stat-box.amber { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber-text); }
     .stat-label { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.85; }
-    .stat-val { font-size: 19px; font-weight: 800; margin-top: 2px; }
+    .stat-val { font-size: 18px; font-weight: 800; margin-top: 2px; }
     .action-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 14px; }
-    @media (min-width: 600px) { .action-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media (min-width: 600px) { .action-grid { grid-template-columns: repeat(2, 1fr); } }
     .action-tile {
-      text-align: left; background: #fff; border: 1px solid var(--border); border-radius: 14px;
-      padding: 14px; cursor: pointer; transition: border-color 0.12s, transform 0.12s;
+      text-align: left; background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px; cursor: pointer; transition: border-color 0.12s, transform 0.12s; color: var(--text);
     }
     .action-tile:hover { border-color: var(--indigo); }
     .action-tile:active { transform: scale(0.99); }
-    .tile-title { font-size: 14px; font-weight: 800; color: var(--text); margin-bottom: 3px; }
+    .tile-title { font-size: 14px; font-weight: 800; margin-bottom: 3px; }
     .tile-desc { font-size: 12px; color: var(--muted); }
     .ch-card {
-      background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 15px;
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 15px;
       margin-bottom: 10px;
     }
     .ch-title { font-size: 16px; font-weight: 800; margin: 4px 0 2px; }
     .ch-sub { font-size: 12.5px; color: var(--muted); margin-bottom: 10px; }
-    .prog-track { width: 100%; height: 7px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin-bottom: 12px; }
+    .prog-track { width: 100%; height: 7px; background: var(--pill-bg); border-radius: 999px; overflow: hidden; margin-bottom: 12px; }
     .prog-fill { height: 100%; background: var(--indigo); border-radius: 999px; transition: width 0.2s; }
     .cat-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
     .cat-pill {
       border: 0; padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 600;
-      background: #f1f5f9; color: #475569; cursor: pointer;
+      background: var(--pill-bg); color: var(--text-2); cursor: pointer;
     }
     .cat-pill.active { background: var(--indigo); color: #fff; }
     .palette-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: 8px; }
     @media (min-width: 560px) { .palette-grid { grid-template-columns: repeat(10, 1fr); } }
     .pal-btn {
       position: relative; padding: 8px 0; border-radius: 8px; border: 1px solid var(--border);
-      background: #f1f5f9; color: #334155; font-size: 12px; font-weight: 700; cursor: pointer;
+      background: var(--pill-bg); color: var(--text-2); font-size: 12px; font-weight: 700; cursor: pointer;
     }
-    .pal-btn.correct { background: #d1fae5; border-color: #6ee7b7; color: #065f46; }
-    .pal-btn.wrong { background: #ffe4e6; border-color: #fda4af; color: #9f1239; }
-    .pal-btn.answered { background: #e0e7ff; border-color: #a5b4fc; color: #3730a3; }
+    .pal-btn.correct { background: var(--green-soft); border-color: var(--green-border); color: var(--green-text); }
+    .pal-btn.wrong { background: var(--red-soft); border-color: var(--red-border); color: var(--red-text); }
+    .pal-btn.answered { background: var(--indigo-soft); border-color: var(--indigo); color: var(--indigo-text); }
     .pal-btn.current { outline: 2px solid var(--indigo); outline-offset: 1px; }
     .pal-flag {
       position: absolute; top: -3px; right: -3px; width: 9px; height: 9px;
-      border-radius: 50%; background: #f59e0b; border: 1.5px solid #fff;
+      border-radius: 50%; background: #f59e0b; border: 1.5px solid var(--card);
     }
-    .q-text { font-size: 15.5px; font-weight: 700; color: var(--text); line-height: 1.55; margin: 12px 0 14px; white-space: pre-line; }
+    .q-text { font-size: 15.5px; font-weight: 700; color: var(--text); line-height: 1.55; margin: 12px 0 12px; white-space: pre-line; }
+    .conf-bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 8px 10px; border-radius: 10px; background: var(--card-sub); border: 1px solid var(--border);
+      margin-bottom: 12px; font-size: 12px;
+    }
+    .blind-gate {
+      text-align: center; padding: 26px 16px; border: 2px dashed var(--border); border-radius: 14px;
+      background: var(--card-sub); margin: 8px 0;
+    }
     .options { display: flex; flex-direction: column; gap: 10px; }
     .opt-btn {
       width: 100%; text-align: left; display: flex; align-items: flex-start; gap: 10px;
       padding: 13px 12px; border-radius: 12px; border: 2px solid var(--border);
-      background: #fff; color: #1e293b; font-size: 14px; line-height: 1.4; cursor: pointer;
+      background: var(--card); color: var(--text); font-size: 14px; line-height: 1.4; cursor: pointer;
       touch-action: manipulation;
     }
-    .opt-btn:hover:not(:disabled) { border-color: #a5b4fc; background: #fafbff; }
-    .opt-btn.selected { border-color: var(--indigo); background: var(--indigo-soft); color: #1e1b4b; font-weight: 600; }
-    .opt-btn.correct { border-color: var(--green); background: var(--green-soft); color: #064e3b; font-weight: 600; }
-    .opt-btn.wrong { border-color: var(--red); background: var(--red-soft); color: #881337; }
-    .opt-btn.dim { opacity: 0.65; background: #f8fafc; }
+    .opt-btn:hover:not(:disabled) { border-color: var(--indigo); }
+    .opt-btn.selected { border-color: var(--indigo); background: var(--indigo-soft); color: var(--indigo-text); font-weight: 600; }
+    .opt-btn.correct { border-color: var(--green); background: var(--green-soft); color: var(--green-text); font-weight: 600; }
+    .opt-btn.wrong { border-color: var(--red); background: var(--red-soft); color: var(--red-text); }
+    .opt-btn.dim { opacity: 0.6; background: var(--card-sub); }
     .opt-letter {
-      width: 26px; height: 26px; border-radius: 7px; border: 1px solid #cbd5e1;
-      background: #f1f5f9; color: #334155; display: inline-flex; align-items: center;
+      width: 26px; height: 26px; border-radius: 7px; border: 1px solid var(--border);
+      background: var(--pill-bg); color: var(--text-2); display: inline-flex; align-items: center;
       justify-content: center; font-size: 12px; font-weight: 800; flex-shrink: 0; margin-top: 1px;
     }
     .opt-btn.selected .opt-letter { background: var(--indigo); border-color: var(--indigo); color: #fff; }
@@ -164,43 +218,53 @@
     .feedback { margin-top: 16px; border-radius: 12px; border: 1px solid var(--border); padding: 14px; }
     .feedback.right { background: var(--green-soft); border-color: var(--green-border); }
     .feedback.wrong { background: var(--red-soft); border-color: var(--red-border); }
-    .feedback.skip { background: #f8fafc; border-color: var(--border); }
+    .feedback.skip { background: var(--card-sub); border-color: var(--border); }
     .fb-pill { font-size: 11px; font-weight: 800; text-transform: uppercase; padding: 2px 8px; border-radius: 6px; color: #fff; }
     .fb-pill.right { background: var(--green); }
     .fb-pill.wrong { background: var(--red); }
     .fb-pill.skip { background: #64748b; }
     .fb-hook {
-      margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(15,23,42,0.08);
-      font-size: 13px; color: #78350f; font-weight: 600;
+      margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(128,128,128,0.18);
+      font-size: 13px; color: var(--amber-text); font-weight: 600;
     }
     .nav-footer {
       display: flex; justify-content: space-between; align-items: center; gap: 10px;
-      margin-top: 18px; padding-top: 14px; border-top: 1px solid #f1f5f9;
+      margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border-soft);
+    }
+    .cutoff-wrap {
+      position: relative; width: 100%; height: 14px; background: var(--pill-bg);
+      border-radius: 999px; overflow: visible; margin: 10px 0 6px;
+    }
+    .cutoff-fill { height: 100%; border-radius: 999px; transition: width 0.3s; }
+    .cutoff-marker {
+      position: absolute; top: -4px; bottom: -4px; width: 3px; background: var(--amber);
+      border-radius: 2px;
     }
     .hook-card {
       border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
-      background: #fff; margin-bottom: 8px;
+      background: var(--card); margin-bottom: 8px;
     }
     .hook-box {
-      background: var(--amber-soft); border: 1px solid #fde68a; border-radius: 8px;
-      padding: 7px 10px; font-size: 12.5px; color: #78350f; margin-top: 6px; font-weight: 600;
+      background: var(--amber-soft); border: 1px solid var(--amber-border); border-radius: 8px;
+      padding: 7px 10px; font-size: 12.5px; color: var(--amber-text); margin-top: 6px; font-weight: 600;
     }
     .search-input {
       width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
-      font-size: 14px; margin-bottom: 12px; outline: none;
+      background: var(--card-sub); color: var(--text); font-size: 14px; margin-bottom: 12px; outline: none;
     }
     .search-input:focus { border-color: var(--indigo); }
     .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
     .dot-amber { background: #f59e0b; }
-    .dot-slate { background: #cbd5e1; }
-    .modal-backdrop { position: fixed; inset: 0; background: rgba(15,23,42,0.45); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 90; }
-    .modal-box { background: #fff; border-radius: 16px; max-width: 440px; width: 100%; padding: 18px; box-shadow: 0 12px 32px rgba(15,23,42,0.2); }
-    .sync-textarea { width: 100%; height: 84px; border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; font-family: ui-monospace, monospace; font-size: 11.5px; resize: none; margin: 8px 0; }
+    .dot-slate { background: #94a3b8; }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(15,23,42,0.55); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 90; }
+    .modal-box { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 16px; max-width: 460px; width: 100%; padding: 18px; box-shadow: 0 12px 32px rgba(0,0,0,0.3); max-height: 90vh; overflow-y: auto; }
+    .sync-textarea { width: 100%; height: 84px; border: 1px solid var(--border); background: var(--card-sub); color: var(--text); border-radius: 10px; padding: 8px 10px; font-family: ui-monospace, monospace; font-size: 11.5px; resize: none; margin: 8px 0; }
+    .chk-row { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid var(--border); border-radius: 10px; margin-bottom: 6px; cursor: pointer; font-size: 13px; }
     .hidden { display: none !important; }
     .toast {
       position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
       background: #0f172a; color: #fff; font-size: 12px; font-weight: 600;
-      padding: 10px 16px; border-radius: 999px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); z-index: 99;
+      padding: 10px 16px; border-radius: 999px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); z-index: 99;
       white-space: nowrap;
     }
   </style>
@@ -213,13 +277,14 @@
         <div class="brand-icon">72</div>
         <div>
           <div class="brand-title">BPSC 72nd Current Affairs</div>
-          <div class="brand-sub">Edu Teria डेढ़ वार्षिकी 2026 · Personal Drill Hub</div>
+          <div class="brand-sub">Edu Teria डेढ़ वार्षिकी 2026 · SRS &amp; Exam Hub</div>
         </div>
       </div>
       <div class="row">
-        <button id="btn-nav-home" type="button" class="btn hidden">← All Chapters</button>
-        <button id="btn-nav-hooks" type="button" class="btn">Memory Hooks</button>
-        <button id="btn-nav-backup" type="button" class="btn">Backup / Sync</button>
+        <button id="btn-nav-home" type="button" class="btn hidden">← Hub</button>
+        <button id="btn-nav-hooks" type="button" class="btn">Hooks</button>
+        <button id="btn-nav-backup" type="button" class="btn">Backup</button>
+        <button id="btn-theme" type="button" class="btn" title="Toggle Dark Mode">🌙</button>
       </div>
     </div>
 
@@ -229,28 +294,32 @@
         <div class="stats-grid">
           <div class="stat-box indigo"><div class="stat-label">Total Bank</div><div id="home-total" class="stat-val">0</div></div>
           <div class="stat-box green"><div class="stat-label">Mastered</div><div id="home-mastered" class="stat-val">0</div></div>
-          <div class="stat-box red"><div class="stat-label">Mistake Bank</div><div id="home-mistakes" class="stat-val">0</div></div>
-          <div class="stat-box amber"><div class="stat-label">Accuracy</div><div id="home-accuracy" class="stat-val">0%</div></div>
+          <div class="stat-box amber"><div class="stat-label">Due Today (SRS)</div><div id="home-due" class="stat-val">0</div></div>
+          <div class="stat-box red"><div class="stat-label">Mistakes / 50-50</div><div id="home-mistakes" class="stat-val">0</div></div>
         </div>
       </div>
 
-      <!-- Quick Study Actions -->
+      <!-- High-Impact Study Actions -->
       <div class="action-grid">
+        <button id="tile-srs" type="button" class="action-tile">
+          <div class="tile-title">📅 Spaced Revision Queue (1d→3d→7d)</div>
+          <div id="tile-srs-desc" class="tile-desc">Drill questions due today + lucky 50-50 guesses before you forget them.</div>
+        </button>
+        <button id="tile-daily" type="button" class="action-tile">
+          <div class="tile-title">🤝 Today's Shared 20-Q Challenge</div>
+          <div id="tile-daily-desc" class="tile-desc">Same date-locked 20 questions for you &amp; your friend to compare scores.</div>
+        </button>
+        <button id="tile-custom" type="button" class="action-tile">
+          <div class="tile-title">🎛️ Custom Mock Builder</div>
+          <div class="tile-desc">Pick exact chapters, question count, Exam/Practice mode &amp; −1/3 marking.</div>
+        </button>
         <button id="tile-mistakes" type="button" class="action-tile">
-          <div class="tile-title">🎯 Drill Mistake &amp; Flagged Bank</div>
-          <div id="tile-mistakes-desc" class="tile-desc">Re-test every wrong or flagged question across all chapters.</div>
-        </button>
-        <button id="tile-mixed" type="button" class="action-tile">
-          <div class="tile-title">⚡ Mixed BPSC Exam Mock</div>
-          <div class="tile-desc">Random shuffled mock across all chapters with −1/3 negative marking.</div>
-        </button>
-        <button id="tile-hooks" type="button" class="action-tile">
-          <div class="tile-title">🧠 Last-Week Memory Hooks</div>
-          <div class="tile-desc">Searchable rapid-revision sheet of every shortcut &amp; trap.</div>
+          <div class="tile-title">🎯 Mistake, Guess &amp; Flagged Bank</div>
+          <div id="tile-mistakes-desc" class="tile-desc">Re-drill every missed, flagged, or 50-50 guessed question across chapters.</div>
         </button>
       </div>
 
-      <h2 style="font-size:15px;font-weight:800;margin:4px 0 10px;color:#334155;">Edu Teria Chapters</h2>
+      <h2 style="font-size:15px;font-weight:800;margin:4px 0 10px;color:var(--text-2);">Edu Teria Chapters</h2>
       <div id="chapters-list"></div>
     </section>
 
@@ -261,9 +330,10 @@
           <div>
             <div class="badges" style="margin-bottom:4px;">
               <span id="quiz-source-badge" class="badge b-indigo"></span>
-              <span id="quiz-timer-badge" class="badge b-slate hidden">⏱ 00:00</span>
+              <span id="quiz-timer-badge" class="badge b-slate">⏱ 00:00</span>
+              <span id="quiz-qtime-badge" class="badge b-slate">Q: 0s</span>
             </div>
-            <h1 id="quiz-title" style="font-size:17px;font-weight:800;"></h1>
+            <h1 id="quiz-title" style="font-size:16.5px;font-weight:800;"></h1>
           </div>
           <div class="row">
             <div class="seg-group" role="group">
@@ -272,16 +342,16 @@
             </div>
             <button id="btn-neg-toggle" type="button" class="btn btn-amber-on">
               <span id="neg-dot" class="dot dot-amber"></span>
-              <span>−1/3 Neg</span>
+              <span>−1/3</span>
             </button>
           </div>
         </div>
 
-        <div class="stats-grid" style="margin-top:12px;padding-top:12px;border-top:1px solid #f1f5f9;">
-          <div class="stat-box"><div class="stat-label">Progress</div><div id="stat-progress" class="stat-val" style="font-size:16px;">0/0</div></div>
-          <div class="stat-box green"><div class="stat-label">Correct</div><div id="stat-correct" class="stat-val" style="font-size:16px;">0</div></div>
-          <div class="stat-box red"><div class="stat-label">Wrong</div><div id="stat-wrong" class="stat-val" style="font-size:16px;">0</div></div>
-          <div class="stat-box indigo"><div id="stat-score-label" class="stat-label">BPSC Net</div><div id="stat-score" class="stat-val" style="font-size:16px;">0.00</div></div>
+        <div class="stats-grid" style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border-soft);">
+          <div class="stat-box"><div class="stat-label">Progress</div><div id="stat-progress" class="stat-val" style="font-size:15.5px;">0/0</div></div>
+          <div class="stat-box green"><div class="stat-label">Correct</div><div id="stat-correct" class="stat-val" style="font-size:15.5px;">0</div></div>
+          <div class="stat-box red"><div class="stat-label">Wrong</div><div id="stat-wrong" class="stat-val" style="font-size:15.5px;">0</div></div>
+          <div class="stat-box indigo"><div id="stat-score-label" class="stat-label">BPSC Net</div><div id="stat-score" class="stat-val" style="font-size:15.5px;">0.00</div></div>
         </div>
 
         <div id="category-tabs" class="cat-tabs"></div>
@@ -290,8 +360,9 @@
       <div class="between" style="margin-bottom:10px;">
         <div class="row">
           <button id="btn-toggle-palette" type="button" class="btn">Grid</button>
+          <button id="btn-blind-toggle" type="button" class="btn">👁 Hide Options</button>
           <button id="btn-shuffle" type="button" class="btn">Shuffle</button>
-          <button id="btn-reset" type="button" class="btn">Reset Set</button>
+          <button id="btn-reset" type="button" class="btn">Reset</button>
         </div>
         <div class="row">
           <button id="btn-flag" type="button" class="btn">☆ Flag</button>
@@ -300,7 +371,7 @@
       </div>
 
       <div id="palette-panel" class="card hidden">
-        <div style="font-size:12px;font-weight:700;color:#475569;">Tap any question number to jump</div>
+        <div style="font-size:12px;font-weight:700;color:var(--muted);">Tap any question number to jump</div>
         <div id="palette-grid" class="palette-grid"></div>
       </div>
 
@@ -315,14 +386,33 @@
         </div>
 
         <div id="q-text" class="q-text"></div>
+
+        <!-- Confidence Tagging Bar -->
+        <div class="conf-bar">
+          <span style="font-weight:700;color:var(--muted);">Confidence before answering:</span>
+          <div class="seg-group">
+            <button id="btn-conf-sure" type="button" class="seg-btn active">✓ Sure</button>
+            <button id="btn-conf-guess" type="button" class="seg-btn">🎲 50-50 Guess</button>
+          </div>
+        </div>
+
+        <!-- Blind Recall Gate -->
+        <div id="blind-gate" class="blind-gate hidden">
+          <p style="font-size:13.5px;font-weight:700;margin-bottom:10px;">Recall the answer from memory first!</p>
+          <button id="btn-reveal-options" type="button" class="btn btn-primary">Reveal A / B / C / D Options</button>
+        </div>
+
         <div id="options-container" class="options"></div>
 
         <div id="feedback-box" class="feedback hidden">
-          <div class="row" style="margin-bottom:6px;">
-            <span id="feedback-status" class="fb-pill"></span>
-            <span id="feedback-ref" style="font-size:12px;color:#64748b;font-weight:600;"></span>
+          <div class="between" style="margin-bottom:6px;">
+            <div class="row">
+              <span id="feedback-status" class="fb-pill"></span>
+              <span id="feedback-ref" style="font-size:12px;color:var(--muted);font-weight:600;"></span>
+            </div>
+            <span id="feedback-srs" class="badge b-amber"></span>
           </div>
-          <p id="feedback-explanation" style="font-size:13.5px;color:#1e293b;"></p>
+          <p id="feedback-explanation" style="font-size:13.5px;color:var(--text);"></p>
           <div class="fb-hook">Memory Hook: <span id="feedback-hook" style="font-weight:500;"></span></div>
         </div>
 
@@ -333,27 +423,41 @@
       </article>
     </section>
 
-    <!-- VIEW 3: SUMMARY -->
+    <!-- VIEW 3: SUMMARY & ANALYTICS -->
     <section id="view-summary" class="card hidden">
-      <div class="between" style="padding-bottom:12px;border-bottom:1px solid #f1f5f9;">
+      <div class="between" style="padding-bottom:12px;border-bottom:1px solid var(--border-soft);">
         <div>
-          <h2 style="font-size:18px;font-weight:800;">Drill Summary &amp; Weakness Report</h2>
-          <p id="summary-subtitle" style="font-size:12.5px;color:#64748b;margin-top:2px;"></p>
+          <h2 style="font-size:18px;font-weight:800;">Drill Analytics &amp; Risk Report</h2>
+          <p id="summary-subtitle" style="font-size:12.5px;color:var(--muted);margin-top:2px;"></p>
         </div>
         <div class="row">
-          <button id="btn-retry-missed" type="button" class="btn btn-red">Drill Missed &amp; Flagged</button>
-          <button id="btn-back-to-quiz" type="button" class="btn">Review Answers</button>
+          <button id="btn-share-score" type="button" class="btn btn-green">Share Score</button>
+          <button id="btn-retry-missed" type="button" class="btn btn-red">Drill Weak Spots</button>
+          <button id="btn-back-to-quiz" type="button" class="btn">Review</button>
         </div>
       </div>
 
-      <div class="stats-grid" style="margin:14px 0 18px;">
+      <div class="stats-grid" style="margin:14px 0 14px;">
         <div class="stat-box indigo"><div class="stat-label">Net Score</div><div id="sum-net" class="stat-val">0</div></div>
         <div class="stat-box green"><div class="stat-label">Correct</div><div id="sum-correct" class="stat-val">0</div></div>
         <div class="stat-box red"><div class="stat-label">Wrong</div><div id="sum-wrong" class="stat-val">0</div></div>
-        <div class="stat-box"><div class="stat-label">Skipped</div><div id="sum-skipped" class="stat-val">0</div></div>
+        <div class="stat-box amber"><div class="stat-label">Avg Time / Q</div><div id="sum-avgtime" class="stat-val">0s</div></div>
       </div>
 
-      <h3 style="font-size:14px;font-weight:800;margin-bottom:8px;">Missed &amp; Flagged Fact Sheet</h3>
+      <!-- Cutoff Benchmark Bar -->
+      <div class="hook-card" style="margin-bottom:14px;">
+        <div class="between" style="font-size:12.5px;font-weight:700;">
+          <span>BPSC Target Cutoff Benchmark (70%)</span>
+          <span id="cutoff-verdict"></span>
+        </div>
+        <div class="cutoff-wrap">
+          <div id="cutoff-fill" class="cutoff-fill" style="width:0%;background:var(--indigo);"></div>
+          <div class="cutoff-marker" style="left:70%;" title="70% Target Cutoff"></div>
+        </div>
+        <div id="risk-analysis" style="font-size:12px;color:var(--muted);margin-top:8px;"></div>
+      </div>
+
+      <h3 style="font-size:14px;font-weight:800;margin-bottom:8px;">Missed, 50-50 Guessed, Slow (&gt;40s) &amp; Flagged Sheet</h3>
       <div id="missed-list"></div>
     </section>
 
@@ -363,7 +467,7 @@
         <div class="between" style="margin-bottom:10px;">
           <div>
             <h2 style="font-size:17px;font-weight:800;">Last-Week Memory Hooks &amp; Trap Sheet</h2>
-            <p style="font-size:12px;color:#64748b;">Every high-yield shortcut across your loaded Edu Teria chapters</p>
+            <p style="font-size:12px;color:var(--muted);">Searchable rapid-revision sheet across all loaded Edu Teria chapters</p>
           </div>
           <span id="hooks-count" class="badge b-amber">0 hooks</span>
         </div>
@@ -372,6 +476,35 @@
       </div>
     </section>
 
+    <!-- CUSTOM MOCK BUILDER MODAL -->
+    <div id="custom-modal" class="modal-backdrop hidden">
+      <div class="modal-box">
+        <div class="between" style="margin-bottom:10px;">
+          <h3 style="font-size:15px;font-weight:800;">Custom Mock Builder</h3>
+          <button id="btn-close-custom" type="button" class="btn" style="padding:4px 10px;">✕</button>
+        </div>
+        <div style="font-size:12px;font-weight:700;color:var(--muted);margin-bottom:6px;">Select Chapters:</div>
+        <div id="custom-chapters-list" style="margin-bottom:12px;"></div>
+        <div class="between" style="margin-bottom:12px;">
+          <span style="font-size:12.5px;font-weight:700;">Questions:</span>
+          <div class="seg-group" id="custom-count-group">
+            <button type="button" class="seg-btn" data-cnt="10">10</button>
+            <button type="button" class="seg-btn active" data-cnt="20">20</button>
+            <button type="button" class="seg-btn" data-cnt="30">30</button>
+            <button type="button" class="seg-btn" data-cnt="999">All</button>
+          </div>
+        </div>
+        <div class="between" style="margin-bottom:14px;">
+          <span style="font-size:12.5px;font-weight:700;">Mode:</span>
+          <div class="seg-group" id="custom-mode-group">
+            <button type="button" class="seg-btn active" data-mode="exam">Exam (−1/3)</button>
+            <button type="button" class="seg-btn" data-mode="practice">Practice</button>
+          </div>
+        </div>
+        <button id="btn-launch-custom" type="button" class="btn btn-primary" style="width:100%;padding:11px;">Launch Custom Mock</button>
+      </div>
+    </div>
+
     <!-- BACKUP / RESTORE MODAL -->
     <div id="backup-modal" class="modal-backdrop hidden">
       <div class="modal-box">
@@ -379,13 +512,13 @@
           <h3 style="font-size:15px;font-weight:800;">Backup &amp; Restore Progress</h3>
           <button id="btn-close-backup" type="button" class="btn" style="padding:4px 10px;">✕</button>
         </div>
-        <p style="font-size:12px;color:#64748b;">Copy your sync code to WhatsApp Saved Messages or download a tiny backup file so browser cleanup never wipes your scores or Mistake Bank.</p>
+        <p style="font-size:12px;color:var(--muted);">Copy your sync code to WhatsApp Saved Messages or download a backup file so browser cleanup never wipes your SRS schedule, scores, or Mistake Bank.</p>
         <textarea id="sync-code-box" class="sync-textarea" placeholder="Your sync code appears here — or paste a saved code to restore..."></textarea>
         <div class="row" style="margin-bottom:10px;">
           <button id="btn-copy-sync" type="button" class="btn btn-primary">Copy Sync Code</button>
-          <button id="btn-restore-sync" type="button" class="btn">Restore from Code</button>
+          <button id="btn-restore-sync" type="button" class="btn">Restore Code</button>
         </div>
-        <div class="row" style="padding-top:10px;border-top:1px solid #f1f5f9;">
+        <div class="row" style="padding-top:10px;border-top:1px solid var(--border-soft);">
           <button id="btn-download-json" type="button" class="btn">Download .json</button>
           <label class="btn" style="cursor:pointer;">Upload .json<input id="input-upload-json" type="file" accept=".json" class="hidden" /></label>
         </div>
@@ -404,41 +537,63 @@
       ch.questions.map(q => ({ ...q, chapterId: ch.id, chapterTitle: ch.title, chapterNum: ch.chapterNumber, source: ch.source }))
     );
 
-    const STORAGE_KEY = 'bpsc72_hub_state_v1';
+    const STORAGE_KEY = 'bpsc72_hub_state_v2';
+    const SRS_INTERVALS_DAYS = [0, 1, 3, 7, 14]; // Box 0 (missed/guess) -> 1d -> 3d -> 7d -> 14d
+
     let store = {
       answers: {},       // { [qId]: optIdx }
+      confidence: {},    // { [qId]: 'sure' | 'guess' }
+      qTime: {},         // { [qId]: seconds }
+      srs: {},           // { [qId]: { box: 0..4, nextDue: timestampMs } }
       flagged: [],       // [qId]
-      negativeMarking: true
+      negativeMarking: true,
+      darkMode: false
     };
 
     let session = {
-      view: 'home',      // 'home' | 'quiz' | 'summary' | 'hooks'
+      view: 'home',
       title: '',
       sourceLabel: '',
-      mode: 'practice',  // 'practice' | 'exam'
-      chapterObj: null,  // current chapter or null for mixed/mistakes
+      mode: 'practice',
+      chapterObj: null,
       activeCat: 'all',
       qIds: [],
       idx: 0,
       submitted: false,
       paletteOpen: false,
+      blindMode: false,
+      revealedIds: new Set(),
+      pendingConf: 'sure',
       timerSec: 0,
-      timerHandle: null
+      qSec: 0,
+      timerHandle: null,
+      customCount: 20,
+      customMode: 'exam'
     };
 
     function loadStore() {
       try {
-        const raw = localStorage.getItem(STORAGE_KEY);
+        const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('bpsc72_hub_state_v1');
         if (!raw) return;
         const p = JSON.parse(raw);
         if (p.answers && typeof p.answers === 'object') store.answers = p.answers;
+        if (p.confidence && typeof p.confidence === 'object') store.confidence = p.confidence;
+        if (p.qTime && typeof p.qTime === 'object') store.qTime = p.qTime;
+        if (p.srs && typeof p.srs === 'object') store.srs = p.srs;
         if (Array.isArray(p.flagged)) store.flagged = p.flagged;
         if (typeof p.negativeMarking === 'boolean') store.negativeMarking = p.negativeMarking;
+        if (typeof p.darkMode === 'boolean') store.darkMode = p.darkMode;
       } catch (e) {}
+      applyTheme();
     }
 
     function saveStore() {
       try { localStorage.setItem(STORAGE_KEY, JSON.stringify(store)); } catch (e) {}
+    }
+
+    function applyTheme() {
+      document.documentElement.classList.toggle('dark', !!store.darkMode);
+      document.getElementById('btn-theme').textContent = store.darkMode ? '☀️' : '🌙';
     }
 
     function getQ(id) { return ALL_QUESTIONS.find(q => q.id === id); }
@@ -450,7 +605,62 @@
       el.textContent = msg;
       el.classList.remove('hidden');
       clearTimeout(showToast._t);
-      showToast._t = setTimeout(() => el.classList.add('hidden'), 2000);
+      showToast._t = setTimeout(() => el.classList.add('hidden'), 2200);
+    }
+
+    function todayKey() {
+      const d = new Date();
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    }
+
+    function seededShuffle(arr, seedStr) {
+      let h = 2166136261;
+      for (let i = 0; i < seedStr.length; i++) {
+        h ^= seedStr.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      const out = [...arr];
+      for (let i = out.length - 1; i > 0; i--) {
+        h ^= h << 13; h ^= h >>> 17; h ^= h << 5;
+        const j = Math.abs(h) % (i + 1);
+        [out[i], out[j]] = [out[j], out[i]];
+      }
+      return out;
+    }
+
+    function updateSRS(qId, isCorrect, conf) {
+      const prev = store.srs[qId] || { box: 0, nextDue: 0 };
+      let nextBox = 1;
+      if (!isCorrect) {
+        nextBox = 1; // due in 1 day
+      } else if (conf === 'guess') {
+        nextBox = 1; // lucky guess still reviewed tomorrow
+      } else {
+        nextBox = Math.min(4, (prev.box || 0) + 1);
+      }
+      const days = SRS_INTERVALS_DAYS[nextBox] || 1;
+      const nextDue = Date.now() + days * 24 * 60 * 60 * 1000;
+      store.srs[qId] = { box: nextBox, nextDue };
+      return days;
+    }
+
+    function getDueSRSIds() {
+      const now = Date.now();
+      return ALL_QUESTIONS.filter(q => {
+        const s = store.srs[q.id];
+        const a = store.answers[q.id];
+        if (s && s.nextDue <= now) return true;
+        if (a !== undefined && a !== q.answer) return true;
+        if (a !== undefined && store.confidence[q.id] === 'guess') return true;
+        return false;
+      }).map(q => q.id);
+    }
+
+    function getMistakeAndFlaggedIds() {
+      return ALL_QUESTIONS.filter(q => {
+        const a = store.answers[q.id];
+        return (a !== undefined && a !== q.answer) || (a !== undefined && store.confidence[q.id] === 'guess') || isFlagged(q.id);
+      }).map(q => q.id);
     }
 
     function stopTimer() {
@@ -460,37 +670,45 @@
     function startTimer() {
       stopTimer();
       session.timerSec = 0;
-      const badge = document.getElementById('quiz-timer-badge');
-      badge.classList.remove('hidden');
-      badge.textContent = '⏱ 00:00';
+      session.qSec = 0;
+      const totalBadge = document.getElementById('quiz-timer-badge');
+      const qBadge = document.getElementById('quiz-qtime-badge');
+      totalBadge.textContent = '⏱ 00:00';
+      qBadge.textContent = 'Q: 0s';
       session.timerHandle = setInterval(() => {
         if (session.view !== 'quiz' || session.submitted) return;
         session.timerSec++;
+        const q = getSessionQs()[session.idx];
+        const alreadyDone = q && session.mode === 'practice' && store.answers[q.id] !== undefined;
+        if (!alreadyDone) {
+          session.qSec++;
+          if (q) store.qTime[q.id] = (store.qTime[q.id] || 0) + 1;
+        }
         const m = String(Math.floor(session.timerSec / 60)).padStart(2, '0');
         const s = String(session.timerSec % 60).padStart(2, '0');
-        badge.textContent = `⏱ ${m}:${s}`;
+        totalBadge.textContent = `⏱ ${m}:${s}`;
+        qBadge.textContent = `Q: ${session.qSec}s`;
+        qBadge.className = session.qSec >= 40 ? 'badge b-red' : 'badge b-slate';
       }, 1000);
     }
 
     function calcStats(qs) {
-      let attempted = 0, correct = 0, wrong = 0;
+      let attempted = 0, correct = 0, wrong = 0, totalTime = 0, timedCount = 0;
+      let guessRight = 0, guessWrong = 0, sureRight = 0, sureWrong = 0;
       qs.forEach(q => {
         const a = store.answers[q.id];
         if (a !== undefined) {
           attempted++;
-          if (a === q.answer) correct++;
-          else wrong++;
+          const right = a === q.answer;
+          const isGuess = store.confidence[q.id] === 'guess';
+          if (right) { correct++; if (isGuess) guessRight++; else sureRight++; }
+          else { wrong++; if (isGuess) guessWrong++; else sureWrong++; }
         }
+        if (store.qTime[q.id]) { totalTime += store.qTime[q.id]; timedCount++; }
       });
       const net = store.negativeMarking ? (correct - wrong / 3) : correct;
-      return { total: qs.length, attempted, correct, wrong, skipped: qs.length - attempted, net };
-    }
-
-    function getMistakeAndFlaggedIds() {
-      return ALL_QUESTIONS.filter(q => {
-        const a = store.answers[q.id];
-        return (a !== undefined && a !== q.answer) || isFlagged(q.id);
-      }).map(q => q.id);
+      const avgSec = timedCount ? Math.round(totalTime / timedCount) : 0;
+      return { total: qs.length, attempted, correct, wrong, skipped: qs.length - attempted, net, avgSec, guessRight, guessWrong, sureRight, sureWrong };
     }
 
     function setView(v) {
@@ -514,23 +732,30 @@
       session.idx = 0;
       session.submitted = false;
       session.paletteOpen = false;
+      session.revealedIds = new Set();
+      session.pendingConf = 'sure';
       setView('quiz');
-      if (session.mode === 'exam') startTimer();
-      else document.getElementById('quiz-timer-badge').classList.add('hidden');
+      startTimer();
     }
 
     function renderHome() {
       const s = calcStats(ALL_QUESTIONS);
+      const due = getDueSRSIds();
       const mistakes = getMistakeAndFlaggedIds();
-      const acc = s.attempted ? Math.round((s.correct / s.attempted) * 100) : 0;
 
       document.getElementById('home-total').textContent = String(ALL_QUESTIONS.length);
       document.getElementById('home-mastered').textContent = String(s.correct);
+      document.getElementById('home-due').textContent = String(due.length);
       document.getElementById('home-mistakes').textContent = String(mistakes.length);
-      document.getElementById('home-accuracy').textContent = `${acc}%`;
+
+      document.getElementById('tile-srs-desc').textContent = due.length
+        ? `${due.length} question${due.length > 1 ? 's' : ''} due for spaced revision right now.`
+        : 'All caught up! Answer questions below to build your 1d→3d→7d schedule.';
+      document.getElementById('tile-daily-desc').textContent =
+        `Date seed: ${todayKey()} — same 20 questions for you & your friend.`;
       document.getElementById('tile-mistakes-desc').textContent = mistakes.length
-        ? `${mistakes.length} weak or flagged question${mistakes.length > 1 ? 's' : ''} ready to re-drill.`
-        : 'No mistakes logged yet — start any chapter below.';
+        ? `${mistakes.length} wrong, flagged, or 50-50 guessed item${mistakes.length > 1 ? 's' : ''} ready to re-drill.`
+        : 'No weak spots logged yet — start any chapter below.';
 
       const listEl = document.getElementById('chapters-list');
       listEl.innerHTML = '';
@@ -555,18 +780,27 @@
           <div class="ch-sub">${ch.subtitle}</div>
           <div class="prog-track"><div class="prog-fill" style="width:${pctDone}%"></div></div>
           <div class="row">
-            <button type="button" class="btn btn-primary js-practice">Practice Mode</button>
-            <button type="button" class="btn js-exam">BPSC Exam Mode</button>
+            <button type="button" class="btn btn-primary js-practice">Practice</button>
+            <button type="button" class="btn js-exam">BPSC Exam</button>
+            <button type="button" class="btn js-blind">Blind Recall</button>
             <button type="button" class="btn js-hooks">Hooks</button>
           </div>
         `;
         card.querySelector('.js-practice').addEventListener('click', () => {
+          session.blindMode = false;
           launchQuiz({ title: `Ch. ${ch.chapterNumber}: ${ch.title}`, sourceLabel: ch.source, mode: 'practice', chapterObj: ch, qIds: qs.map(q => q.id) });
         });
         card.querySelector('.js-exam').addEventListener('click', () => {
-          qs.forEach(q => delete store.answers[q.id]);
+          session.blindMode = false;
+          qs.forEach(q => { delete store.answers[q.id]; delete store.qTime[q.id]; });
           saveStore();
           launchQuiz({ title: `Ch. ${ch.chapterNumber}: ${ch.title} (Exam)`, sourceLabel: ch.source, mode: 'exam', chapterObj: ch, qIds: qs.map(q => q.id) });
+        });
+        card.querySelector('.js-blind').addEventListener('click', () => {
+          session.blindMode = true;
+          qs.forEach(q => { delete store.answers[q.id]; delete store.qTime[q.id]; });
+          saveStore();
+          launchQuiz({ title: `Ch. ${ch.chapterNumber}: ${ch.title} (Blind Recall)`, sourceLabel: ch.source, mode: 'practice', chapterObj: ch, qIds: qs.map(q => q.id) });
         });
         card.querySelector('.js-hooks').addEventListener('click', () => {
           document.getElementById('hooks-search').value = '';
@@ -584,6 +818,8 @@
       document.getElementById('btn-mode-exam').className = session.mode === 'exam' ? 'seg-btn active' : 'seg-btn';
       document.getElementById('btn-neg-toggle').className = store.negativeMarking ? 'btn btn-amber-on' : 'btn';
       document.getElementById('neg-dot').className = store.negativeMarking ? 'dot dot-amber' : 'dot dot-slate';
+      document.getElementById('btn-blind-toggle').className = session.blindMode ? 'btn btn-indigo-on' : 'btn';
+      document.getElementById('btn-blind-toggle').textContent = session.blindMode ? '👁 Blind ON' : '👁 Hide Options';
 
       const qs = getSessionQs();
       const s = calcStats(qs);
@@ -594,7 +830,6 @@
       document.getElementById('stat-score-label').textContent = store.negativeMarking ? 'BPSC Net (−1/3)' : 'Raw Score';
       document.getElementById('stat-score').textContent = revealStats ? s.net.toFixed(2) : 'Hidden';
 
-      // Category tabs (if inside a chapter)
       const catWrap = document.getElementById('category-tabs');
       catWrap.innerHTML = '';
       if (session.chapterObj && session.chapterObj.categories) {
@@ -609,13 +844,13 @@
             session.activeCat = cat.id;
             session.qIds = (cat.id === 'all' ? session.chapterObj.questions : session.chapterObj.questions.filter(q => q.cat === cat.id)).map(q => q.id);
             session.idx = 0;
+            session.qSec = 0;
             renderQuiz();
           });
           catWrap.appendChild(b);
         });
       }
 
-      // Palette
       const palPanel = document.getElementById('palette-panel');
       palPanel.classList.toggle('hidden', !session.paletteOpen);
       if (session.paletteOpen) {
@@ -638,7 +873,7 @@
             d.className = 'pal-flag';
             btn.appendChild(d);
           }
-          btn.addEventListener('click', () => { session.idx = i; renderQuiz(); });
+          btn.addEventListener('click', () => { session.idx = i; session.qSec = 0; renderQuiz(); });
           grid.appendChild(btn);
         });
       }
@@ -665,31 +900,37 @@
       fBtn.textContent = fl ? '★ Flagged' : '☆ Flag';
       fBtn.className = fl ? 'btn btn-amber-on' : 'btn';
 
+      // Confidence state
+      const activeConf = store.confidence[q.id] || session.pendingConf || 'sure';
+      document.getElementById('btn-conf-sure').className = activeConf === 'sure' ? 'seg-btn active' : 'seg-btn';
+      document.getElementById('btn-conf-guess').className = activeConf === 'guess' ? 'seg-btn active' : 'seg-btn';
+
+      // Blind Recall Gate
+      const hideOpts = session.blindMode && sel === undefined && !session.revealedIds.has(q.id) && !session.submitted;
+      document.getElementById('blind-gate').classList.toggle('hidden', !hideOpts);
       const optsWrap = document.getElementById('options-container');
+      optsWrap.classList.toggle('hidden', hideOpts);
       optsWrap.innerHTML = '';
-      const letters = ['A', 'B', 'C', 'D'];
-      q.options.forEach((opt, i) => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        let cls = 'opt-btn';
-        let mark = '';
-        if (reveal) {
-          if (i === q.answer) { cls += ' correct'; mark = '<span class="opt-mark" style="color:#059669;">✓</span>'; }
-          else if (sel === i) { cls += ' wrong'; mark = '<span class="opt-mark" style="color:#e11d48;">✕</span>'; }
-          else { cls += ' dim'; }
-        } else if (sel === i) { cls += ' selected'; }
-        btn.className = cls;
-        if (session.mode === 'practice' && sel !== undefined) btn.disabled = true;
-        btn.innerHTML = `<span class="opt-letter">${letters[i]}</span><span>${opt}</span>${mark}`;
-        btn.addEventListener('click', () => {
-          if (session.mode === 'practice' && store.answers[q.id] !== undefined) return;
-          if (session.mode === 'exam' && session.submitted) return;
-          store.answers[q.id] = i;
-          saveStore();
-          renderQuiz();
+
+      if (!hideOpts) {
+        const letters = ['A', 'B', 'C', 'D'];
+        q.options.forEach((opt, i) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          let cls = 'opt-btn';
+          let mark = '';
+          if (reveal) {
+            if (i === q.answer) { cls += ' correct'; mark = '<span class="opt-mark" style="color:var(--green);">✓</span>'; }
+            else if (sel === i) { cls += ' wrong'; mark = '<span class="opt-mark" style="color:var(--red);">✕</span>'; }
+            else { cls += ' dim'; }
+          } else if (sel === i) { cls += ' selected'; }
+          btn.className = cls;
+          if (session.mode === 'practice' && sel !== undefined) btn.disabled = true;
+          btn.innerHTML = `<span class="opt-letter">${letters[i]}</span><span>${opt}</span>${mark}`;
+          btn.addEventListener('click', () => handleAnswer(q, i));
+          optsWrap.appendChild(btn);
         });
-        optsWrap.appendChild(btn);
-      });
+      }
 
       const fb = document.getElementById('feedback-box');
       if (reveal) {
@@ -700,7 +941,11 @@
         const st = document.getElementById('feedback-status');
         st.textContent = right ? 'Correct' : (skip ? 'Unattempted' : 'Incorrect');
         st.className = 'fb-pill ' + (right ? 'right' : (skip ? 'skip' : 'wrong'));
-        document.getElementById('feedback-ref').textContent = `Edu Teria ${q.page}`;
+        document.getElementById('feedback-ref').textContent = `Edu Teria ${q.page} · ${store.qTime[q.id] || 0}s`;
+        const srsInfo = store.srs[q.id];
+        const days = srsInfo ? (SRS_INTERVALS_DAYS[srsInfo.box] || 1) : 1;
+        document.getElementById('feedback-srs').textContent =
+          (right && store.confidence[q.id] === 'guess') ? 'SRS: Lucky guess → Review in 1d' : `SRS: Next review in ${days}d`;
         document.getElementById('feedback-explanation').textContent = q.explanation;
         document.getElementById('feedback-hook').textContent = q.hook;
       } else { fb.classList.add('hidden'); }
@@ -709,40 +954,78 @@
       document.getElementById('btn-next').textContent = session.idx === qs.length - 1 ? 'Summary →' : 'Next →';
     }
 
+    function handleAnswer(q, optIdx) {
+      if (session.mode === 'practice' && store.answers[q.id] !== undefined) return;
+      if (session.mode === 'exam' && session.submitted) return;
+      const conf = session.pendingConf || 'sure';
+      store.answers[q.id] = optIdx;
+      store.confidence[q.id] = conf;
+      updateSRS(q.id, optIdx === q.answer, conf);
+      saveStore();
+      renderQuiz();
+    }
+
     function renderSummary() {
       const qs = getSessionQs();
       const s = calcStats(qs);
       const acc = s.total ? Math.round((s.correct / s.total) * 100) : 0;
+      const netPct = s.total ? Math.max(0, Math.min(100, Math.round((s.net / s.total) * 100))) : 0;
+
       document.getElementById('summary-subtitle').textContent =
-        `${session.title} · ${s.attempted}/${s.total} attempted · ${acc}% accuracy`;
+        `${session.title} · ${s.attempted}/${s.total} attempted · ${acc}% raw accuracy`;
       document.getElementById('sum-net').textContent = `${s.net.toFixed(2)}/${s.total}`;
       document.getElementById('sum-correct').textContent = String(s.correct);
       document.getElementById('sum-wrong').textContent = String(s.wrong);
-      document.getElementById('sum-skipped').textContent = String(s.skipped);
+      document.getElementById('sum-avgtime').textContent = `${s.avgSec}s`;
 
-      const missed = qs.filter(q => store.answers[q.id] !== q.answer || isFlagged(q.id));
+      // Cutoff bar
+      const fill = document.getElementById('cutoff-fill');
+      fill.style.width = `${netPct}%`;
+      fill.style.background = netPct >= 70 ? 'var(--green)' : (netPct >= 50 ? 'var(--amber)' : 'var(--red)');
+      document.getElementById('cutoff-verdict').textContent = netPct >= 70
+        ? `✓ Above 70% Cutoff (${netPct}%)`
+        : `${70 - netPct}% below 70% Cutoff (${netPct}%)`;
+
+      // 50-50 Risk Analysis
+      const gTotal = s.guessRight + s.guessWrong;
+      const gNet = store.negativeMarking ? (s.guessRight - s.guessWrong / 3) : s.guessRight;
+      document.getElementById('risk-analysis').textContent = gTotal
+        ? `50-50 Guess Audit: ${s.guessRight} right, ${s.guessWrong} wrong → Net ${gNet >= 0 ? '+' : ''}${gNet.toFixed(2)} marks (${gNet >= 0 ? 'educated guesses paid off' : 'over-guessing cost marks'}). Sure picks: ${s.sureRight} right, ${s.sureWrong} wrong.`
+        : `Confidence Audit: All ${s.attempted} attempted questions were marked "Sure" (${s.sureRight} right, ${s.sureWrong} wrong). Tag uncertain picks as "50-50 Guess" next run to track risk!`;
+
+      const weak = qs.filter(q =>
+        store.answers[q.id] !== q.answer ||
+        store.confidence[q.id] === 'guess' ||
+        (store.qTime[q.id] || 0) >= 40 ||
+        isFlagged(q.id)
+      );
       const rBtn = document.getElementById('btn-retry-missed');
-      rBtn.disabled = missed.length === 0;
-      rBtn.textContent = missed.length ? `Drill Missed & Flagged (${missed.length})` : '100% Mastered!';
+      rBtn.disabled = weak.length === 0;
+      rBtn.textContent = weak.length ? `Drill Weak Spots (${weak.length})` : '100% Mastered!';
 
       const ml = document.getElementById('missed-list');
       ml.innerHTML = '';
-      if (!missed.length) {
-        ml.innerHTML = '<div class="feedback right" style="margin-top:0;">Clean sweep! Every question in this set is correct and unflagged.</div>';
+      if (!weak.length) {
+        ml.innerHTML = '<div class="feedback right" style="margin-top:0;">Clean sweep! Fast, confident, and 100% accurate.</div>';
       } else {
-        missed.forEach(q => {
+        weak.forEach(q => {
           const a = store.answers[q.id];
-          const tag = a === undefined ? 'Skipped' : (a !== q.answer ? 'Wrong' : 'Flagged');
-          const bCls = tag === 'Wrong' ? 'b-red' : (tag === 'Flagged' ? 'b-amber' : 'b-slate');
+          const tags = [];
+          if (a === undefined) tags.push('<span class="badge b-slate">Skipped</span>');
+          else if (a !== q.answer) tags.push('<span class="badge b-red">Wrong</span>');
+          if (store.confidence[q.id] === 'guess') tags.push('<span class="badge b-amber">50-50 Guess</span>');
+          if ((store.qTime[q.id] || 0) >= 40) tags.push(`<span class="badge b-sky">Slow ${store.qTime[q.id]}s</span>`);
+          if (isFlagged(q.id)) tags.push('<span class="badge b-amber">★ Flagged</span>');
+
           const c = document.createElement('div');
           c.className = 'hook-card';
           c.innerHTML = `
             <div class="between" style="margin-bottom:4px;">
-              <span style="font-size:11px;font-weight:700;color:#64748b;">Ch. ${q.chapterNum} · ${q.catLabel} · ${q.page}</span>
-              <span class="badge ${bCls}">${tag}</span>
+              <span style="font-size:11px;font-weight:700;color:var(--muted);">Ch. ${q.chapterNum} · ${q.catLabel} · ${q.page}</span>
+              <div class="badges">${tags.join('')}</div>
             </div>
             <p style="font-size:13.5px;font-weight:700;margin-bottom:4px;">${q.text.split('\n')[0]}</p>
-            <p style="font-size:13px;font-weight:700;color:#065f46;">Answer: ${q.options[q.answer]}</p>
+            <p style="font-size:13px;font-weight:700;color:var(--green-text);">Answer: ${q.options[q.answer]}</p>
             <div class="hook-box">Hook: ${q.hook}</div>
           `;
           ml.appendChild(c);
@@ -783,45 +1066,125 @@
       else if (session.view === 'hooks') renderHooks();
     }
 
-    // --- EVENTS ---
+    // --- NAVIGATION & GLOBAL CONTROLS ---
     document.getElementById('btn-home-brand').addEventListener('click', () => setView('home'));
     document.getElementById('btn-nav-home').addEventListener('click', () => setView('home'));
     document.getElementById('btn-nav-hooks').addEventListener('click', () => setView('hooks'));
-    document.getElementById('tile-hooks').addEventListener('click', () => setView('hooks'));
     document.getElementById('hooks-search').addEventListener('input', renderHooks);
+
+    document.getElementById('btn-theme').addEventListener('click', () => {
+      store.darkMode = !store.darkMode;
+      saveStore();
+      applyTheme();
+    });
+
+    // Home Tiles
+    document.getElementById('tile-srs').addEventListener('click', () => {
+      const ids = getDueSRSIds();
+      if (!ids.length) { showToast('No SRS questions due today!'); return; }
+      ids.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
+      saveStore();
+      session.blindMode = false;
+      launchQuiz({ title: 'Spaced Revision Queue (Due Today)', sourceLabel: `${ids.length} SRS Due`, mode: 'practice', chapterObj: null, qIds: ids });
+    });
+
+    document.getElementById('tile-daily').addEventListener('click', () => {
+      const seed = todayKey();
+      const shuffled = seededShuffle(ALL_QUESTIONS.map(q => q.id), 'BPSC72_' + seed);
+      const picked = shuffled.slice(0, Math.min(20, shuffled.length));
+      picked.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
+      saveStore();
+      session.blindMode = false;
+      launchQuiz({ title: `Daily Shared Challenge (${seed})`, sourceLabel: `Same ${picked.length} Qs for both`, mode: 'exam', chapterObj: null, qIds: picked });
+    });
 
     document.getElementById('tile-mistakes').addEventListener('click', () => {
       const ids = getMistakeAndFlaggedIds();
-      if (!ids.length) { showToast('No mistakes or flagged questions yet!'); return; }
-      ids.forEach(id => delete store.answers[id]);
+      if (!ids.length) { showToast('No weak spots logged yet!'); return; }
+      ids.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
       saveStore();
-      launchQuiz({ title: 'Global Mistake & Flagged Bank', sourceLabel: `${ids.length} Weak Spots`, mode: 'practice', chapterObj: null, qIds: ids });
+      session.blindMode = false;
+      launchQuiz({ title: 'Mistake, 50-50 & Flagged Bank', sourceLabel: `${ids.length} Weak Spots`, mode: 'practice', chapterObj: null, qIds: ids });
     });
 
-    document.getElementById('tile-mixed').addEventListener('click', () => {
-      const ids = ALL_QUESTIONS.map(q => q.id);
-      for (let i = ids.length - 1; i > 0; i--) {
+    // Custom Mock Builder
+    document.getElementById('tile-custom').addEventListener('click', () => {
+      const list = document.getElementById('custom-chapters-list');
+      list.innerHTML = '';
+      CHAPTERS.forEach(ch => {
+        const lbl = document.createElement('label');
+        lbl.className = 'chk-row';
+        lbl.innerHTML = `<input type="checkbox" value="${ch.id}" checked /> <span><strong>Ch. ${ch.chapterNumber}:</strong> ${ch.title} (${ch.questions.length} Qs)</span>`;
+        list.appendChild(lbl);
+      });
+      document.getElementById('custom-modal').classList.remove('hidden');
+    });
+    document.getElementById('btn-close-custom').addEventListener('click', () => document.getElementById('custom-modal').classList.add('hidden'));
+    document.getElementById('custom-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'custom-modal') document.getElementById('custom-modal').classList.add('hidden');
+    });
+    document.querySelectorAll('#custom-count-group .seg-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#custom-count-group .seg-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        session.customCount = Number(btn.dataset.cnt);
+      });
+    });
+    document.querySelectorAll('#custom-mode-group .seg-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#custom-mode-group .seg-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        session.customMode = btn.dataset.mode;
+      });
+    });
+    document.getElementById('btn-launch-custom').addEventListener('click', () => {
+      const checked = Array.from(document.querySelectorAll('#custom-chapters-list input:checked')).map(i => i.value);
+      if (!checked.length) { showToast('Pick at least one chapter'); return; }
+      let pool = ALL_QUESTIONS.filter(q => checked.includes(q.chapterId)).map(q => q.id);
+      for (let i = pool.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
-        [ids[i], ids[j]] = [ids[j], ids[i]];
+        [pool[i], pool[j]] = [pool[j], pool[i]];
       }
-      const picked = ids.slice(0, Math.min(50, ids.length));
-      picked.forEach(id => delete store.answers[id]);
+      const picked = pool.slice(0, Math.min(session.customCount, pool.length));
+      picked.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
       saveStore();
-      launchQuiz({ title: `Mixed BPSC Mock (${picked.length} Qs)`, sourceLabel: 'All Loaded Chapters', mode: 'exam', chapterObj: null, qIds: picked });
+      document.getElementById('custom-modal').classList.add('hidden');
+      session.blindMode = false;
+      launchQuiz({ title: `Custom Mock (${picked.length} Qs)`, sourceLabel: `${checked.length} Chapter(s)`, mode: session.customMode, chapterObj: null, qIds: picked });
     });
 
+    // Quiz Controls
     document.getElementById('btn-mode-practice').addEventListener('click', () => {
-      session.mode = 'practice'; session.submitted = false; stopTimer();
-      document.getElementById('quiz-timer-badge').classList.add('hidden');
-      showToast('Practice Mode ON'); renderQuiz();
+      session.mode = 'practice'; session.submitted = false; showToast('Practice Mode ON'); renderQuiz();
     });
     document.getElementById('btn-mode-exam').addEventListener('click', () => {
-      session.mode = 'exam'; session.submitted = false; startTimer();
-      showToast('Exam Mode ON'); renderQuiz();
+      session.mode = 'exam'; session.submitted = false; showToast('Exam Mode ON'); renderQuiz();
     });
     document.getElementById('btn-neg-toggle').addEventListener('click', () => {
       store.negativeMarking = !store.negativeMarking; saveStore();
       showToast(store.negativeMarking ? 'BPSC −1/3 negative ON' : 'Negative marking OFF'); renderQuiz();
+    });
+    document.getElementById('btn-blind-toggle').addEventListener('click', () => {
+      session.blindMode = !session.blindMode;
+      showToast(session.blindMode ? 'Blind Recall ON: options hidden first' : 'Blind Recall OFF');
+      renderQuiz();
+    });
+    document.getElementById('btn-reveal-options').addEventListener('click', () => {
+      const q = getSessionQs()[session.idx];
+      if (q) session.revealedIds.add(q.id);
+      renderQuiz();
+    });
+    document.getElementById('btn-conf-sure').addEventListener('click', () => {
+      const q = getSessionQs()[session.idx];
+      session.pendingConf = 'sure';
+      if (q && store.answers[q.id] === undefined) store.confidence[q.id] = 'sure';
+      renderQuiz();
+    });
+    document.getElementById('btn-conf-guess').addEventListener('click', () => {
+      const q = getSessionQs()[session.idx];
+      session.pendingConf = 'guess';
+      if (q && store.answers[q.id] === undefined) store.confidence[q.id] = 'guess';
+      renderQuiz();
     });
     document.getElementById('btn-toggle-palette').addEventListener('click', () => {
       session.paletteOpen = !session.paletteOpen; renderQuiz();
@@ -832,11 +1195,12 @@
         const j = Math.floor(Math.random() * (i + 1));
         [arr[i], arr[j]] = [arr[j], arr[i]];
       }
-      session.qIds = arr; session.idx = 0; showToast('Shuffled'); renderQuiz();
+      session.qIds = arr; session.idx = 0; session.qSec = 0; showToast('Shuffled'); renderQuiz();
     });
     document.getElementById('btn-reset').addEventListener('click', () => {
-      session.qIds.forEach(id => delete store.answers[id]);
-      session.submitted = false; session.idx = 0; saveStore(); showToast('Current set reset'); renderQuiz();
+      session.qIds.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
+      session.submitted = false; session.idx = 0; session.qSec = 0; session.revealedIds = new Set();
+      saveStore(); showToast('Current set reset'); renderQuiz();
     });
     document.getElementById('btn-flag').addEventListener('click', () => {
       const q = getSessionQs()[session.idx];
@@ -846,10 +1210,10 @@
       saveStore(); renderQuiz();
     });
     document.getElementById('btn-prev').addEventListener('click', () => {
-      if (session.idx > 0) { session.idx--; renderQuiz(); }
+      if (session.idx > 0) { session.idx--; session.qSec = 0; session.pendingConf = 'sure'; renderQuiz(); }
     });
     document.getElementById('btn-next').addEventListener('click', () => {
-      if (session.idx < getSessionQs().length - 1) { session.idx++; renderQuiz(); }
+      if (session.idx < getSessionQs().length - 1) { session.idx++; session.qSec = 0; session.pendingConf = 'sure'; renderQuiz(); }
       else { session.submitted = true; setView('summary'); }
     });
     document.getElementById('btn-finish').addEventListener('click', () => {
@@ -857,55 +1221,47 @@
     });
     document.getElementById('btn-back-to-quiz').addEventListener('click', () => setView('quiz'));
     document.getElementById('btn-retry-missed').addEventListener('click', () => {
-      const ids = getSessionQs().filter(q => store.answers[q.id] !== q.answer || isFlagged(q.id)).map(q => q.id);
+      const ids = getSessionQs().filter(q =>
+        store.answers[q.id] !== q.answer || store.confidence[q.id] === 'guess' || isFlagged(q.id)
+      ).map(q => q.id);
       if (!ids.length) return;
-      ids.forEach(id => delete store.answers[id]);
+      ids.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
       saveStore();
-      launchQuiz({ title: 'Missed & Flagged Drill', sourceLabel: `${ids.length} Weak Spots`, mode: 'practice', chapterObj: null, qIds: ids });
+      launchQuiz({ title: 'Weak Spots & 50-50 Re-Drill', sourceLabel: `${ids.length} Weak Spots`, mode: 'practice', chapterObj: null, qIds: ids });
     });
 
-    // Keyboard shortcuts for desktop/Mac
-    document.addEventListener('keydown', (e) => {
-      if (session.view !== 'quiz') return;
-      if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
-      const key = e.key.toLowerCase();
-      const q = getSessionQs()[session.idx];
-      if (!q) return;
-      const map = { a: 0, b: 1, c: 2, d: 3, '1': 0, '2': 1, '3': 2, '4': 3 };
-      if (key in map) {
-        if (session.mode === 'practice' && store.answers[q.id] !== undefined) return;
-        if (session.mode === 'exam' && session.submitted) return;
-        store.answers[q.id] = map[key]; saveStore(); renderQuiz();
-      } else if (e.key === 'ArrowRight' || e.key === 'Enter') {
-        document.getElementById('btn-next').click();
-      } else if (e.key === 'ArrowLeft') {
-        document.getElementById('btn-prev').click();
-      } else if (key === 'f') {
-        document.getElementById('btn-flag').click();
-      }
+    // Share Score Card (WhatsApp friendly)
+    document.getElementById('btn-share-score').addEventListener('click', () => {
+      const qs = getSessionQs();
+      const s = calcStats(qs);
+      const acc = s.total ? Math.round((s.correct / s.total) * 100) : 0;
+      const msg = `BPSC 72nd Quiz — ${session.title}\nNet Score: ${s.net.toFixed(2)}/${s.total} (${store.negativeMarking ? '−1/3 neg' : 'raw'})\nCorrect: ${s.correct} | Wrong: ${s.wrong} | Accuracy: ${acc}%\nAvg Speed: ${s.avgSec}s/Q`;
+      try { navigator.clipboard.writeText(msg); } catch (e) {}
+      showToast('Score summary copied — paste on WhatsApp!');
     });
 
-    // --- BACKUP & RESTORE ---
+    // Backup & Restore
     function encodeSync() {
       return btoa(unescape(encodeURIComponent(JSON.stringify(store))));
     }
     function applyImportedData(p) {
       if (!p || typeof p !== 'object') throw new Error('invalid');
       if (p.answers && typeof p.answers === 'object') store.answers = p.answers;
+      if (p.confidence && typeof p.confidence === 'object') store.confidence = p.confidence;
+      if (p.qTime && typeof p.qTime === 'object') store.qTime = p.qTime;
+      if (p.srs && typeof p.srs === 'object') store.srs = p.srs;
       if (Array.isArray(p.flagged)) store.flagged = p.flagged;
       if (typeof p.negativeMarking === 'boolean') store.negativeMarking = p.negativeMarking;
       saveStore();
       render();
       document.getElementById('backup-modal').classList.add('hidden');
-      showToast('Progress & Mistake Bank restored!');
+      showToast('Progress, SRS & Mistake Bank restored!');
     }
     document.getElementById('btn-nav-backup').addEventListener('click', () => {
       document.getElementById('sync-code-box').value = encodeSync();
       document.getElementById('backup-modal').classList.remove('hidden');
     });
-    document.getElementById('btn-close-backup').addEventListener('click', () => {
-      document.getElementById('backup-modal').classList.add('hidden');
-    });
+    document.getElementById('btn-close-backup').addEventListener('click', () => document.getElementById('backup-modal').classList.add('hidden'));
     document.getElementById('backup-modal').addEventListener('click', (e) => {
       if (e.target.id === 'backup-modal') document.getElementById('backup-modal').classList.add('hidden');
     });
@@ -914,16 +1270,14 @@
       box.value = encodeSync();
       box.select();
       try { navigator.clipboard.writeText(box.value); } catch (e) { try { document.execCommand('copy'); } catch (e2) {} }
-      showToast('Sync code copied — save it in WhatsApp!');
+      showToast('Sync code copied — save in WhatsApp!');
     });
     document.getElementById('btn-restore-sync').addEventListener('click', () => {
       const raw = (document.getElementById('sync-code-box').value || '').trim();
       try {
         const parsed = raw.startsWith('{') ? JSON.parse(raw) : JSON.parse(decodeURIComponent(escape(atob(raw))));
         applyImportedData(parsed);
-      } catch (e) {
-        showToast('Invalid sync code — check and try again');
-      }
+      } catch (e) { showToast('Invalid sync code'); }
     });
     document.getElementById('btn-download-json').addEventListener('click', () => {
       const blob = new Blob([JSON.stringify(store, null, 2)], { type: 'application/json' });
@@ -931,7 +1285,7 @@
       a.href = URL.createObjectURL(blob);
       a.download = 'bpsc72_quiz_backup.json';
       a.click();
-      showToast('Backup file downloaded');
+      showToast('Backup JSON downloaded');
     });
     document.getElementById('input-upload-json').addEventListener('change', (e) => {
       const file = e.target.files && e.target.files[0];
@@ -944,6 +1298,26 @@
       reader.readAsText(file);
       e.target.value = '';
     });
+
+    // Keyboard shortcuts
+    document.addEventListener('keydown', (e) => {
+      if (session.view !== 'quiz') return;
+      if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+      const key = e.key.toLowerCase();
+      const q = getSessionQs()[session.idx];
+      if (!q) return;
+      const map = { a: 0, b: 1, c: 2, d: 3, '1': 0, '2': 1, '3': 2, '4': 3 };
+      if (key in map) handleAnswer(q, map[key]);
+      else if (e.key === 'ArrowRight' || e.key === 'Enter') document.getElementById('btn-next').click();
+      else if (e.key === 'ArrowLeft') document.getElementById('btn-prev').click();
+      else if (key === 'f') document.getElementById('btn-flag').click();
+      else if (key === 'g') { session.pendingConf = session.pendingConf === 'guess' ? 'sure' : 'guess'; renderQuiz(); }
+    });
+
+    // Register Offline Service Worker
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
 
     loadStore();
     render();
