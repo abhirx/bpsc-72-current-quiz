@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bpsc72-quiz-hub-v8';
+const CACHE_NAME = 'bpsc72-quiz-hub-v9';
 const ASSETS = [
   './',
   './index.html',
@@ -18,6 +18,7 @@ const ASSETS = [
   './data/ch23_25_intl_summits_brics.js',
   './data/ch26_awards.js',
   './data/ch27_29_env_ramsar.js',
+  './data/ch30_31_sports.js',
   './data/ch32_operations.js',
   './data/ch35_36_indices_reports.js',
   './data/ch37_days_themes.js',
