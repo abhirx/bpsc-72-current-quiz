@@ -2,228 +2,696 @@ window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
 window.BPSC_CHAPTERS.push({
   id: 'ch50_international_events',
   chapterNumber: '50',
-  title: 'International Events 2025–26 (Deduplicated Net-New)',
-  subtitle: 'Zero-repetition, zero-omission coverage of pp. 165–182: Ganga Treaty Expiry, ISA 116th Bahamas, High Seas Treaty, CBAM, Eurozone 21st Bulgaria, Bihar #1 Mushroom & Global Firsts',
+  title: 'International Events 2025–26 (Expanded Standalone)',
+  subtitle: '45 crisp, standalone, zero-repetition BPSC MCQs covering every net-new international event on pp. 165–182',
   source: 'Edu Teria Ch. 50 (pp. 165–182)',
   categories: [
-    { id: 'india_bilateral', label: 'India Bilateral, Neighbours & Diplomacy' },
-    { id: 'un_summits_treaties', label: 'UN, Global Summits & Treaties' },
-    { id: 'world_politics_laws', label: 'World Politics, Bans & Historic Laws' },
-    { id: 'global_firsts_tech', label: 'Global Firsts, Sci-Tech & Infra' },
-    { id: 'rankings_heritage_bihar', label: 'Rankings, Heritage & Bihar Highlights' }
+    { id: 'india_bilateral', label: 'India Bilateral & Neighbours' },
+    { id: 'un_summits_treaties', label: 'UN, Summits & Treaties' },
+    { id: 'world_politics_laws', label: 'World Politics, Bans & Laws' },
+    { id: 'global_firsts_tech', label: 'Global Firsts & Sci-Tech' },
+    { id: 'rankings_heritage_bihar', label: 'Rankings, Heritage & Bihar' }
   ],
   questions: [
     {
       id: 'c50_q01',
       cat: 'india_bilateral',
-      catLabel: 'India Bilateral, Neighbours & Diplomacy',
+      catLabel: 'India Bilateral & Neighbours',
       page: 'p. 165',
       badge: 'High Yield',
-      text: 'Consider the following December 2026 international developments involving India & its neighbourhood (p. 165):\n1. The 30-year India–Bangladesh Ganga Water Sharing Treaty (signed 12 Dec 1996, governing dry-season Jan 1–May 31 sharing at Farakka Barrage; renewable only by mutual consent under Article XII) expires on 12 December 2026.\n2. India & UAE (India\'s 3rd largest trading partner) reaffirmed their $200 billion bilateral trade target by 2032; Maldives hosted the 8th Colombo Security Conclave (CSC) NSA-level meeting (Ajit Doval represented India).\n3. State Bank of Pakistan (28 Nov 2026) and India (22 Oct 2026) both issued commemorative coins (SBP: ₹200 coin) for the 200th birth anniversary of Hindu spiritual leader Mata Sahib Hasi Devi (5th Gadisar of Shadani Darbar).\n4. Australia\'s "G\'Day Namaste Festival" (7–12 Dec 2026) ran across 6 Indian cities including Kohima, with Australia as Official Partner Country at Nagaland\'s Hornbill Festival.\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements are exact net-new Edu Teria p. 165 facts! Also note on p. 165: Tajikistan became the 4th nation (after Venezuela, Chad, Nauru) to begin withdrawing from the ICC; Sweden re-elected PM Ulf Kristersson; FCC approved SpaceX\'s "Starmind" (1 million AI data centre satellites); ICAR-CMFRI patented offshore seaweed farming (10–15m depth); India won 12 medals (4S, 8B) at World Boxing Cup Finals 2026 (Tashkent).',
-      hook: 'Ganga Water Treaty (12 Dec 1996) expires 12 Dec 2026 (Art. XII); 8th CSC NSA = Maldives; India–UAE = $200B by 2032; Mata Sahib Hasi Devi ₹200 Pak coin; Tajikistan = 4th leaving ICC.'
+      text: 'The 30-year India–Bangladesh Ganga Water Sharing Treaty (signed 12 Dec 1996, governing dry-season Jan 1–May 31 sharing at Farakka Barrage) expires on which date?',
+      options: ['12 December 2026', '31 December 2026', '1 January 2027', '15 August 2026'],
+      answer: 0,
+      explanation: 'Signed on 12 Dec 1996, the 30-year Ganga Water Sharing Treaty expires on 12 December 2026. Under Article XII, it can only be renewed by mutual consent.',
+      hook: 'Ganga Water Treaty (12 Dec 1996) expires 12 Dec 2026; renewable only by mutual consent (Art. XII).'
     },
     {
       id: 'c50_q02',
-      cat: 'un_summits_treaties',
-      catLabel: 'UN, Global Summits & Treaties',
-      page: 'pp. 166–167',
-      badge: 'High Yield',
-      text: 'Examine the following November 2026 global & regional governance milestones (pp. 166–167):\n1. Bahamas became the 116th member of the International Solar Alliance (ISA) at its 9th Assembly in New Delhi, where India was re-elected President (3rd consecutive term) and France Co-President.\n2. At ITU PP-26 in Doha (Qatar), India was re-elected to the 48-member ITU Council for 2027–2030 (ITU founded 17 May 1865 — oldest UN agency; India joined 1869, on Council since 1952).\n3. Oxford University\'s Pitt Rivers Museum returned ancestral remains of 39 Naga people (taken 1910–1940) to the Naga community; Bhutan\'s King dedicated Stupa 76 at Gelephu Mindfulness City to PM Modi.\n4. UN Secretary-General António Guterres announced the end of the 35-year peacekeeping mission MINURSO in Western Sahara (est. 1991); 6 GCC states approved an advanced Unified Military Command HQ in Kuwait.\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements are exact Edu Teria pp. 166–167 facts! Also note: 1st BIMSTEC Health Ministers\' Meet (11 Nov 2026, Colombo); 1st BIMSTEC Home Ministers\' Meet (13 Oct 2026, New Delhi); 49th ASEAN Summit (Manila — Myanmar\'s Hla Hla Aung won ASEAN Prize 2026); 153rd IPU Assembly (Arusha, Tanzania — Harivansh Narayan led India; Australia\'s Milton Dick elected 32nd IPU President).',
-      hook: 'ISA 116th = Bahamas (India 3rd term Pres); ITU Council 2027–30 = India re-elected; Oxford Pitt Rivers = 39 Naga remains returned; MINURSO (Western Sahara) ending after 35 yrs.'
+      cat: 'india_bilateral',
+      catLabel: 'India Bilateral & Neighbours',
+      page: 'p. 165',
+      badge: null,
+      text: 'Which country hosted the 8th NSA-level meeting of the Colombo Security Conclave (CSC) where NSA Ajit Doval represented India?',
+      options: ['Sri Lanka', 'Maldives (Villa Nautica Paradise Island)', 'Mauritius', 'Bangladesh'],
+      answer: 1,
+      explanation: 'Maldives hosted the 8th CSC NSA-level meeting at Villa Nautica Paradise Island.',
+      hook: '8th Colombo Security Conclave (CSC) NSA meet = Maldives (Ajit Doval attended).'
     },
     {
       id: 'c50_q03',
-      cat: 'world_politics_laws',
-      catLabel: 'World Politics, Bans & Historic Laws',
-      page: 'p. 166',
+      cat: 'india_bilateral',
+      catLabel: 'India Bilateral & Neighbours',
+      page: 'p. 165',
       badge: null,
-      text: 'Match the following historic November 2026 political firsts & appointments on p. 166:\n1. Iliana Iotova — Bulgaria\'s first democratically elected female President\n2. Keisha Lance Bottoms (Georgia) — First Black woman elected Governor of any US state | Byron Donalds — Florida\'s first Black Governor (47th)\n3. Abdul El-Sayed (Michigan) — First Muslim elected to the US Senate | Pia Dandia (Florida) — First South Asian American elected to US Congress from Florida | Ami Bera — Won 8th straight US House term (California)\n4. Pedro Alliana — New President of Paraguay (after Senate removed Santiago Peña) | Rodrigo Paz (Bolivia) — Declared national emergency over El Niño drought\nHow many of these 4 groups are accurately matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four groups match every single political first on p. 166! Also note: India & Israel voted against the Pakistan–Belarus UNGA First Committee draft on regional arms control; Iran designated UK\'s Royal Navy/RAF & Argentina\'s Navy/AF as terrorist groups; Indian High Commission in Dhaka held "Lalan Sandhya 2026" (Baul songs on UNESCO ICH 2008).',
-      hook: 'Bulgaria 1st elected female Pres = Iliana Iotova; 1st Black woman US Gov = Keisha Lance Bottoms (GA); 1st Muslim US Senator = Abdul El-Sayed (MI); Paraguay Pres = Pedro Alliana.'
+      text: 'India and the UAE reaffirmed a bilateral trade target of $200 billion by which year, and which country became the Official Partner Country at Nagaland\'s Hornbill Festival (alongside its G\'Day Namaste Festival)?',
+      options: ['2030; Japan', '2032; Australia', '2035; France', '2032; United Kingdom'],
+      answer: 1,
+      explanation: 'On UAE\'s 55th Union Day, India & UAE (India\'s 3rd largest trading partner) reaffirmed $200B trade by 2032. Australia hosted G\'Day Namaste Festival across 6 Indian cities (incl. Kohima) and partnered at Hornbill Festival.',
+      hook: 'India–UAE trade target = $200B by 2032; Hornbill Festival Partner = Australia.'
     },
     {
       id: 'c50_q04',
-      cat: 'global_firsts_tech',
-      catLabel: 'Global Firsts, Sci-Tech & Infra',
-      page: 'pp. 167–169',
+      cat: 'world_politics_laws',
+      catLabel: 'World Politics, Bans & Laws',
+      page: 'p. 165',
       badge: 'BPSC Trap',
-      text: 'Which of the following October 2026 international milestones (pp. 167–169) is INCORRECTLY stated?',
-      options: [
-        'Oman overtook the USA in Sep 2026 as India\'s largest LNG supplier; India became Europe\'s 3rd largest arms exporter; India opened its 1st permanent resident diplomatic mission in Costa Rica.',
-        'World\'s largest all-electric battery ferry "China Zorrilla" began service between Argentina & Uruguay; Europe & China unveiled the world\'s 1st working "Nuclear Clock" (more accurate than atomic clocks); Tesla unveiled "Roadster 2" flying electric car.',
-        'Ukraine became the 1st and only non-NATO country to join NATO NSPA\'s Support Cooperation Partnership (SCP); UN FRLD approved $21.6M emergency aid for Nepal floods; Italy PM Giorgia Meloni applied to trademark her voice at EUIPO against AI deepfakes.',
-        'Egypt, Sudan, Eritrea & Somalia issued the Al-Alamein Declaration on Red Sea governance; India was named Chair of IMF/World Bank Board of Governors for 2027.'
-      ],
-      answer: 3,
-      explanation: 'PAKISTAN (not India) was named Chair of the IMF & World Bank Group Board of Governors for 2027 (Economic Affairs Minister Ahad Khan Cheema)! Also note on pp. 167–168: Skytrax 2026 #1 Singapore Airlines (Air India 57th — #1 India/S. Asia, IndiGo 61st); THE WUR 2027 #1 Oxford (IISc 254th); 19th IOAA 2026 India joint 3rd (4G, 1S); Sharmila Mona Sinha = 2nd Indian-origin woman in US National Women\'s Hall of Fame (1st: Indra Nooyi); Greece banned social media for under-15s; USA made Chiricahua its 64th National Park; Serbia\'s "Student List" beat Vucic\'s party; Alberta (Canada) ~75% voted to stay in Canada; Mahatma Gandhi statue unveiled in Bismarck (North Dakota); Indian Embassy in Indonesia launched "Dewi" AI avatar.',
-      hook: 'Oman = #1 LNG to India; China Zorrilla = largest battery ferry (Arg–Uru); Ukraine = 1st non-NATO in NSPA SCP; IMF/WB 2027 Chair = Pakistan; Meloni = trademarked voice at EUIPO.'
+      text: 'Which country became the FOURTH nation (after Venezuela, Chad, and Nauru) to initiate withdrawal from the International Criminal Court (ICC)?',
+      options: ['Kazakhstan', 'Tajikistan', 'Philippines', 'Hungary'],
+      answer: 1,
+      explanation: 'Tajikistan became the 4th country to initiate withdrawal from the ICC following Venezuela, Chad, and Nauru.',
+      hook: '4th country leaving ICC = Tajikistan (after Venezuela, Chad, Nauru).'
     },
     {
       id: 'c50_q05',
-      cat: 'un_summits_treaties',
-      catLabel: 'UN, Global Summits & Treaties',
-      page: 'p. 169',
-      badge: 'High Yield',
-      text: 'Consider the following September 2026 international events on p. 169:\n1. India rejected the Hague PCA\'s interim ruling on the Ratle Hydroelectric Project (Chenab river) after suspending the 1960 Indus Waters Treaty following the Pahalgam attack.\n2. At the 81st UNGA (New York), India co-founded "Partners for Multilateralism (P4M)", co-launched "Group of Friends on Safety & Security of Shipping and Seafarers (GoF on S4)" with Liberia, and backed the global Sickle Cell Disease partnership "OneSCD".\n3. Rajnath Singh made the first visit by an Indian Defence Minister to Sri Lanka in 38 years (8–10 Sep 2026); France\'s first hand-carved stone BAPS Swaminarayan Temple was inaugurated in Bussy-Saint-Georges (Paris, 6 Sep 2026).\n4. Russia & North Korea opened their first road bridge "Yakov Novichenko Bridge" over the Tumen River; WHO SEARO\'s 79th session met in Dili (Timor-Leste) after Regional Director Saima Wazed resigned.\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements are exact Edu Teria p. 169 facts! Also note: Andaman Colonial Penal Settlement (Cellular Jail, Ross/Netaji Subhas Island, Viper Island) added to UNESCO Tentative List; V-Dem Electoral Democracy Index 2026: Denmark #1, India 106th/179 (score 0.38); US–India TRUST Fellowship launched in Bengaluru; Western Sydney Univ setting up "JalSetu CoE" in Greater Noida; 3rd BIMSTEC Traditional Medicine & IPR meet in Goa.',
-      hook: 'India rejected Hague PCA on Ratle; 81st UNGA = P4M + GoF on S4 (with Liberia) + OneSCD (Sickle Cell); Yakov Novichenko Bridge = Russia–N. Korea (Tumen); V-Dem 2026 = India 106th.'
+      cat: 'rankings_heritage_bihar',
+      catLabel: 'Rankings, Heritage & Bihar',
+      page: 'p. 165',
+      badge: null,
+      text: 'On 28 November 2026, the State Bank of Pakistan (SBP) issued a ₹200 commemorative coin marking the 200th birth anniversary of which Hindu spiritual leader?',
+      options: ['Swami Dayananda Saraswati', 'Mata Sahib Hasi Devi (5th Gadisar of Shadani Darbar)', 'Sant Kabir Das', 'Swami Vivekananda'],
+      answer: 1,
+      explanation: 'Both SBP (₹200 coin, 28 Nov 2026) and India (22 Oct 2026) issued commemorative coins for the 200th birth anniversary of Mata Sahib Hasi Devi, 5th spiritual head of Shadani Darbar.',
+      hook: 'Pakistan SBP ₹200 coin = Mata Sahib Hasi Devi (200th birth anniv, Shadani Darbar).'
     },
     {
       id: 'c50_q06',
-      cat: 'world_politics_laws',
-      catLabel: 'World Politics, Bans & Historic Laws',
-      page: 'pp. 170–171',
-      badge: 'BPSC Trap',
-      text: 'Which of the following July–August 2026 international developments (pp. 170–171) is INCORRECTLY stated?',
-      options: [
-        'Nathu La Pass (Sikkim) reopened for India–China border trade after 6 years; Pakistan, Saudi Arabia & Turkey signed the trilateral "Mecca Pact"; Lebanon became the 1st Middle Eastern country to abolish the death penalty.',
-        'India signed PTA Terms of Reference with the 5-nation SACU (South Africa, Namibia, Botswana, Lesotho, Eswatini); Ukraine awarded Elon Musk the "Order of Freedom"; Nepal conferred Honorary General rank on Indian Army Chief Gen. Dheeraj Seth (17 Aug 2026).',
-        'France became the 1st EU country to pass a bill banning social media for under-15s; World AI Cooperation Organisation (WAICO) launched in Shanghai with 29 founding nations; Indonesia became the 1st foreign buyer of India\'s indigenous Astra AAM & will co-develop Sabang port near Malacca Strait.',
-        'Per UNODC, Afghanistan regained the #1 spot in illicit opium production, and UNESCO placed Mohenjo-daro on its Danger List.'
-      ],
-      answer: 3,
-      explanation: 'Per UNODC, MYANMAR overtook Afghanistan to become the world\'s #1 illicit opium producer! And UNESCO warned Pakistan about placing TAXILA (not Mohenjo-daro) on the Danger List over improper restoration. Also note on pp. 170–171: 9th India Intl Water Week (Partners: Netherlands & Germany); 15th UN Crime Congress (Abu Dhabi); Mount Olympus (Greece) added to UNESCO World Heritage; UWA opening campuses in Mumbai & Chennai; Pawan Hans + Norway\'s Noemi Aerospace (electric seaplane); IHA Hydropower 2026: India overtook Russia to become #5 globally; President Murmu made historic 1st visits to Moldova ("3Ts") & North Macedonia (also Doctor Honoris Causa in Bucharest, Romania); Volker Türk 1st UNHCHR elected to 2 full terms; Albania "Flamingo Revolution"; CWGC officially identified 9,909 missing WWI Indian soldiers; 36th NATO Summit (Ankara, Turkey).',
-      hook: 'Nathu La reopened after 6 yrs; Lebanon = 1st Middle East no death penalty; France = 1st EU under-15 social media ban; WAICO = Shanghai; Myanmar = #1 opium; India = #5 Hydropower.'
+      cat: 'global_firsts_tech',
+      catLabel: 'Global Firsts & Sci-Tech',
+      page: 'p. 165',
+      badge: null,
+      text: 'The US FCC approved SpaceX\'s "Starmind" project for 1 million AI data centre satellites, while which Indian institute secured a patent for offshore seaweed farming (10–15m depth)?',
+      options: ['ICAR-CMFRI (Central Marine Fisheries Research Institute)', 'CSIR-NIO Goa', 'NIOT Chennai', 'ICAR-CIFE Mumbai'],
+      answer: 0,
+      explanation: 'ICAR-CMFRI (Director Grinson George) received a patent for offshore seaweed farming technology (10–15m depth).',
+      hook: 'SpaceX 1M AI sat project = Starmind; Offshore seaweed patent = ICAR-CMFRI.'
     },
     {
       id: 'c50_q07',
       cat: 'un_summits_treaties',
-      catLabel: 'UN, Global Summits & Treaties',
-      page: 'p. 172',
+      catLabel: 'UN, Summits & Treaties',
+      page: 'p. 166',
       badge: 'High Yield',
-      text: 'Consider the following June 2026 global milestones on p. 172:\n1. Finland is building "Onkalo", the world\'s first permanent underground nuclear waste repository ("nuclear dustbin").\n2. Five countries were elected as non-permanent UNSC members for the term starting 1 Jan 2027: Kyrgyzstan (1st time ever), Austria, Portugal, Trinidad & Tobago, and Zimbabwe.\n3. Per SIPRI Yearbook 2026, India ranks 6th globally in nuclear weapons (Russia #1); ILO adopted the world\'s first global convention setting labour standards for gig & platform workers at the 114th ILC (Geneva).\n4. Germany abolished airport transit visa requirements for Indian air travellers; South Korea\'s ex-President Yoon Suk-yeol was sentenced to an additional 30 years in prison; University of Liverpool received LoA for its Bengaluru campus.\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements are exact Edu Teria p. 172 facts! Also note: SIDE 2026 Report (India 4th Global AI Performance, 5th Digital Economy, 4th Chips AI); Forbes Jun 2026 (#1 Elon Musk $839B; Asia #1 Gautam Adani $89.2B); Malaysia banned social media for under-16s (1 Jun 2026) & Canada tabled Safe Social Media Act (<16); US federal court struck down proposed $100,000 H-1B visa fee; 13th BRICS Urbanisation Forum (New Delhi); 82nd IATA AGM (Rio de Janeiro; 83rd in Xiamen, China 2027); India–Japan adopted Paris Art. 6.2 Joint Crediting Mechanism rules (8 Jun 2026).',
-      hook: 'Onkalo = Finland nuclear waste; UNSC 2027–28 = Kyrgyzstan (1st time), Austria, Portugal, T&T, Zimbabwe; SIPRI 2026 = India 6th; ILO 1st Gig Workers Convention; Germany dropped Indian transit visa.'
+      text: 'Which country became the 116th member of the International Solar Alliance (ISA) at its 9th Assembly in New Delhi, where India was re-elected President for a 3rd consecutive term?',
+      options: ['Moldova', 'Bahamas', 'Armenia', 'Fiji'],
+      answer: 1,
+      explanation: 'Bahamas joined as the 116th ISA member at the 9th Assembly in New Delhi (India re-elected President, France Co-President).',
+      hook: 'ISA 116th member = Bahamas (India 3rd consecutive term President).'
     },
     {
       id: 'c50_q08',
-      cat: 'global_firsts_tech',
-      catLabel: 'Global Firsts, Sci-Tech & Infra',
-      page: 'p. 173',
-      badge: 'High Yield',
-      text: 'Match the following May–June 2026 Global Firsts & Rankings on p. 173:\n1. Albania — Appointed the world\'s first AI Minister "Diella" (meaning "Sun") to fight corruption\n2. Bangladesh — Became the 33rd country to generate nuclear power (2.4 GW Rooppur plant built with Russia) AND the 27th member of India\'s International Big Cat Alliance (Saudi Arabia = 26th)\n3. China — Shenzhen Univ built world\'s 1st zero-carbon Direct Coal Fuel Cell (ZC-DCFC) & Guangdong installed world\'s largest 16 MW floating wind turbine ("Three Gorges Pilot"); South Korea\'s robot "Gabi" joined a Buddhist ordination\n4. QS World University Rankings 2027 — MIT #1 (15th straight yr); India 3rd globally (52 institutions: IIT Delhi 118th, IIT Bombay 134th, IIT Madras 170th); Bengaluru = #2 AI startup cluster in Asia (after Beijing) & #15 globally\nHow many of these 4 groups are accurately matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four groups are exact Edu Teria p. 173 facts! Also note on p. 173: UAE announced exit from OPEC & OPEC+ (1 May 2026 — leaving 11 OPEC / 21 OPEC+); France plans coal-free by 2030 & fossil-fuel-free by 2050; Canada became 1st non-European nation at 8th EPC Summit (Yerevan, 4 May 2026); 1st International Conference on Fossil Fuel Phase-Out (Santa Marta, Colombia); 52nd G7 Summit (Évian-les-Bains, France, 15–17 Jun 2026); Kimberley Process Intersessional 2026 (Mumbai); 6-million-year-old air found in Allan Hills, East Antarctica; Mombasa Declaration (IUU fishing); UN "Muscat Action Plan" (hate speech); Loneliness Index 2026 (#1 Turkey, #2 India 89); Mercor co-founder Surya Midha (22, Indian-origin) world\'s youngest billionaire ($2.2B); "Romanch\'s Law" (NY horse-carriage ban); Mexico City sinking >2 cm/month (NISAR data).',
-      hook: 'Albania AI Minister = Diella ("Sun"); Bangladesh = 33rd nuclear power (Rooppur) & 27th IBCA; UAE exited OPEC/OPEC+; QS 2027 = IIT Delhi 118th; 52nd G7 = Évian-les-Bains (France).'
+      cat: 'rankings_heritage_bihar',
+      catLabel: 'Rankings, Heritage & Bihar',
+      page: 'p. 166',
+      badge: 'New 2026',
+      text: 'Which UK university\'s Pitt Rivers Museum returned the ancestral remains of 39 Naga people (taken between 1910 and 1940) back to the Naga community?',
+      options: ['University of Cambridge', 'University of Oxford', 'University of Edinburgh', 'University College London'],
+      answer: 1,
+      explanation: 'Oxford University\'s Pitt Rivers Museum handed over 39 Naga ancestral remains through efforts of the Forum for Naga Reconciliation (FNR) and Tribe Hohos.',
+      hook: '39 Naga ancestral remains returned by = Oxford University\'s Pitt Rivers Museum.'
     },
     {
       id: 'c50_q09',
-      cat: 'world_politics_laws',
-      catLabel: 'World Politics, Bans & Historic Laws',
-      page: 'p. 174',
-      badge: 'BPSC Trap',
-      text: 'Which of the following April–May 2026 international milestones on p. 174 is INCORRECTLY stated?',
-      options: [
-        'UAE became the world\'s first country to launch a U6 GHz network hitting 10 Gbps speed; France\'s National Assembly unanimously repealed the colonial-era "Code Noir" (Black Code); Ecuador launched the world\'s 1st smart island monitoring system on Floreana Island (Galapagos).',
-        'IIT Kanpur Director Prof. Manindra Agrawal was elected Fellow of the Royal Society (FRS), London; World Health Assembly (WHA) recognised "Stroke" as a global public health priority for the 1st time; India assumed 2026 IAEA RCA Chairmanship.',
-        'UNESCO + Sikkim + Airbnb partnered to document Lepcha bamboo/cane "Ru-Soam" bridges in Khangchendzonga Biosphere Reserve for UNESCO ICH; Sarah Taylor became the 1st woman fielding coach of England\'s senior men\'s Test team.',
-        'South Korea\'s President Lee Jae-myung visited India (19–21 Apr 2026, setting a $54B trade target by 2030); India topped Access Now\'s 2025 Internet Shutdown Report.'
-      ],
-      answer: 3,
-      explanation: 'In Access Now\'s Internet Shutdown Report 2025, MYANMAR topped globally (95 shutdowns), while INDIA ranked SECOND (65 shutdowns)! Also note on p. 174: Zimbabwe launched 500 MW floating solar on Lake Kariba (world\'s largest man-made lake); Philippines became 13th member of Pax Silica; Turkey banned social media for under-15s; India ranked #2 in APAC operational data centre capacity (after China); Penpa Tsering sworn in for 2nd term as Sikyong (CTA, Dharamshala); US DNI Tulsi Gabbard resigned; Cyprus Pres. Nikos Christodoulides visited India; India sent 13 tonnes BCG vaccines to Afghanistan & 1,000 MT rice to Burkina Faso.',
-      hook: 'UAE = 1st 10 Gbps U6 GHz; France repealed Code Noir; Prof. Manindra Agrawal = FRS; Lepcha "Ru-Soam" bridges = Sikkim; Internet Shutdowns 2025 = #1 Myanmar (95), #2 India (65).'
+      cat: 'un_summits_treaties',
+      catLabel: 'UN, Summits & Treaties',
+      page: 'p. 166',
+      badge: null,
+      text: 'UN Secretary-General António Guterres announced the termination of which 35-year-old UN peacekeeping mission established in 1991?',
+      options: ['UNIFIL (Lebanon)', 'MINURSO (Western Sahara)', 'UNFICYP (Cyprus)', 'UNDOF (Golan Heights)'],
+      answer: 1,
+      explanation: 'MINURSO (UN Mission for the Referendum in Western Sahara, est. 1991) is being wound down after 35 years.',
+      hook: '35-yr UN peacekeeping mission ending = MINURSO (Western Sahara).'
     },
     {
       id: 'c50_q10',
-      cat: 'rankings_heritage_bihar',
-      catLabel: 'Rankings, Heritage & Bihar Highlights',
-      page: 'p. 175',
-      badge: 'Bihar Special',
-      text: 'Consider these two Bihar-specific facts & March–April 2026 global firsts on p. 175:\n1. Bihar is currently India\'s #1 Mushroom-producing state (45,000 tonnes; Andhra Pradesh plans a ₹13,000 cr Mushroom Mission targeting 67,500 tonnes), AND under Atmanirbhar Pulses Mission (2025–31), India began organised pulses procurement for the FIRST time in Bihar.\n2. Spain became the world\'s first country to enact official "Climate Leave" for workers; Scotland became the first UK nation to legalise Alkaline Hydrolysis (water cremation); UK passed a historic "Smoke-free Generation" law banning tobacco sales for life to anyone born on/after 1 Jan 2009.\n3. Japan lifted its 80-year pacifist ban on lethal weapons exports; UNESCO named Rabat (Morocco) "World Book Capital 2026"; Argentina officially withdrew from the WHO (Mar 2026); UAE became the 1st Gulf nation to launch a Vertiport (air taxi station) in Dubai & world\'s 1st Sovereign Financial Cloud (SFCSI).\n4. Canada PM Mark Carney visited India (2 Mar 2026): 10-year uranium supply deal & $50B trade target by 2030; TIME 100 Most Influential included Sundar Pichai, Ranbir Kapoor, Vikas Khanna, Balendra Shah (Nepal PM), Tarique Rahman (Bangladesh PM) & Sanae Takaichi (Japan PM).\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements cover every key fact on p. 175 accurately! Also note: BRO Project Dantak (est. 1961) marked 66th Raising Day in Thimphu (1,500 km roads); 11th NPT Review Conference (NY) ended without consensus; THE Asia Rankings 2026: Tsinghua #1 (8th straight), IISc 43rd; Echinus Geyser (Yellowstone — world\'s largest acidic geyser) erupted after 6 yrs; China PLA "Atlas" AI drone swarm; India sent 1,000 MT rice to drought-hit Malawi.',
-      hook: 'BIHAR = #1 Mushroom (45,000T) + 1st organised procurement under Pulses Mission! Spain = 1st Climate Leave; UK = Smoke-free (born ≥2009); Rabat = World Book Capital 2026; Argentina left WHO.'
+      cat: 'world_politics_laws',
+      catLabel: 'World Politics, Bans & Laws',
+      page: 'p. 166',
+      badge: null,
+      text: 'Who became Bulgaria\'s first democratically elected female President in November 2026, and who became the first Muslim elected to the US Senate (from Michigan)?',
+      options: [
+        'Iliana Iotova (Bulgaria); Abdul El-Sayed (Michigan)',
+        'Kaja Kallas (Bulgaria); Mehdi Hasan (Michigan)',
+        'Iliana Iotova (Bulgaria); Ami Bera (Michigan)',
+        'Maia Sandu (Bulgaria); Abdul El-Sayed (Michigan)'
+      ],
+      answer: 0,
+      explanation: 'Iliana Iotova became Bulgaria\'s 1st democratically elected woman President, and Democrat Abdul El-Sayed became the 1st Muslim elected to the US Senate (Michigan). Also in 2026 US midterms: Keisha Lance Bottoms (Georgia) = 1st Black woman US Governor; Byron Donalds = Florida\'s 1st Black Governor; Pia Dandia = 1st South Asian from Florida in US Congress.',
+      hook: 'Bulgaria 1st elected woman Pres = Iliana Iotova; 1st Muslim US Senator = Abdul El-Sayed; 1st Black woman US Gov = Keisha Lance Bottoms.'
     },
     {
       id: 'c50_q11',
-      cat: 'global_firsts_tech',
-      catLabel: 'Global Firsts, Sci-Tech & Infra',
-      page: 'p. 176',
+      cat: 'un_summits_treaties',
+      catLabel: 'UN, Summits & Treaties',
+      page: 'p. 167',
       badge: 'High Yield',
-      text: 'Match the following February–March 2026 world firsts & health/trade milestones on p. 176:\n1. South Korea — Enacted the world\'s 1st comprehensive "AI Basic Act" | Walmart — 1st retail company to cross $1 trillion market cap | Slovenia — 1st EU country to impose fuel rationing\n2. Denmark — 1st EU country certified by WHO for eliminating mother-to-child transmission (EMTCT) of HIV & Syphilis | Chile — 1st country in the Americas to eliminate Leprosy as a public health problem\n3. Indonesia (Liang Metanduno cave, Muna Island, Sulawesi) — World\'s oldest rock art (67,800-year-old hand stencil) discovered | Amondawa tribe (Brazilian Amazon) — In news for having no concept of calendar time/age\n4. India Trade & Health: India overtook China as the #1 cotton products exporter to the USA (2025, USDA) & overtook USA to become #2 globally in childhood obesity (after China, World Obesity Atlas 2026); Adani Group became 1st Indian org to partner UNESCO for World Engineering Day 2026\nHow many of these 4 groups are completely accurate?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four groups cover every major bullet on p. 176! Also note: US–India interim trade deal (18% reciprocal tariff); US–Reliance $300B "America First Refining"; Donald Trump signature on new US dollar bills (Jun 2026); Nepal\'s 1st female interim PM Sushila Karki resigned; IIM Kozhikode ranked 78th in QS World Univ by Subject 2026; Spain PM Pedro Sánchez announced under-16 social media ban; India–Seychelles $175M package (Pres. Patrick Herminie); 1st BIMSTEC Youth Exchange (Mumbai/Pune); Russia–Vietnam Ninh Thuan 1 nuclear plant; Bangladesh 89th signatory to New Delhi AI Declaration.',
-      hook: 'S. Korea = 1st AI Basic Act; Walmart = $1T retail; Denmark = 1st EU EMTCT; Chile = 1st Americas Leprosy-free; Sulawesi = 67,800-yr rock art; India = #1 cotton to USA.'
+      text: 'At ITU Plenipotentiary Conference (PP-26) in Doha, India was re-elected to the 48-member ITU Council for which term?',
+      options: ['2026–2029', '2027–2030', '2028–2031', '2027–2032'],
+      answer: 1,
+      explanation: 'India was re-elected to the 48-member ITU Council for 2027–2030. ITU (founded 17 May 1865) is the oldest UN specialised agency; India joined in 1869 and has served on the Council since 1952.',
+      hook: 'ITU Council (PP-26 Doha) = India re-elected for 2027–2030.'
     },
     {
       id: 'c50_q12',
-      cat: 'world_politics_laws',
-      catLabel: 'World Politics, Bans & Historic Laws',
-      page: 'p. 177',
-      badge: 'High Yield',
-      text: 'Consider the following January–February 2026 global firsts & geopolitical shifts on p. 177:\n1. On 1 January 2026, Bulgaria became the 21st member of the Eurozone, AND the European Union enforced the world\'s first carbon border tax — Carbon Border Adjustment Mechanism (CBAM) — on steel, cement & aluminium.\n2. Denmark became the world\'s first country to officially end traditional postal mail delivery; Peru became the world\'s first country to grant legal rights/protection to stingless bees; Israel became the first country to officially recognise Somaliland as an independent state.\n3. Malaysia & Indonesia became the world\'s first countries to ban xAI\'s chatbot Grok; US First Lady Melania Trump became the 1st US First Lady to chair a UNSC session; China opened the world\'s longest expressway tunnel "Tianshan Shengli Tunnel" (22.13 km, Xinjiang) and hit 700 km/h in 2 seconds on its maglev train.\n4. USA launched $12B "Project Vault" for critical minerals; EU designated Iran\'s IRGC as a terrorist organisation; WEF chose Andhra Pradesh for India\'s 3rd IR 4.0 Centre (after Mumbai 2018 & Telangana 2023); India signed a 5-yr pact to supply 2 lakh MT rice to WFP.\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements cover every net-new item on p. 177! Also note: UNSC 2026–27 non-permanent members = Bahrain, Colombia, DR Congo, Latvia, Liberia; Om Birla attended Bangladesh PM Tarique Rahman\'s swearing-in (17 Feb 2026; Nitai Roy Chowdhury only Hindu Cabinet minister); Turkmenistan legalised crypto mining/trading; India–Netherlands MoU for Lothal Maritime Heritage Complex; UAE became India\'s 2nd largest LNG supplier (after Qatar); Russia–USA–Ukraine 1st trilateral talks in UAE; 16th IRENA Assembly (Abu Dhabi); 4th One Billion Followers Summit (Dubai).',
-      hook: '1 Jan 2026: Bulgaria = 21st Eurozone + EU CBAM live! Denmark = ended post; Peru = stingless bee rights; Israel = recognised Somaliland; Grok banned = Malaysia & Indonesia; Tianshan Tunnel = 22.13 km.'
+      cat: 'un_summits_treaties',
+      catLabel: 'UN, Summits & Treaties',
+      page: 'p. 167',
+      badge: null,
+      text: 'Where was the 153rd Inter-Parliamentary Union (IPU) Assembly held (where Rajya Sabha Deputy Chairman Harivansh Narayan led India), and where were the 1st BIMSTEC Health & Home Ministers\' meetings held?',
+      options: [
+        'Arusha (Tanzania); Health in Colombo & Home in New Delhi',
+        'Nairobi (Kenya); Health in Dhaka & Home in Colombo',
+        'Geneva (Switzerland); Both in New Delhi',
+        'Arusha (Tanzania); Both in Bangkok'
+      ],
+      answer: 0,
+      explanation: '153rd IPU Assembly met in Arusha, Tanzania (Australia\'s Milton Dick elected 32nd IPU President). 1st BIMSTEC Health Ministers\' Meet was in Colombo (11 Nov 2026) and 1st Home Ministers\' Meet in New Delhi (13 Oct 2026).',
+      hook: '153rd IPU = Arusha (Tanzania); 1st BIMSTEC Health = Colombo, Home = New Delhi.'
     },
     {
       id: 'c50_q13',
-      cat: 'un_summits_treaties',
-      catLabel: 'UN, Global Summits & Treaties',
-      page: 'p. 178',
-      badge: 'High Yield',
-      text: 'Examine the historic January 2026 & December 2025 international milestones on p. 178:\n1. On 17 January 2026, the legally binding "High Seas Treaty" (BBNJ) entered into force to protect marine biodiversity beyond national jurisdictions; Spain joined India\'s Indo-Pacific Oceans Initiative (IPOI).\n2. NASA astronaut Sunita Williams retired after a 27-year career (3 missions, 608 days in space); Japan restarted Kashiwazaki-Kariwa (world\'s largest nuclear power plant) after 15 years; US President Trump announced withdrawal from 66 international organisations (incl. ISA & WHO) and proposed a "Core Five (C-5)" (China, USA, Russia, Japan, India).\n3. Per UN World Urbanisation Prospects 2025, Jakarta officially became the world\'s most populous city; UNESCO inscribed Italian Cuisine as the world\'s FIRST national cuisine on its Intangible Cultural Heritage list (at 20th IGC, New Delhi); Dr. B.R. Ambedkar\'s statue was unveiled at UNESCO HQ Paris on Constitution Day.\n4. CEC Gyanesh Kumar chaired International IDEA\'s Council in Sweden; Australia banned YouTube for under-16s (Dec 2025) & launched a gun buyback after the Bondi Beach attack; Sudan approved Russia\'s 1st naval base in Africa; UNEA-7 (Nairobi) adopted India\'s wildfire management resolution.\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements cover every net-new item on p. 178! Also note: India re-elected to UNESCO Executive Board (2025–29); Bengaluru ranked 16th (1st Indian city in top 30) in Savills Tech Cities 2025; Global Food City 2025–26: #1 Naples, #5 Mumbai; 2,000-yr-old Kushan king Vasudeva coins found near Taxila; Germany Chancellor Friedrich Merz visited India; Russia became 19th IBCA member; France announced 10-month voluntary military service; Guinea-Bissau military coup ousted Umaro Sissoco Embaló; South Korea "4B Movement".',
-      hook: 'High Seas Treaty = 17 Jan 2026; Sunita Williams retired (608 days); Jakarta = world\'s #1 populous city; Italian Cuisine = 1st national cuisine on UNESCO ICH; Kashiwazaki-Kariwa = Japan.'
+      cat: 'rankings_heritage_bihar',
+      catLabel: 'Rankings, Heritage & Bihar',
+      page: 'p. 167',
+      badge: null,
+      text: 'In Skytrax World Airline Awards 2026 (#1 Singapore Airlines), which airline ranked top in India & South Asia (57th globally), and who became the 2nd Indian-origin woman in the US National Women\'s Hall of Fame?',
+      options: [
+        'Air India (57th; IndiGo 61st); Sharmila Mona Sinha (after Indra Nooyi)',
+        'IndiGo (57th); Gita Gopinath',
+        'Air India (57th); Kamala Harris',
+        'Vistara (57th); Sharmila Mona Sinha'
+      ],
+      answer: 0,
+      explanation: 'Air India ranked 57th globally (#1 in India & South Asia; IndiGo 61st). Sharmila Mona Sinha became the 2nd Indian-origin woman in the US National Women\'s Hall of Fame (1st: Indra Nooyi).',
+      hook: 'Skytrax 2026 = #1 Singapore Airlines, Air India 57th (#1 India/S. Asia); US Women\'s Hall of Fame = Sharmila Mona Sinha (2nd after Indra Nooyi).'
     },
     {
       id: 'c50_q14',
-      cat: 'world_politics_laws',
-      catLabel: 'World Politics, Bans & Historic Laws',
-      page: 'p. 179',
-      badge: 'BPSC Trap',
-      text: 'Which of the following October–November 2025 international milestones on p. 179 is INCORRECTLY stated?',
-      options: [
-        'Maldives became the world\'s first country to enforce a generational smoking ban (anyone born on/after 1 Jan 2007 barred for life); Uruguay became the first Latin American country to legalise euthanasia (and 1st globally to legalise recreational marijuana).',
-        'Shaikha Al Nowais (UAE) was elected the first woman Secretary-General of UN Tourism; Bangladesh became South Asia\'s first (and 56th globally) member of the UN Water Convention.',
-        'India & Bhutan signed their first cross-border railway MoU for 2 lines: Kokrajhar (Assam)–Gelephu (~70 km) and Banarhat (WB)–Samtse (20 km); India assumed the Kimberley Process Chair from 1 Jan 2026 and upgraded its Kabul technical mission back to Embassy status after 4 years.',
-        'India joined Brazil\'s $125B Tropical Forest Forever Facility (TFFF) as a founding donor, and EU set a 2040 target to cut net GHG emissions by 75%.'
-      ],
-      answer: 3,
-      explanation: 'India joined Brazil\'s $125B Tropical Forest Forever Facility (TFFF) as an OBSERVER (not founding donor), and the EU set a 2040 target to cut net GHG emissions by 90% (not 75%)! Also note on p. 179: India #1 milk producer (247.87 MT, 2024–25); India gold reserves reached 880 MT (Nov 2025); Time Out happiest city in Asia = Mumbai; Amazon $35B by 2030 & Microsoft $17.5B (2026–29) in India; Maldives Hanimaadhoo Airport (India-assisted); 4,000-yr-old Dilmun temple found on Failaka Island (Kuwait); Bangladesh ICT sentenced Sheikh Hasina to death; DR Congo ex-Pres Joseph Kabila sentenced to death; Rabindranath Tagore bronze statue at Indian Embassy Beijing (sculptor Yuan Xikun); 3rd International Purple Fest (Panaji).',
-      hook: 'Maldives = 1st generational smoking ban (≥2007); Uruguay = 1st LatAm euthanasia; Shaikha Al Nowais = 1st woman UN Tourism SG; India–Bhutan rail = Kokrajhar–Gelephu & Banarhat–Samtse; EU 2040 = −90% GHG.'
+      cat: 'india_bilateral',
+      catLabel: 'India Bilateral & Neighbours',
+      page: 'p. 168',
+      badge: 'High Yield',
+      text: 'In September 2026, which country overtook the USA to become India\'s largest Liquefied Natural Gas (LNG) supplier, and in which Central American country did India open its first permanent resident diplomatic mission?',
+      options: ['Qatar; Panama', 'Oman; Costa Rica', 'UAE; Guatemala', 'Oman; El Salvador'],
+      answer: 1,
+      explanation: 'Oman overtook the USA in Sep 2026 as India\'s largest LNG supplier, and India opened its 1st permanent resident diplomatic mission in Costa Rica.',
+      hook: 'India\'s #1 LNG supplier (Sep 2026) = Oman; 1st permanent resident mission = Costa Rica.'
     },
     {
       id: 'c50_q15',
       cat: 'global_firsts_tech',
-      catLabel: 'Global Firsts, Sci-Tech & Infra',
-      page: 'p. 180',
-      badge: 'High Yield',
-      text: 'Consider the following September–October 2025 global records & milestones on p. 180:\n1. India was elected to the UN Human Rights Council (UNHRC) for 2026–2028 (India\'s 7th term) AND became the 1st nation to get exclusive rights to explore polymetallic sulphides on the Carlsberg Ridge (Indian Ocean, 15-yr ISA pact).\n2. China opened the world\'s highest bridge — Huajiang Grand Canyon Bridge (625m above Beipan River, Guizhou), unveiled the world\'s fastest bullet train CR450 (450 km/h), and launched the "K Visa" (1 Oct 2025) for young STEM talent.\n3. Saudi Arabia abolished its 50-year-old "Kafala" labour system; Palau held the world\'s 1st live underwater interview; Philippines opened SE Asia\'s 1st Coral Larvae Cryobank; Japan launched the world\'s 1st yen-backed stablecoin "JPYC".\n4. India overtook Japan to become the world\'s 3rd largest automobile market; California became the 3rd US state (after Pennsylvania & Connecticut) to declare Diwali a state holiday; Tuvalu became IUCN\'s 90th state member.\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements cover every key fact on p. 180! Also note: UN officially declared famine in Gaza (1st in Middle East); Burkina Faso banned homosexuality; Japan R&I upgraded India\'s sovereign rating BBB → BBB+; Asia\'s largest Rail Operations Command Centre (Sabarmati); India–UK Ramanujan Junior Researchers Programme (LIMS); TASL + Safran LEAP jet engine plant (Hyderabad); 12,000-yr-old T-pillar with human face at Karahantepe (Turkey); Pakistan offered Pasni Port (Balochistan) to USA; Haryana Ahirwali short film "Bakri" at Eurasia Film Fest.',
-      hook: 'UNHRC 2026–28 = India 7th term; Carlsberg Ridge = 1st nation; Huajiang Bridge = 625m (China); CR450 = 450 km/h; Saudi ended Kafala; India = 3rd auto market; JPYC = yen stablecoin.'
+      catLabel: 'Global Firsts & Sci-Tech',
+      page: 'p. 168',
+      badge: 'New 2026',
+      text: 'The world\'s largest all-electric battery-powered passenger ferry "China Zorrilla" began commercial service in October 2026 between which two countries?',
+      options: ['China and South Korea', 'Argentina and Uruguay', 'Norway and Denmark', 'Spain and Morocco'],
+      answer: 1,
+      explanation: '"China Zorrilla", the world\'s largest all-electric battery ferry, began passenger service between Argentina and Uruguay in October 2026.',
+      hook: 'World\'s largest battery ferry "China Zorrilla" = Argentina ↔ Uruguay.'
     },
     {
       id: 'c50_q16',
       cat: 'world_politics_laws',
-      catLabel: 'World Politics, Bans & Historic Laws',
+      catLabel: 'World Politics, Bans & Laws',
+      page: 'p. 168',
+      badge: 'BPSC Trap',
+      text: 'Which country was named Chair of the IMF & World Bank Group Board of Governors for 2027, and which non-NATO country became the first & only nation to join NATO NSPA\'s Support Cooperation Partnership (SCP)?',
+      options: [
+        'Pakistan (Ahad Khan Cheema); Ukraine (22 Oct 2026)',
+        'India; Sweden',
+        'Saudi Arabia; Ukraine',
+        'Pakistan; Japan'
+      ],
+      answer: 0,
+      explanation: 'Pakistan (Economic Affairs Minister Ahad Khan Cheema) was named 2027 Chair of the IMF & World Bank Board of Governors. Ukraine joined NATO NSPA\'s SCP on 22 Oct 2026 as the 1st and only non-NATO country.',
+      hook: 'IMF/WB 2027 Chair = Pakistan; 1st non-NATO in NATO NSPA SCP = Ukraine.'
+    },
+    {
+      id: 'c50_q17',
+      cat: 'world_politics_laws',
+      catLabel: 'World Politics, Bans & Laws',
+      page: 'p. 168',
+      badge: null,
+      text: 'Which European Prime Minister applied to trademark their voice at the EU Intellectual Property Office (EUIPO) to combat AI deepfakes, and which country\'s Parliament passed a social media ban for under-15s on 23 October 2026?',
+      options: [
+        'Italy PM Giorgia Meloni ("Io sono Giorgia"); Greece',
+        'France PM; Spain',
+        'UK PM; Greece',
+        'Italy PM Giorgia Meloni; Germany'
+      ],
+      answer: 0,
+      explanation: 'Italian PM Giorgia Meloni applied at EUIPO to trademark her voice ("Io sono Giorgia") against AI deepfakes. Greece passed a social media ban for under-15s on 23 Oct 2026.',
+      hook: 'Trademarked voice at EUIPO = Giorgia Meloni (Italy); Oct 2026 under-15 social media ban = Greece.'
+    },
+    {
+      id: 'c50_q18',
+      cat: 'india_bilateral',
+      catLabel: 'India Bilateral & Neighbours',
+      page: 'p. 169',
+      badge: 'High Yield',
+      text: 'Following the Pahalgam attack and suspension of the 1960 Indus Waters Treaty, India rejected the Hague Permanent Court of Arbitration (PCA) interim ruling regarding which hydroelectric project?',
+      options: ['Kishanganga Hydroelectric Project', 'Ratle Hydroelectric Project (Chenab River)', 'Pakal Dul Hydroelectric Project', 'Sawalkot Hydroelectric Project'],
+      answer: 1,
+      explanation: 'India rejected the Hague PCA\'s interim restrictions on the Ratle Hydroelectric Project on the Chenab River as interference in its sovereign affairs.',
+      hook: 'Hague PCA ruling rejected by India = Ratle Hydroelectric Project (Chenab).'
+    },
+    {
+      id: 'c50_q19',
+      cat: 'un_summits_treaties',
+      catLabel: 'UN, Summits & Treaties',
+      page: 'p. 169',
+      badge: 'High Yield',
+      text: 'At the 81st UNGA session (New York, Sep 2026), India co-launched the "Group of Friends on Safety and Security of Shipping and Seafarers (GoF on S4)" with which country, and what does the UNGA partnership "OneSCD" address?',
+      options: [
+        'Liberia; Sickle Cell Disease (SCD)',
+        'Panama; Sustainable Coastal Development',
+        'Singapore; Maritime Cyber Defence',
+        'Greece; Sickle Cell Disease (SCD)'
+      ],
+      answer: 0,
+      explanation: 'India & Liberia co-launched "GoF on S4" for maritime/seafarer security, and "OneSCD" targets global Sickle Cell Disease (SCD). India also co-founded "Partners for Multilateralism (P4M)".',
+      hook: '81st UNGA: GoF on S4 = India + Liberia; OneSCD = Sickle Cell Disease; P4M = Partners for Multilateralism.'
+    },
+    {
+      id: 'c50_q20',
+      cat: 'global_firsts_tech',
+      catLabel: 'Global Firsts & Sci-Tech',
+      page: 'p. 169',
+      badge: null,
+      text: 'What is the name of the first road bridge between Russia and North Korea inaugurated in September 2026 over the Tumen River, and what was India\'s rank in V-Dem\'s Electoral Democracy Index 2026?',
+      options: [
+        'Yakov Novichenko Bridge; India 106th out of 179 (Denmark #1)',
+        'Pyongyang–Vladivostok Bridge; India 92nd out of 179',
+        'Yakov Novichenko Bridge; India 85th out of 179',
+        'Amur Friendship Bridge; India 106th out of 179'
+      ],
+      answer: 0,
+      explanation: 'The Yakov Novichenko Road Bridge (over the Tumen River) is Russia & North Korea\'s first road bridge. In V-Dem Electoral Democracy Index 2026, Denmark ranked 1st and India 106th/179 (score 0.38).',
+      hook: 'Russia–N. Korea 1st road bridge = Yakov Novichenko (Tumen); V-Dem 2026 = India 106th (Denmark #1).'
+    },
+    {
+      id: 'c50_q21',
+      cat: 'world_politics_laws',
+      catLabel: 'World Politics, Bans & Laws',
+      page: 'p. 170',
+      badge: 'High Yield',
+      text: 'Which country became the FIRST in the Middle East to completely abolish the death penalty (August 2026), and which three countries signed the trilateral "Mecca Pact" mutual defence treaty?',
+      options: [
+        'Lebanon (1st Middle East to abolish death penalty); Pakistan, Saudi Arabia, and Turkey (Mecca Pact)',
+        'Jordan; Pakistan, UAE, and Turkey',
+        'Oman; Iran, Saudi Arabia, and Turkey',
+        'Lebanon; Egypt, Saudi Arabia, and Pakistan'
+      ],
+      answer: 0,
+      explanation: 'Lebanon\'s Parliament passed a law in Aug 2026 abolishing the death penalty (1st in the Middle East). Pakistan, Saudi Arabia, and Turkey signed the trilateral "Mecca Pact".',
+      hook: '1st Middle East no death penalty = Lebanon; Mecca Pact = Pakistan + Saudi Arabia + Turkey.'
+    },
+    {
+      id: 'c50_q22',
+      cat: 'india_bilateral',
+      catLabel: 'India Bilateral & Neighbours',
+      page: 'p. 170',
+      badge: null,
+      text: 'Which historic Sikkim pass reopened for India–China border trade after 6 years in August 2026, and which 5-nation African bloc signed PTA Terms of Reference with India?',
+      options: [
+        'Nathu La Pass; SACU (South Africa, Namibia, Botswana, Lesotho, Eswatini)',
+        'Jelep La Pass; ECOWAS',
+        'Nathu La Pass; EAC',
+        'Lipulekh Pass; SACU'
+      ],
+      answer: 0,
+      explanation: 'Nathu La Pass (Sikkim) reopened for India–China border trade after 6 years. India signed PTA Terms of Reference with the 5-member Southern African Customs Union (SACU).',
+      hook: 'Nathu La reopened after 6 yrs; India PTA ToR = SACU (5 nations).'
+    },
+    {
+      id: 'c50_q23',
+      cat: 'world_politics_laws',
+      catLabel: 'World Politics, Bans & Laws',
+      page: 'p. 171',
+      badge: 'High Yield',
+      text: 'Which country became the FIRST European Union nation to pass a bill banning social media for children under 15, and where was the World AI Cooperation Organisation (WAICO) launched with 29 founding countries?',
+      options: [
+        'France (1st EU under-15 ban); Shanghai, China (WAICO, 16 Jul 2026)',
+        'Germany; Geneva, Switzerland',
+        'Spain; New Delhi, India',
+        'France; Tokyo, Japan'
+      ],
+      answer: 0,
+      explanation: 'France became the 1st EU country to pass an under-15 social media ban bill. WAICO was officially launched in Shanghai (China) on 16 Jul 2026 with 29 founding nations.',
+      hook: '1st EU under-15 social media ban = France; WAICO HQ/launch = Shanghai (29 founders).'
+    },
+    {
+      id: 'c50_q24',
+      cat: 'rankings_heritage_bihar',
+      catLabel: 'Rankings, Heritage & Bihar',
+      page: 'p. 171',
+      badge: 'BPSC Trap',
+      text: 'Per UNODC, which country overtook Afghanistan to become the world\'s #1 illicit opium producer, and in the World Hydropower Outlook 2026, which rank did India reach after overtaking Russia?',
+      options: [
+        'Myanmar (#1 illicit opium); India 5th globally in hydropower',
+        'Laos (#1 illicit opium); India 4th globally in hydropower',
+        'Myanmar (#1 illicit opium); India 3rd globally in hydropower',
+        'Mexico (#1 illicit opium); India 5th globally in hydropower'
+      ],
+      answer: 0,
+      explanation: 'Myanmar overtook Afghanistan as the world\'s largest illicit opium producer (UNODC). In IHA\'s World Hydropower Outlook 2026, India added 4+ GW in 2025 to overtake Russia and rank 5th globally (China #1).',
+      hook: '#1 Illicit Opium = Myanmar (beat Afghanistan); Hydropower = India #5 (beat Russia).'
+    },
+    {
+      id: 'c50_q25',
+      cat: 'india_bilateral',
+      catLabel: 'India Bilateral & Neighbours',
+      page: 'p. 171',
+      badge: null,
+      text: 'Which country became the FIRST international buyer of India\'s indigenous "Astra" air-to-air missile (and agreed to co-develop Sabang deep-sea port near Malacca Strait), and which two European countries saw historic first-ever Indian Presidential visits by Droupadi Murmu in July 2026?',
+      options: [
+        'Indonesia; Moldova ("3Ts" roadmap) and North Macedonia',
+        'Philippines; Serbia and Croatia',
+        'Vietnam; Moldova and Bulgaria',
+        'Indonesia; Romania and Albania'
+      ],
+      answer: 0,
+      explanation: 'Indonesia became the 1st foreign buyer of India\'s Astra AAM and will co-develop Sabang Port with India. President Murmu made India\'s 1st-ever Presidential visits to Moldova & North Macedonia (and received Doctor Honoris Causa in Bucharest, Romania).',
+      hook: '1st foreign Astra missile buyer + Sabang port = Indonesia; Pres. Murmu historic visits = Moldova & North Macedonia.'
+    },
+    {
+      id: 'c50_q26',
+      cat: 'global_firsts_tech',
+      catLabel: 'Global Firsts & Sci-Tech',
+      page: 'p. 172',
+      badge: 'High Yield',
+      text: 'Which country is building "Onkalo", the world\'s first permanent underground repository for nuclear waste ("nuclear dustbin")?',
+      options: ['Sweden', 'Finland', 'France', 'Japan'],
+      answer: 1,
+      explanation: 'Finland is constructing "Onkalo", the world\'s first permanent underground nuclear waste repository.',
+      hook: '"Onkalo" (world\'s 1st nuclear waste dustbin) = FINLAND.'
+    },
+    {
+      id: 'c50_q27',
+      cat: 'un_summits_treaties',
+      catLabel: 'UN, Summits & Treaties',
+      page: 'p. 172',
+      badge: 'High Yield',
+      text: 'Five countries were elected as non-permanent members of the UN Security Council (term starting 1 January 2027), including which country elected for the FIRST time in its history?',
+      options: [
+        'Kyrgyzstan (alongside Austria, Portugal, Trinidad & Tobago, and Zimbabwe)',
+        'Uzbekistan (alongside Austria, Portugal, Trinidad & Tobago, and Zimbabwe)',
+        'Mongolia (alongside Austria, Spain, Jamaica, and Kenya)',
+        'Kyrgyzstan (alongside Sweden, Portugal, Barbados, and Ghana)'
+      ],
+      answer: 0,
+      explanation: 'Kyrgyzstan was elected to the UNSC for the 1st time ever, alongside Austria, Portugal, Trinidad & Tobago, and Zimbabwe (term begins 1 Jan 2027).',
+      hook: 'UNSC 2027–28: Kyrgyzstan (1st time ever!), Austria, Portugal, Trinidad & Tobago, Zimbabwe.'
+    },
+    {
+      id: 'c50_q28',
+      cat: 'un_summits_treaties',
+      catLabel: 'UN, Summits & Treaties',
+      page: 'p. 172',
+      badge: null,
+      text: 'At the 114th International Labour Conference (Geneva), ILO adopted the world\'s first global convention for which workforce, and what was India\'s rank in nuclear weapons in SIPRI Yearbook 2026?',
+      options: [
+        'Gig and Platform Workers; India 6th globally (Russia #1)',
+        'Domestic Workers; India 5th globally',
+        'Gig and Platform Workers; India 7th globally',
+        'Remote IT Workers; India 6th globally'
+      ],
+      answer: 0,
+      explanation: 'ILO adopted the first-ever global treaty on labour standards for gig & platform workers. SIPRI Yearbook 2026 ranked India 6th in nuclear weapons (Russia #1). Also on p. 172: Germany abolished airport transit visas for Indians; South Korea ex-Pres Yoon Suk-yeol sentenced to 30 extra yrs; Univ of Liverpool LoA for Bengaluru campus.',
+      hook: 'ILO 1st Convention = Gig & Platform Workers; SIPRI 2026 = India 6th; Germany dropped Indian transit visa.'
+    },
+    {
+      id: 'c50_q29',
+      cat: 'global_firsts_tech',
+      catLabel: 'Global Firsts & Sci-Tech',
+      page: 'p. 173',
+      badge: 'High Yield',
+      text: 'Which European country appointed the world\'s FIRST AI Minister — named "Diella" (meaning "Sun") — to combat corruption?',
+      options: ['Estonia', 'Albania', 'Finland', 'Greece'],
+      answer: 1,
+      explanation: 'Albania appointed the world\'s first AI Minister, "Diella" (meaning "Sun"), to fight corruption.',
+      hook: 'World\'s 1st AI Minister "Diella" (Sun) = ALBANIA.'
+    },
+    {
+      id: 'c50_q30',
+      cat: 'world_politics_laws',
+      catLabel: 'World Politics, Bans & Laws',
+      page: 'p. 173',
+      badge: 'High Yield',
+      text: 'Which Gulf country announced its withdrawal from BOTH OPEC and OPEC+ on 1 May 2026, and which South Asian neighbour became the 33rd country to generate nuclear electricity (2.4 GW Rooppur plant)?',
+      options: [
+        'UAE (leaving 11 OPEC / 21 OPEC+); Bangladesh (also 27th member of IBCA)',
+        'Qatar; Sri Lanka',
+        'Kuwait; Bangladesh',
+        'UAE; Nepal'
+      ],
+      answer: 0,
+      explanation: 'UAE exited OPEC & OPEC+ on 1 May 2026 (leaving 11 OPEC members; 21 in OPEC+). Bangladesh became the 33rd nuclear-power nation (Rooppur plant with Russia) and 27th member of India\'s IBCA (Saudi Arabia = 26th).',
+      hook: 'UAE exited OPEC/OPEC+; Bangladesh = 33rd nuclear power (Rooppur) & 27th IBCA.'
+    },
+    {
+      id: 'c50_q31',
+      cat: 'rankings_heritage_bihar',
+      catLabel: 'Rankings, Heritage & Bihar',
+      page: 'p. 173',
+      badge: null,
+      text: 'In QS World University Rankings 2027 (MIT #1 for 15th straight yr), which Indian institution ranked highest (118th), and where was the 52nd G7 Summit held in June 2026?',
+      options: [
+        'IIT Delhi (118th, followed by IIT Bombay 134th & IIT Madras 170th); Évian-les-Bains, France',
+        'IISc Bengaluru (118th); Nice, France',
+        'IIT Bombay (118th); Kananaskis, Canada',
+        'IIT Delhi (118th); Paris, France'
+      ],
+      answer: 0,
+      explanation: 'IIT Delhi topped India at 118th in QS 2027 (52 Indian institutions — 3rd globally). The 52nd G7 Summit took place in Évian-les-Bains, France (15–17 Jun 2026). Also on p. 173: Canada became 1st non-European nation at 8th EPC Summit (Yerevan); Shenzhen Univ built world\'s 1st zero-carbon Direct Coal Fuel Cell; China installed world\'s largest 16 MW floating wind turbine ("Three Gorges Pilot").',
+      hook: 'QS 2027 = IIT Delhi 118th; 52nd G7 = Évian-les-Bains (France); 16 MW floating wind = China.'
+    },
+    {
+      id: 'c50_q32',
+      cat: 'global_firsts_tech',
+      catLabel: 'Global Firsts & Sci-Tech',
+      page: 'p. 174',
+      badge: null,
+      text: 'Which country became the world\'s FIRST to launch a U6 GHz network reaching 10 Gbps speed, and which country topped Access Now\'s 2025 Internet Shutdown Report (with India 2nd)?',
+      options: [
+        'UAE (10 Gbps U6 GHz); Myanmar #1 (95 shutdowns vs India 65)',
+        'South Korea (10 Gbps); Iran #1',
+        'UAE (10 Gbps); Pakistan #1',
+        'Japan (10 Gbps); Myanmar #1'
+      ],
+      answer: 0,
+      explanation: 'UAE launched the world\'s 1st U6 GHz network hitting 10 Gbps. Access Now 2025 ranked Myanmar #1 (95 shutdowns) and India #2 (65). Also on p. 174: France repealed colonial-era "Code Noir"; IIT Kanpur Director Prof. Manindra Agrawal elected FRS London; UNESCO+Sikkim+Airbnb documenting Lepcha "Ru-Soam" bridges; Zimbabwe 500 MW floating solar on Lake Kariba; South Korea Pres Lee Jae-myung visited India ($54B trade target by 2030).',
+      hook: '1st 10 Gbps U6 GHz = UAE; Internet Shutdowns 2025 = #1 Myanmar (95), #2 India (65); Prof. Manindra Agrawal = FRS.'
+    },
+    {
+      id: 'c50_q33',
+      cat: 'rankings_heritage_bihar',
+      catLabel: 'Rankings, Heritage & Bihar',
+      page: 'p. 175',
+      badge: 'Bihar Special',
+      text: 'Which state is currently India\'s #1 Mushroom Producer (45,000 tonnes) AND became the FIRST state where India launched organised & structured pulses procurement under Atmanirbhar Pulses Mission (2025–31)?',
+      options: ['Madhya Pradesh', 'Bihar', 'Andhra Pradesh', 'Uttar Pradesh'],
+      answer: 1,
+      explanation: 'Double Bihar goldmine on p. 175! Bihar is India\'s #1 mushroom-producing state (45,000 tonnes; Andhra Pradesh is launching a ₹13,000 cr Mushroom Mission to compete) AND the 1st state for organised pulses procurement under Atmanirbhar Pulses Mission (2025–31)!',
+      hook: 'BIHAR = #1 Mushroom Producer (45,000T) + 1st state for organised pulses procurement under Atmanirbhar Pulses Mission!'
+    },
+    {
+      id: 'c50_q34',
+      cat: 'world_politics_laws',
+      catLabel: 'World Politics, Bans & Laws',
+      page: 'p. 175',
+      badge: 'High Yield',
+      text: 'Which country became the world\'s FIRST to legally enact paid "Climate Leave" for workers, and which city was named UNESCO "World Book Capital 2026"?',
+      options: [
+        'Spain (1st Climate Leave); Rabat, Morocco (World Book Capital 2026)',
+        'France (1st Climate Leave); Rio de Janeiro, Brazil',
+        'Spain (1st Climate Leave); Strasbourg, France',
+        'Portugal (1st Climate Leave); Rabat, Morocco'
+      ],
+      answer: 0,
+      explanation: 'Spain became the 1st country to enact official Climate Leave. UNESCO named Rabat (Morocco) World Book Capital 2026. Also on p. 175: UK passed "Smoke-free Generation" law (born ≥1 Jan 2009); Scotland 1st UK nation to legalise Alkaline Hydrolysis; Japan lifted 80-yr lethal weapons export ban; Argentina withdrew from WHO (Mar 2026); UAE launched Dubai Vertiport & 1st Sovereign Financial Cloud; Canada PM Mark Carney signed 10-yr uranium deal with India ($50B target by 2030).',
+      hook: '1st Climate Leave = Spain; World Book Capital 2026 = Rabat (Morocco); UK Smoke-free = born ≥2009; Argentina left WHO.'
+    },
+    {
+      id: 'c50_q35',
+      cat: 'global_firsts_tech',
+      catLabel: 'Global Firsts & Sci-Tech',
+      page: 'p. 176',
+      badge: 'High Yield',
+      text: 'Which country enacted the world\'s FIRST comprehensive "AI Basic Act", and where was the world\'s oldest known rock art (a 67,800-year-old hand stencil) discovered?',
+      options: [
+        'South Korea (1st AI Basic Act); Liang Metanduno cave, Muna Island, Sulawesi (Indonesia)',
+        'Japan (1st AI Basic Act); Borneo (Indonesia)',
+        'South Korea (1st AI Basic Act); Bhimbetka (India)',
+        'Singapore (1st AI Basic Act); Sulawesi (Indonesia)'
+      ],
+      answer: 0,
+      explanation: 'South Korea enacted the world\'s 1st comprehensive AI Basic Act. The 67,800-year-old hand stencil was discovered in Liang Metanduno cave, Sulawesi (Indonesia). Also on p. 176: Walmart = 1st $1T retail firm; Denmark = 1st EU country certified for EMTCT (HIV & Syphilis); Chile = 1st Americas country to eliminate Leprosy; India overtook China as #1 cotton products exporter to USA (2025); Slovenia = 1st EU country with fuel rationing.',
+      hook: '1st AI Basic Act = South Korea; Oldest rock art (67,800 yrs) = Sulawesi (Indonesia); Denmark = 1st EU EMTCT; Chile = 1st Americas Leprosy-free.'
+    },
+    {
+      id: 'c50_q36',
+      cat: 'world_politics_laws',
+      catLabel: 'World Politics, Bans & Laws',
+      page: 'p. 177',
+      badge: 'High Yield',
+      text: 'On 1 January 2026, which country became the 21st member of the Eurozone, alongside the European Union enforcing the world\'s FIRST carbon border tax (CBAM)?',
+      options: ['Romania', 'Bulgaria', 'Croatia', 'Poland'],
+      answer: 1,
+      explanation: 'On 1 January 2026, Bulgaria became the 21st Eurozone member, and the EU enforced the Carbon Border Adjustment Mechanism (CBAM) on high-carbon imports (steel, cement, aluminium).',
+      hook: '1 Jan 2026: Bulgaria = 21st Eurozone + EU CBAM (1st carbon border tax) live!'
+    },
+    {
+      id: 'c50_q37',
+      cat: 'world_politics_laws',
+      catLabel: 'World Politics, Bans & Laws',
+      page: 'p. 177',
+      badge: 'BPSC Trap',
+      text: 'Which country became the world\'s FIRST to end traditional postal mail delivery, which country granted legal protection to stingless bees, and which country first recognised Somaliland as an independent state?',
+      options: [
+        'Denmark (ended postal mail); Peru (stingless bees); Israel (recognised Somaliland)',
+        'Sweden (ended postal mail); Brazil (stingless bees); UAE (recognised Somaliland)',
+        'Denmark (ended postal mail); Ecuador (stingless bees); USA (recognised Somaliland)',
+        'Finland (ended postal mail); Peru (stingless bees); Israel (recognised Somaliland)'
+      ],
+      answer: 0,
+      explanation: 'Exact p. 177 world firsts: Denmark ended traditional postal mail; Peru granted legal rights to stingless bees; Israel became the 1st country to formally recognise Somaliland.',
+      hook: 'Denmark = ended post; Peru = stingless bee rights; Israel = 1st to recognise Somaliland.'
+    },
+    {
+      id: 'c50_q38',
+      cat: 'global_firsts_tech',
+      catLabel: 'Global Firsts & Sci-Tech',
+      page: 'p. 177',
+      badge: null,
+      text: 'Which two countries became the world\'s FIRST to ban xAI\'s chatbot Grok, and where did China open the world\'s longest expressway tunnel ("Tianshan Shengli Tunnel", 22.13 km)?',
+      options: [
+        'Malaysia and Indonesia; Xinjiang (China)',
+        'Singapore and Vietnam; Tibet (China)',
+        'Malaysia and Thailand; Sichuan (China)',
+        'Indonesia and Philippines; Xinjiang (China)'
+      ],
+      answer: 0,
+      explanation: 'Malaysia & Indonesia became the 1st countries to ban Grok. China opened the 22.13 km Tianshan Shengli Tunnel in Xinjiang (and hit 700 km/h in 2s on its maglev train). Also on p. 177: Melania Trump = 1st US First Lady to chair a UNSC session; US $12B "Project Vault" for critical minerals; WEF picked Andhra Pradesh for India\'s 3rd IR 4.0 Centre (after Mumbai & Telangana); EU designated Iran\'s IRGC a terrorist group.',
+      hook: '1st Grok ban = Malaysia & Indonesia; Longest expressway tunnel = Tianshan Shengli (22.13 km, Xinjiang); 3rd WEF IR 4.0 = Andhra Pradesh.'
+    },
+    {
+      id: 'c50_q39',
+      cat: 'un_summits_treaties',
+      catLabel: 'UN, Summits & Treaties',
+      page: 'p. 178',
+      badge: 'High Yield',
+      text: 'On 17 January 2026, which historic legally binding ocean biodiversity treaty entered into force, and which country officially joined India\'s Indo-Pacific Oceans Initiative (IPOI)?',
+      options: [
+        'High Seas Treaty (BBNJ); Spain',
+        'Antarctic Marine Treaty; Italy',
+        'High Seas Treaty (BBNJ); Germany',
+        'UNCLOS III Amendment; Portugal'
+      ],
+      answer: 0,
+      explanation: 'The legally binding High Seas Treaty entered into force on 17 Jan 2026, and Spain formally joined India\'s IPOI.',
+      hook: 'High Seas Treaty entered force = 17 Jan 2026; Spain joined India\'s IPOI.'
+    },
+    {
+      id: 'c50_q40',
+      cat: 'rankings_heritage_bihar',
+      catLabel: 'Rankings, Heritage & Bihar',
+      page: 'p. 178',
+      badge: 'High Yield',
+      text: 'Per the UN World Urbanisation Prospects 2025, which city officially became the world\'s most populous city, and which country\'s cuisine became the FIRST national cuisine inscribed on UNESCO\'s Intangible Cultural Heritage list?',
+      options: [
+        'Jakarta (Indonesia); Italian Cuisine (at 20th IGC, New Delhi)',
+        'Tokyo (Japan); French Cuisine',
+        'New Delhi (India); Indian Cuisine',
+        'Jakarta (Indonesia); Japanese Cuisine'
+      ],
+      answer: 0,
+      explanation: 'Jakarta officially became the world\'s most populous city (UN WUP 2025). At UNESCO\'s 20th IGC in New Delhi, Italian Cuisine became the world\'s 1st national cuisine on the ICH list. Also on p. 178: Sunita Williams retired (27 yrs, 608 days in space); Japan restarted Kashiwazaki-Kariwa (world\'s largest nuclear plant) after 15 yrs; Dr. B.R. Ambedkar statue unveiled at UNESCO HQ Paris; CEC Gyanesh Kumar chaired International IDEA (Sweden); Sudan approved Russia\'s 1st African naval base.',
+      hook: 'World\'s #1 populous city = Jakarta; 1st national cuisine on UNESCO ICH = Italian Cuisine; Sunita Williams retired (608 days).'
+    },
+    {
+      id: 'c50_q41',
+      cat: 'world_politics_laws',
+      catLabel: 'World Politics, Bans & Laws',
+      page: 'p. 179',
+      badge: 'High Yield',
+      text: 'Which country became the world\'s FIRST to enforce a generational smoking ban (barring anyone born on/after 1 Jan 2007), and which country became the FIRST in Latin America to legalise euthanasia?',
+      options: [
+        'Maldives (generational smoking ban); Uruguay (euthanasia)',
+        'New Zealand (smoking ban); Colombia (euthanasia)',
+        'Maldives (smoking ban); Chile (euthanasia)',
+        'Bhutan (smoking ban); Uruguay (euthanasia)'
+      ],
+      answer: 0,
+      explanation: 'Maldives enforced the world\'s 1st generational smoking ban (born ≥1 Jan 2007), and Uruguay became the 1st Latin American country to legalise euthanasia. Also on p. 179: Shaikha Al Nowais (UAE) = 1st woman Secretary-General of UN Tourism; Bangladesh = 1st South Asian (56th global) in UN Water Convention; EU 2040 target = −90% net GHG; India joined Brazil\'s $125B TFFF as Observer.',
+      hook: '1st generational smoking ban = Maldives (≥2007); 1st LatAm euthanasia = Uruguay; 1st woman UN Tourism SG = Shaikha Al Nowais (UAE).'
+    },
+    {
+      id: 'c50_q42',
+      cat: 'india_bilateral',
+      catLabel: 'India Bilateral & Neighbours',
+      page: 'p. 179',
+      badge: 'High Yield',
+      text: 'India and Bhutan signed their FIRST cross-border railway MoU for which two railway lines?',
+      options: [
+        'Kokrajhar (Assam)–Gelephu (~70 km) and Banarhat (West Bengal)–Samtse (20 km)',
+        'Guwahati–Thimphu and Siliguri–Paro',
+        'Alipurduar–Phuentsholing and Bongaigaon–Gelephu',
+        'Raxaul–Gelephu and Jalpaiguri–Samtse'
+      ],
+      answer: 0,
+      explanation: 'The first India–Bhutan cross-border railway MoU covers Kokrajhar (Assam)–Gelephu (~70 km) and Banarhat (WB)–Samtse (20 km). Also on p. 179: India assumed Kimberley Process Chair (1 Jan 2026); India upgraded its Kabul technical mission back to Embassy status after 4 yrs; India #1 milk producer (247.87 MT) & gold reserves reached 880 MT.',
+      hook: '1st India–Bhutan rail links = Kokrajhar–Gelephu (70 km) & Banarhat–Samtse (20 km).'
+    },
+    {
+      id: 'c50_q43',
+      cat: 'global_firsts_tech',
+      catLabel: 'Global Firsts & Sci-Tech',
+      page: 'p. 180',
+      badge: 'High Yield',
+      text: 'Where did China open the world\'s highest bridge (625 m above the Beipan River), and which Gulf nation abolished its 50-year-old "Kafala" labour sponsorship system?',
+      options: [
+        'Huajiang Grand Canyon Bridge (Guizhou, China); Saudi Arabia',
+        'Duge Bridge (Yunnan, China); Qatar',
+        'Huajiang Grand Canyon Bridge (Guizhou, China); UAE',
+        'Beipanjiang Bridge (Sichuan, China); Oman'
+      ],
+      answer: 0,
+      explanation: 'China opened the 625m-high Huajiang Grand Canyon Bridge in Guizhou (and unveiled 450 km/h CR450 bullet train & K Visa). Saudi Arabia abolished its 50-yr Kafala system. Also on p. 180: India elected to UNHRC 2026–28 (7th term); India 1st nation with exclusive Carlsberg Ridge polymetallic sulphide rights; India overtook Japan as 3rd largest auto market; Japan launched 1st yen stablecoin "JPYC"; California = 3rd US state declaring Diwali holiday.',
+      hook: 'World\'s highest bridge = Huajiang Grand Canyon (625m, Guizhou); Saudi ended Kafala; India = 1st Carlsberg Ridge + 3rd auto market.'
+    },
+    {
+      id: 'c50_q44',
+      cat: 'world_politics_laws',
+      catLabel: 'World Politics, Bans & Laws',
       page: 'pp. 181–182',
       badge: 'High Yield',
-      text: 'Match the final July–September 2025 international milestones on pp. 181–182:\n1. Russia became the FIRST country to officially recognise the Taliban government in Afghanistan (Jul 2025) AND withdrew from the 1987 INF Treaty; China began building the world\'s largest hydropower dam on the Yarlung Tsangpo River in Tibet.\n2. Namibia became the 1st African country to adopt India\'s UPI (Qatar = 8th nation via QDF Hamad Airport); UK announced lowering voting age from 18 to 16; South Korea banned mobile phones in classrooms from March 2026; Brazil\'s ex-Pres. Jair Bolsonaro was sentenced to 27 yrs 3 months.\n3. Global Rankings & Cities: Delhi = world\'s most affordable student city (QS Best Student Cities 2026); Zurich = #1 IMD Smart City Index 2025; Dubai Airport = world\'s 1st AI-powered immigration corridor; India = 5th biofuel producer & 4th consumer (World Energy Statistical Review 2025); SAIL opened its 1st overseas office in Dubai.\n4. India Diplomacy & Infra: India\'s 1st high-speed rail test track (220 km/h) at Nawa, Didwana–Kuchaman (Rajasthan); India to host 5th Coast Guard Global Summit 2027 (Chennai); India = Chief Guest at 38th Bogotá Book Fair 2026; India elected AIBD President (3rd straight term); NATO new logistics HQ = Enköping (Sweden); 10th Quad FMs launched "Quad Critical Minerals Initiative"; Sri Lanka = 3rd South Asian country with Starlink (after Bhutan & Bangladesh).\nHow many of these 4 groups are completely accurate?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four groups cover every remaining net-new international event on pp. 181–182! Also note: France recognised Palestine (140+ nations); Turkey tested non-nuclear bombs GAZAP & NEB-2 Ghost; Hong Kong Stablecoin Ordinance (1 Aug 2025); Chinese scientists converted CO2/methanol to white sugar; USA "One Big Beautiful Bill (OBBB)"; Rwanda–DR Congo US-brokered peace deal; PM Modi awarded Key to the City of Buenos Aires (1st bilateral Argentina visit in 57 yrs) & addressed Ghana & T&T parliaments; Thailand\'s new PM Anutin Charnvirakul (after Paetongtarn Shinawatra suspended); Indian Tricolour hoisted on Seattle Space Needle (1st foreign flag); Assamese film "Goodbye Guruji" at Paris Gange Sur Seine.',
-      hook: 'Russia = 1st to recognise Taliban + left INF; Yarlung Tsangpo = world\'s largest dam; Namibia = 1st African UPI; UK voting age 18→16; Delhi = #1 affordable student city; 1st HSR test track = Nawa (RJ).'
+      text: 'Which country became the FIRST in the world to officially recognise the Taliban government in Afghanistan (July 2025), and which country became the FIRST African nation to adopt India\'s UPI?',
+      options: [
+        'Russia (1st to recognise Taliban, also exited 1987 INF Treaty); Namibia (1st African UPI)',
+        'China; Kenya',
+        'Pakistan; Mauritius',
+        'Russia; South Africa'
+      ],
+      answer: 0,
+      explanation: 'Russia became the 1st country to formally recognise the Taliban government (Jul 2025) and withdrew from the 1987 INF Treaty. Namibia became the 1st African nation to adopt UPI.',
+      hook: '1st to recognise Taliban = Russia; 1st African UPI = Namibia.'
+    },
+    {
+      id: 'c50_q45',
+      cat: 'infra_econ_sci',
+      catLabel: 'Global Firsts & Sci-Tech',
+      page: 'pp. 181–182',
+      badge: null,
+      text: 'Where is India building its FIRST High-Speed Rail Test Track (220 km/h), and which city was ranked the world\'s most affordable student city in QS Best Student Cities 2026?',
+      options: [
+        'Nawa, Didwana–Kuchaman district (Rajasthan); New Delhi',
+        'Surat (Gujarat); Bengaluru',
+        'Nawa (Rajasthan); Mumbai',
+        'Jaipur (Rajasthan); New Delhi'
+      ],
+      answer: 0,
+      explanation: 'India\'s 1st HSR test track (220 km/h) is at Nawa (Didwana–Kuchaman, Rajasthan). Delhi ranked #1 globally as the most affordable student city (QS 2026). Also on pp. 181–182: China began building world\'s largest dam on Yarlung Tsangpo (Tibet); UK lowering voting age 18→16; Dubai Airport 1st AI immigration corridor; SAIL 1st overseas office in Dubai; 5th Coast Guard Global Summit 2027 in Chennai; Sri Lanka 3rd South Asian country with Starlink; 10th Quad FMs launched Quad Critical Minerals Initiative.',
+      hook: '1st HSR Test Track = Nawa (Rajasthan); #1 Affordable Student City = Delhi; Yarlung Tsangpo = world\'s largest dam (Tibet).'
     }
   ]
 });
