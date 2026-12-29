@@ -2,8 +2,8 @@ window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
 window.BPSC_CHAPTERS.push({
   id: 'ch01a_pib_part1',
   chapterNumber: '1A',
-  title: 'PIB All Out — Part 1 (pp. 3–12)',
-  subtitle: 'Zero-omission coverage of all ~90 PIB topics: NHTS, UPI@10, IEMI (Bihar 18th), Article 371(K), Sarnath 45th UNESCO, Bills, Tech & Summits',
+  title: 'PIB All Out — Part 1 (pp. 3–12 · Standalone)',
+  subtitle: '34 crisp standalone BPSC MCQs covering every PIB box on pp. 3–12: NHTS, UPI@10, IEMI (Bihar 18th), Art. 371(K), Sarnath 45th UNESCO, Bills & Summits',
   source: 'Edu Teria Ch. 1 (pp. 3–12)',
   categories: [
     { id: 'governance', label: 'Governance, Bills & Schemes' },
@@ -18,157 +18,167 @@ window.BPSC_CHAPTERS.push({
       cat: 'infra_econ',
       catLabel: 'Economy, Infra & Surveys',
       page: 'p. 3',
-      badge: 'BPSC Trap',
-      text: 'Consider the following statements about India\'s first National Household Travel Survey (NHTS) and UPI\'s 10-year milestone:\n1. NHTS (July 2025–June 2026) was released by NSO under MoSPI and defines a "trip" as travel exceeding 1 km.\n2. In NHTS, two-wheelers (42.6%) are the most used mode for commuting to work, while buses (55.8%) and rail (17.7%) lead overnight trips.\n3. UPI completed 10 years on 25 August 2026, rising from 1.78 crore annual transactions (FY 2016–17) to over 24,162 crore (FY 2025–26), holding ~49% of global real-time payments per IMF.\n4. UPI is currently operational or linked across 11 countries including France, UAE, Qatar, Cambodia, Greece, and Maldives.\nWhich of the statements given above are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements are exact Edu Teria p. 3 facts. UPI (launched 25 Aug 2016 by NPCI under RBI) is active/linked in 11 countries: Bhutan, Singapore, France, UAE, Nepal, Mauritius, Sri Lanka, Qatar, Cambodia, Greece, and Maldives.',
-      hook: 'NHTS: >1 km = trip, 42.6% 2W work, 55.8% bus / 17.7% rail overnight; UPI@10 (25 Aug 2026) = 24,162 cr+ txns, ~49% global RTP (IMF), 11 countries.'
+      badge: 'High Yield',
+      text: 'In India\'s first National Household Travel Survey (NHTS, Jul 2025–Jun 2026 by NSO/MoSPI), travel exceeding what distance is defined as a "trip", and which mode leads work commutes?',
+      options: [
+        'Exceeding 1 km; Two-wheelers lead work commutes (42.6%), while buses (55.8%) & rail (17.7%) lead overnight trips',
+        'Exceeding 5 km; Buses lead work commutes',
+        'Exceeding 2 km; Two-wheelers lead work commutes (55.8%)',
+        'Exceeding 1 km; Rail leads overnight trips (55.8%)'
+      ],
+      answer: 0,
+      explanation: 'NHTS defines a trip as >1 km; two-wheelers (42.6%) lead work commutes, while buses (55.8%) & rail (17.7%) lead overnight trips.',
+      hook: 'NHTS (NSO): >1 km = trip; Work = 42.6% 2W; Overnight = 55.8% bus, 17.7% rail.'
     },
     {
       id: 'c1a_q02',
       cat: 'infra_econ',
       catLabel: 'Economy, Infra & Surveys',
       page: 'p. 3',
-      badge: 'New 2026',
-      text: 'Match the following October 2026 Union Cabinet approvals with their exact outlays / mandates:\n1. SME Growth Fund (SGF) — ₹10,000 crore direct equity commitment (Budget 2026–27)\n2. Integrated Transport & Logistics Authority (ITLA) — SPV (6 Oct 2026) for ≥10-yr National Transport Master Plan & >₹500 cr central projects\n3. PM Viksit Gram Swaraj Yojana (PM-VGSY) — ₹7,395.55 crore (2026–27 to 2030–31) for 2.55 lakh+ panchayats & ~32 lakh elected reps\nWhich of the pairs above are correctly matched?',
-      options: ['1 and 2 only', '2 and 3 only', '1 and 3 only', '1, 2 and 3'],
-      answer: 3,
-      explanation: 'All three are exact matches from p. 3. ITLA will also build a National Transport Data Repository integrating GSTN, FASTag, Vahan, GPS, and urban traffic systems; PM-VGSY was approved on 28 Oct 2026.',
-      hook: 'SGF = ₹10,000 cr equity; ITLA (6 Oct 2026) = SPV >₹500 cr projects; PM-VGSY (28 Oct 2026) = ₹7,395.55 cr for 32L panchayat reps.'
+      badge: 'High Yield',
+      text: 'UPI completed 10 years on 25 August 2026 (rising from 1.78 cr to 24,162 cr+ annual txns). Per IMF, what share of global real-time payments does UPI hold, and across how many countries is it linked?',
+      options: ['~49% of global real-time payments; 11 countries', '~35% of global real-time payments; 7 countries', '~60% of global real-time payments; 15 countries', '~49% of global real-time payments; 8 countries'],
+      answer: 0,
+      explanation: 'UPI holds ~49% of global real-time payments (IMF) and operates/links across 11 countries: Bhutan, Singapore, France, UAE, Nepal, Mauritius, Sri Lanka, Qatar, Cambodia, Greece, and Maldives.',
+      hook: 'UPI@10 (25 Aug 2026): 24,162 cr+ txns, ~49% global RTP (IMF), 11 countries.'
     },
     {
       id: 'c1a_q03',
+      cat: 'infra_econ',
+      catLabel: 'Economy, Infra & Surveys',
+      page: 'p. 3',
+      badge: 'New 2026',
+      text: 'What are the outlays/mandates of the SME Growth Fund (SGF), ITLA (6 Oct 2026), and PM Viksit Gram Swaraj Yojana (PM-VGSY, 28 Oct 2026)?',
+      options: [
+        'SGF: ₹10,000 cr equity | ITLA: SPV for ≥10-yr transport master plan & >₹500 cr projects | PM-VGSY: ₹7,395.55 cr (2026–31) for 2.55L+ panchayats',
+        'SGF: ₹5,000 cr | ITLA: >₹1,000 cr projects | PM-VGSY: ₹15,000 cr',
+        'SGF: ₹10,000 cr | ITLA: Urban rail only | PM-VGSY: ₹7,395.55 cr',
+        'SGF: ₹20,000 cr | ITLA: SPV for >₹500 cr projects | PM-VGSY: ₹5,000 cr'
+      ],
+      answer: 0,
+      explanation: 'Exact p. 3 Cabinet approvals: SGF ₹10,000 cr direct equity; ITLA SPV for >₹500 cr projects (integrating GSTN/FASTag/Vahan/GPS); PM-VGSY ₹7,395.55 cr for ~32L elected panchayat reps.',
+      hook: 'SGF = ₹10,000 cr; ITLA = SPV >₹500 cr; PM-VGSY = ₹7,395.55 cr (32L panchayat reps).'
+    },
+    {
+      id: 'c1a_q04',
       cat: 'env_energy',
       catLabel: 'Environment, Energy & Water',
       page: 'p. 3',
       badge: null,
-      text: 'Which of the following statements about India\'s October 2026 environmental & maritime milestones is INCORRECT?',
+      text: 'Where is the headquarters of SIOFA (which India joined as full member on 14 Oct 2026), and who developed the SKOCH Gold-winning coal mine repurposing tool "SUVIKALP"?',
       options: [
-        'On 14 October 2026, India approved full membership of the Southern Indian Ocean Fisheries Agreement (SIOFA), headquartered at Le Port, Réunion Island (France).',
-        'At CBD COP-17 in Yerevan (Armenia) on 28 October 2026, India released the I-OECM Guidelines 2026 to advance the KMGBF 30x30 target.',
-        'CBD COP-18 in 2028 will be hosted by Quito, Ecuador.',
-        'SUVIKALP is a coal-mine repurposing tool developed by NITI Aayog that won the SKOCH Platinum Award in 2026.'
-      ],
-      answer: 3,
-      explanation: 'SUVIKALP was developed by the Coal Controller\'s Organisation (CCO) under the Ministry of Coal (not NITI Aayog), linked with the PRISM (Post-Mining Repurposing Implementation Strategy Model) framework, and won the SKOCH Gold Award 2026.',
-      hook: 'SIOFA HQ = Le Port (Réunion); CBD COP-17 = Yerevan (I-OECM 2026), COP-18 = Quito 2028; SUVIKALP = CCO (Coal Min) + PRISM + SKOCH Gold.'
-    },
-    {
-      id: 'c1a_q04',
-      cat: 'global_culture',
-      catLabel: 'Global Ties, UNESCO & Culture',
-      page: 'p. 3',
-      badge: null,
-      text: 'Which four countries signed the "Badr MoU" in Doha on 21 October 2026 for joint arms production, defence tech transfer, and military training, and where was World Health Summit 2026 held?',
-      options: [
-        'Qatar, Turkey, Pakistan, and Indonesia; World Health Summit 2026 was held in Berlin, Germany (11–13 Oct 2026)',
-        'Saudi Arabia, Turkey, Pakistan, and Malaysia; World Health Summit 2026 was held in Geneva, Switzerland',
-        'Qatar, Iran, Pakistan, and Egypt; World Health Summit 2026 was held in Vienna, Austria',
-        'UAE, Turkey, Pakistan, and Indonesia; World Health Summit 2026 was held in Berlin, Germany'
+        'Le Port, Réunion Island (France); Coal Controller\'s Organisation (CCO, Ministry of Coal — linked to PRISM)',
+        'Port Louis, Mauritius; NITI Aayog',
+        'Le Port, Réunion Island; Coal India Limited',
+        'Victoria, Seychelles; CCO (Ministry of Coal)'
       ],
       answer: 0,
-      explanation: 'Qatar, Turkey, Pakistan, and Indonesia signed the Badr MoU in Doha on 21 Oct 2026 (named after the full moon / historic Battle of Badr). World Health Summit 2026 (est. 2009) took place 11–13 Oct 2026 in Berlin under the theme "From Crisis to Resilience: Innovating for Health".',
-      hook: 'Badr MoU (Doha, 21 Oct 2026) = Qatar + Turkey + Pakistan + Indonesia; WHS 2026 = Berlin ("From Crisis to Resilience: Innovating for Health").'
+      explanation: 'SIOFA HQ = Le Port, Réunion Island (France); SUVIKALP = CCO (Ministry of Coal) linked with PRISM model. Also on p. 3: CBD COP-17 (Yerevan, Armenia — India released I-OECM Guidelines 2026; COP-18 in 2028 = Quito, Ecuador); Badr MoU (Doha: Qatar, Turkey, Pakistan, Indonesia); World Health Summit 2026 (Berlin).',
+      hook: 'SIOFA HQ = Réunion Island; SUVIKALP = CCO (Coal Min); CBD COP-17 = Yerevan, COP-18 = Quito; Badr MoU = Qatar-Turkey-Pak-Indonesia.'
     },
     {
       id: 'c1a_q05',
-      cat: 'governance',
-      catLabel: 'Governance, Bills & Schemes',
-      page: 'p. 4',
-      badge: 'Bihar Special',
-      text: 'Consider the following statements regarding e-Shram@5, Make in India@12, and Nasha Mukt Yuva:\n1. e-Shram completed 5 years on 26 August 2026 with 31.89 crore+ unorganised workers (54.28% women, 45.72% men); top states include UP, Bihar, WB, MP, and Maharashtra.\n2. The 100-week "Nasha Mukt Yuva Viksit Bharat Sankalp Abhiyan" was launched by PM Modi on 2 August 2026.\n3. Make in India completed 12 years (launched 25 Sep 2014): electronics production jumped from ₹1.9 lakh cr (2014–15) to ₹13.11 lakh cr (2025–26), mobile phones hit ₹6.27 lakh cr, and indigenous defence production reached ₹1.78 lakh cr.\nWhich statements are correct?',
-      options: ['1 and 2 only', '2 and 3 only', '1 and 3 only', '1, 2 and 3'],
-      answer: 3,
-      explanation: 'All three statements are exact Edu Teria p. 4 data. Note Bihar is explicitly among the top e-Shram registration states alongside UP, WB, MP, and Maharashtra.',
-      hook: 'e-Shram@5 = 31.89 cr (54.28% F, Bihar in top 5); Nasha Mukt Yuva = 100-week (2 Aug 2026); Make in India@12 = Electronics ₹13.11L cr, Mobile ₹6.27L cr, Defence ₹1.78L cr.'
-    },
-    {
-      id: 'c1a_q06',
       cat: 'infra_econ',
       catLabel: 'Economy, Infra & Surveys',
       page: 'p. 4',
       badge: 'Bihar Special',
-      text: 'In NITI Aayog\'s India Electric Mobility Index (IEMI) 2025 (2nd edition, released Sep 2026 with WRI India across 36 states/UTs), what was Bihar\'s rank and score?',
+      text: 'In NITI Aayog\'s India Electric Mobility Index (IEMI) 2025 (2nd ed, Sep 2026 with WRI India), what was BIHAR\'s rank and score?',
       options: [
-        '18th rank with 40 points (improving 8 places from 26th / 30 points in 2024)',
-        '12th rank with 52 points (Front Runner category)',
-        '26th rank with 30 points (Aspirant category)',
-        '22nd rank with 38 points (improving 4 places from 2024)'
+        '18th with 40 points (jumping 8 spots from 26th / 30 points in 2024)',
+        '12th with 52 points',
+        '26th with 30 points',
+        '20th with 38 points'
       ],
       answer: 0,
-      explanation: 'Bihar ranked 18th with 40 points (Emerging Performer: 35–49), climbing 8 spots from 26th (30 points) in 2024. Top 5: Delhi, Maharashtra, Karnataka, Chandigarh, Goa. Weightages across 3 themes/16 indicators: Transport Electrification (50%), Charging Infra Readiness (30%), EV R&I (20%).',
-      hook: 'IEMI 2025 (NITI+WRI): Bihar = 18th (40 pts, +8 jump from 26th/30); Top 5 = DL, MH, KA, CH, GA; Weights = 50% / 30% / 20%.'
+      explanation: 'Bihar ranked 18th (40 pts, Emerging Performer: 35–49), improving 8 spots from 26th (30 pts) in 2024! Top 5: Delhi, Maharashtra, Karnataka, Chandigarh, Goa (Weights: Electrification 50%, Charging 30%, EV R&I 20%).',
+      hook: 'IEMI 2025 (NITI+WRI): BIHAR = 18th (40 pts, +8 jump from 26th); Top 5 = DL, MH, KA, CH, GA.'
+    },
+    {
+      id: 'c1a_q06',
+      cat: 'governance',
+      catLabel: 'Governance, Bills & Schemes',
+      page: 'p. 4',
+      badge: 'Bihar Special',
+      text: 'On completing 5 years (26 Aug 2026), e-Shram crossed 31.89 crore workers (54.28% women — Bihar among top 5 states). Meanwhile, Make in India@12 saw electronics output rise to ₹13.11L cr and indigenous defence production hit what record?',
+      options: ['₹1.78 lakh crore (mobile phones ₹6.27 lakh crore)', '₹1.25 lakh crore', '₹2.50 lakh crore', '₹95,000 crore'],
+      answer: 0,
+      explanation: 'Make in India@12 (launched 25 Sep 2014): Electronics ₹1.9L cr → ₹13.11L cr, mobile phones ₹6.27L cr, indigenous defence ₹1.78L cr! Also on p. 4: 100-week "Nasha Mukt Yuva" launched 2 Aug 2026; 3rd ANTF Conference (New Delhi, NCB) set target to end illegal drug trade by 31 Dec 2029.',
+      hook: 'e-Shram@5 = 31.89 cr (54.28% F, Bihar top 5); Make in India@12 = Defence ₹1.78L cr, Electronics ₹13.11L cr; ANTF drug-free target = 31 Dec 2029.'
     },
     {
       id: 'c1a_q07',
       cat: 'governance',
       catLabel: 'Governance, Bills & Schemes',
       page: 'p. 4',
-      badge: 'BPSC Trap',
-      text: 'Examine the following statements on Ladakh\'s proposed constitutional provision, Kishau Dam, UNCCD COP-17, and the 3rd ANTF Conference:\n1. MHA proposed a new Article 371(K) under Part XXI for Ladakh to create a directly elected UT legislative/governing body without granting statehood or Sixth Schedule status.\n2. On 15 Sep 2026, six states (Uttarakhand, HP, UP, Haryana, Rajasthan, Delhi) signed the Kishau Multipurpose Project agreement on the Tons river (Yamuna tributary; 232.6m dam, 1,562 MCM, 90% Centre / 10% states).\n3. UNCCD COP-17 (Aug 2026, Ulaanbaatar, Mongolia; theme "Restoring Land Restoring Hope!") saw India launch its first guidelines for Open Natural Ecosystems (ONEs); 2026 is the UN Year of Rangelands & Pastoralists.\n4. The 3rd ANTF Chiefs Conference (22–23 Sep 2026, New Delhi; NCB/Amit Shah) set a target to eliminate illegal narcotics trade by 31 December 2029.\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements are exact Edu Teria p. 4 facts. ANTF conference theme was "Ekjut Sankalp, Sajha Zimmedari" implementing the Narcotics Control Vision Document (2026–2029).',
-      hook: 'Ladakh = Art. 371(K) (Part XXI); Kishau = Tons river (232.6m, 90:10, 6 states); UNCCD COP-17 = Ulaanbaatar (1st ONEs guide); ANTF = drug-free by 31 Dec 2029.'
+      badge: 'High Yield',
+      text: 'Which new constitutional Article under Part XXI did MHA propose for Ladakh to create a directly elected UT legislative/governing body without statehood or Sixth Schedule status?',
+      options: ['Article 371(J)', 'Article 371(K)', 'Article 371(L)', 'Article 239AA'],
+      answer: 1,
+      explanation: 'MHA proposed Article 371(K) under Part XXI for Ladakh! Also on p. 4: Kishau Multipurpose Project (Tons river, 232.6m dam, 90% Centre / 10% 6 states: UK, HP, UP, HR, RJ, DL); UNCCD COP-17 (Ulaanbaatar, Mongolia — India launched 1st Open Natural Ecosystems / ONEs guidelines; 2026 = UN Year of Rangelands & Pastoralists).',
+      hook: 'Ladakh proposed provision = Article 371(K) (Part XXI); Kishau = Tons river (90:10); UNCCD COP-17 = Ulaanbaatar (1st ONEs guidelines).'
     },
     {
       id: 'c1a_q08',
       cat: 'env_energy',
       catLabel: 'Environment, Energy & Water',
       page: 'p. 5',
-      badge: 'New 2026',
-      text: 'Regarding India\'s first PRAMAAN forest/wood certificates (29 Sep 2026) and India\'s first world-class Geological Museum, which statement is CORRECT?',
+      badge: 'High Yield',
+      text: 'Who received India\'s FIRST institutional and individual "PRAMAAN" forest/wood certificates (under IFWCS/IIFM Bhopal, 29 Sep 2026), and where is India\'s first world-class Geological Museum (₹87 cr) being built?',
       options: [
-        'Institutional PRAMAAN certificate went to APFDC (33,000 ha plantation) and individual certificate to Odisha bamboo farmer Govind Mahapatra; the Geological Museum is coming up at Bhedaghat-Lametaghat, Jabalpur (MP) for ₹87 cr under Swadesh Darshan 2.0.',
-        'Institutional PRAMAAN went to MP Forest Dept and the Geological Museum is coming up in Kutch, Gujarat under PRASHAD.',
-        'PRAMAAN is operated by FRI Dehradun and the Geological Museum is being built at Nalanda, Bihar.',
-        'PRAMAAN was launched in 2025 by MoA&FW and the Geological Museum is at Bhedaghat for ₹250 cr.'
+        'APFDC (33,000 ha) & Odisha bamboo farmer Govind Mahapatra; Bhedaghat–Lametaghat, Jabalpur (MP)',
+        'MP Forest Dept & a Kerala farmer; Kutch (Gujarat)',
+        'APFDC & Govind Mahapatra; Nalanda (Bihar)',
+        'FRI Dehradun & Govind Mahapatra; Jabalpur (MP)'
       ],
       answer: 0,
-      explanation: 'Bhupender Yadav issued the first PRAMAAN certificates under IFWCS (started Dec 2023, operated by IIFM Bhopal) to APFDC (institutional) and Govind Mahapatra (Odisha, individual). Bhedaghat-Lametaghat (Lameta Formation, Narmada valley) is where William Henry Sleeman discovered dinosaur fossils in 1828.',
-      hook: 'PRAMAAN (IIFM Bhopal): 1st Inst = APFDC, 1st Indiv = Govind Mahapatra (Odisha); 1st Geo Museum = Bhedaghat-Lametaghat (Jabalpur, ₹87 cr, Sleeman 1828).'
+      explanation: 'PRAMAAN 1st Institutional = APFDC, 1st Individual = Govind Mahapatra (Odisha). India\'s 1st World-Class Geological Museum (₹87 cr, Swadesh Darshan 2.0) is at Bhedaghat–Lametaghat, Jabalpur (where Sleeman found dinosaur fossils in 1828).',
+      hook: 'PRAMAAN = APFDC + Govind Mahapatra (Odisha); 1st Geo Museum = Bhedaghat–Lametaghat (Jabalpur, ₹87 cr).'
     },
     {
       id: 'c1a_q09',
       cat: 'global_culture',
       catLabel: 'Global Ties, UNESCO & Culture',
       page: 'p. 5',
-      badge: null,
-      text: 'Which of the following is NOT among the 8 new Indian additions that raised India\'s UNESCO World Heritage Tentative List tally to 81?',
-      options: [
-        'Bagh Caves Buddhist murals and Gupta-era Udayagiri Caves',
-        'Baratang Karst Mud Volcano complex and Andaman Subduction Volcano',
-        'Satyagraha Sites (transnational: 2 in South Africa + 7 in India) and Sirpur archaeological landscape',
-        'Kaimur Rock Paintings (Bihar) and Barabar Caves (Bihar)'
-      ],
-      answer: 3,
-      explanation: 'The 8 newly added sites (taking India\'s Tentative List to 81) are: Bagh Caves murals, Chambal Valley temple complex, Gupta-era Udayagiri Caves, Ginnorgarh Fort tribal heritage, Satyagraha Sites (2 South Africa + 7 India), Baratang Karst Mud Volcano, Andaman Subduction Volcano, and Sirpur cultural/archaeological landscape.',
-      hook: 'UNESCO Tentative List = 81 (+8): Bagh, Chambal, Udayagiri, Ginnorgarh, Satyagraha (2 SA+7 IN), Baratang Mud Volcano, Andaman Volcano, Sirpur.'
+      badge: 'High Yield',
+      text: 'With 8 new additions (including Bagh Caves, Gupta Udayagiri, Satyagraha Sites [2 SA + 7 India], Baratang Mud Volcano & Sirpur), India\'s UNESCO World Heritage Tentative List tally reached what number?',
+      options: ['65', '74', '81', '90'],
+      answer: 2,
+      explanation: 'India\'s UNESCO Tentative List rose to 81 sites! Also on p. 5: Visegrad Group V4 (Poland, Hungary, Slovakia, Czechia) backed India for UNSC permanent seat at 81st UNGA; AASHVAST Lab (Indian Army, New Delhi — drone/CCTV hardware security); EOS-05 (1st dedicated GEO imaging sat, 4 Sep 2026); Padma Dori (NE Eri silk + MP Chanderi); 1st Port-based e-Methanol Plant at Kandla (DPA + APCL, ₹2,300 cr, 150 TPD); Suryapath Tiranga (54 countries, Suva Fiji → San Francisco); Cell Broadcast System (C-DOT + SACHET).',
+      hook: 'UNESCO Tentative List = 81 (+8); V4 (PL-HU-SK-CZ) backs UNSC; Kandla = 1st e-Methanol (150 TPD); Padma Dori = Eri+Chanderi; CBS = C-DOT+SACHET.'
     },
     {
       id: 'c1a_q10',
-      cat: 'sci_ai_def',
-      catLabel: 'Sci-Tech, AI & Defence',
-      page: 'p. 5',
-      badge: null,
-      text: 'Match these September/August 2026 initiatives with their exact agency / location:\n1. Visegrad Group (V4) backing India for UNSC permanent seat — Poland, Hungary, Slovakia, Czech Republic (est. 15 Feb 1991; 1st V4+India FM meet at 81st UNGA NY)\n2. AASHVAST Lab — Indian Army (New Delhi) to detect hardware/cyber threats in drones & CCTVs\n3. EOS-05 — ISRO (4 Sep 2026, SDSC), India\'s 1st dedicated geostationary imaging satellite (~36,000 km)\n4. Padma Dori — NEHHDC (MDoNER) blending NE Eri silk with MP Chanderi weaving\n5. India\'s 1st Port-based e-Methanol Plant — Deendayal Port (Kandla) + APCL (₹2,300 cr, 150 TPD)\n6. Suryapath Tiranga & Cell Broadcast System — 54-country relay (Suva, Fiji → San Francisco; 150 yrs Vande Mataram) & C-DOT/SACHET disaster alert\nHow many of these 6 statements are completely accurate?',
-      options: ['Only four', 'Only five', 'All six', 'Only three'],
-      answer: 2,
-      explanation: 'All six statements are 100% accurate from Edu Teria p. 5. Cell Broadcast System (launched by Jyotiraditya Scindia) sends instant alerts via mobile towers without needing internet or an app.',
-      hook: 'V4 (PL-HU-SK-CZ) backs UNSC; AASHVAST = Army hardware lab; EOS-05 = 1st GEO imaging; Padma Dori = Eri+Chanderi; Kandla = 1st e-Methanol (150 TPD); Suryapath = Fiji→SF; CBS = C-DOT+SACHET.'
+      cat: 'governance',
+      catLabel: 'Governance, Bills & Schemes',
+      page: 'p. 6',
+      badge: 'High Yield',
+      text: 'Which 140-year-old dam on the Betwa river (Jhansi, UP; built 1881–86; 318 steel gates) received ICID "World Heritage Irrigation Structure" status, and how many accounts did PMJDY reach at 12 years (Aug 2026)?',
+      options: [
+        'Parichha Dam; 59.09 crore accounts (₹3.17 lakh cr deposits, ~56% women, ~78% rural/semi-urban)',
+        'Matatila Dam; 52 crore accounts',
+        'Parichha Dam; 48 crore accounts',
+        'Rihand Dam; 59.09 crore accounts'
+      ],
+      answer: 0,
+      explanation: 'Parichha Dam (Betwa, Jhansi) received ICID WHIS status; PMJDY@12 reached 59.09 cr accounts with ₹3.17L cr (~₹3,16,514 cr) and 41 cr RuPay cards.',
+      hook: 'Parichha Dam (Betwa, Jhansi) = ICID WHIS; PMJDY@12 = 59.09 cr a/c, ₹3.17L cr, 56% women.'
     },
     {
       id: 'c1a_q11',
       cat: 'governance',
       catLabel: 'Governance, Bills & Schemes',
       page: 'p. 6',
-      badge: 'BPSC Trap',
-      text: 'Consider the following statements about Parichha Dam, PMJDY@12, and the August 2026 Bills:\n1. The 140-year-old Parichha Dam on the Betwa river (Jhansi, UP; built 1881–86; 318 steel gates; supplies 920 MW thermal plant) received ICID "World Heritage Irrigation Structure" status.\n2. PMJDY completed 12 years (launched 28 Aug 2014): by 19 Aug 2026, 59.09 cr accounts held ₹3.17 lakh cr (~56% women, ~78% rural/semi-urban, 41 cr RuPay cards).\n3. MMDR Amendment Bill 2026 (passed 13 Aug 2026, amending 1957 Act) restricts states from levying arbitrary new taxes on mineral rights/land beyond Central terms.\n4. Tribunals Reforms Bill 2026 repeals the 2021 Act and establishes a 5-member National Tribunals Commission (1 Chair + 2 judicial + 2 technical) in line with Madras Bar Association v. UoI (2026).\nWhich of the above are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements are exact Edu Teria p. 6 facts. Parichha Dam is 16.8m high and 1,174m long; exact PMJDY deposit figure is ~₹3,16,514 crore.',
-      hook: 'Parichha (Betwa, Jhansi) = ICID WHIS; PMJDY@12 = 59.09 cr a/c, ₹3.17L cr, 56% women; MMDR 2026 caps state mineral tax; Tribunals Bill 2026 = 5-member NTC.'
+      badge: 'High Yield',
+      text: 'The Tribunals Reforms Bill 2026 (Aug 2026, repealing the 2021 Act per Madras Bar Association v. UoI) establishes an independent National Tribunals Commission of how many members?',
+      options: [
+        '5 members (1 Chair + 2 judicial + 2 technical members)',
+        '3 members (1 Chair + 2 judicial)',
+        '7 members (1 Chair + 3 judicial + 3 technical)',
+        '9 members'
+      ],
+      answer: 0,
+      explanation: 'National Tribunals Commission = 5 members (Chair: ex-SC judge or ex-HC CJ + 2 judicial + 2 technical). Also on p. 6: MMDR Amendment Bill 2026 bars states from arbitrary new mineral taxes; PM Modi\'s 80th Independence Day vision "Shakti ki Saptadhara" has 7 streams for Viksit Bharat 2047.',
+      hook: 'Tribunals Reforms Bill 2026 = 5-member NTC; MMDR 2026 caps state mineral taxes; Shakti ki Saptadhara = 7 streams.'
     },
     {
       id: 'c1a_q12',
@@ -176,16 +186,16 @@ window.BPSC_CHAPTERS.push({
       catLabel: 'Sci-Tech, AI & Defence',
       page: 'p. 6',
       badge: 'New 2026',
-      text: 'Which of the following matches for August 2026 indigenous tech & PM Modi\'s 80th Independence Day vision is INCORRECT?',
+      text: 'What are "AIKosh" (MeitY), "RK-251" (IASST + IIT Guwahati), and "VIHAAN" (Aheesa Digital Innovations, Chennai)?',
       options: [
-        'AIKosh (MeitY / IndiaAI Mission) — India\'s first national shared platform for AI datasets, models, and tools ("Sovereign AI")',
-        'RK-251 — Smart cancer drug targeting triple-negative breast cancer, developed by IASST and IIT Guwahati',
-        'VIHAAN — India\'s first indigenous broadband networking chip (C-DAC 64-bit VEGA + RISC-V), designed by Aheesa Digital Innovations (Chennai)',
-        'Terrier Cyber Quest 2026 (TCQ 3.0) — Hackathon by Indian Navy & CERT-In; Shakti ki Saptadhara has 5 pillars'
+        'AIKosh = 1st national AI datasets/models platform | RK-251 = smart drug for triple-negative breast cancer | VIHAAN = 1st indigenous broadband networking chip (VEGA + RISC-V)',
+        'AIKosh = quantum chip | RK-251 = malaria vaccine | VIHAAN = satellite',
+        'AIKosh = AI bank | RK-251 = cancer drug | VIHAAN = drone',
+        'AIKosh = national AI platform | RK-251 = TB drug | VIHAAN = 5G tower'
       ],
-      answer: 3,
-      explanation: 'TCQ 3.0 (21 Aug 2026) was launched by the Indian Army\'s Territorial Army with CyberPeace (not Indian Navy). "Shakti ki Saptadhara" (15 Aug 2026, 80th Independence Day) has 7 development streams for Viksit Bharat 2047: Manufacturing Power, Agri & Food Processing, Tech & Innovation, GatiShakti, Raksha Shakti, Green & Blue Economy, and Soft Power.',
-      hook: 'AIKosh = IndiaAI; RK-251 = IASST+IITG breast cancer drug; VIHAAN = Aheesa+VEGA/RISC-V chip; TCQ 3.0 = Territorial Army+CyberPeace; Saptadhara = 7 streams.'
+      answer: 0,
+      explanation: 'All three are exact p. 6 indigenous breakthroughs! Also: Territorial Army + CyberPeace launched Terrier Cyber Quest 2026 (TCQ 3.0).',
+      hook: 'AIKosh = IndiaAI platform; RK-251 = IASST+IITG breast cancer drug; VIHAAN = 1st broadband chip (Aheesa+VEGA).'
     },
     {
       id: 'c1a_q13',
@@ -193,16 +203,16 @@ window.BPSC_CHAPTERS.push({
       catLabel: 'Governance, Bills & Schemes',
       page: 'p. 7',
       badge: 'BPSC Trap',
-      text: 'Regarding the 2026 Bills & schemes on p. 7 (FCRA, GOBARdhan, MSMED, Birth-Death Registration, Cloud-AI Skill), which statement is INCORRECT?',
+      text: 'Who chairs the 31-member JPC examining the FCRA Amendment Bill 2026, and which Ministry administers the ₹23,731 crore National Circular Bioenergy Scheme "GOBARdhan" (10 yrs: FY 2026–27 to 2035–36)?',
       options: [
-        'FCRA Amendment Bill 2026 (introduced 25 Mar 2026) was referred to a 31-member JPC (21 LS + 10 RS) chaired by MP Sanjay Jaiswal.',
-        'The ₹23,731 crore National Circular Bioenergy Scheme "GOBARdhan" (approved 6 Aug 2026, effective 1 Sep 2026) runs for 10 years (FY 2026–27 to 2035–36) under the Ministry of Petroleum & Natural Gas.',
-        'Under the Registration of Births & Deaths (Amendment) Act 2026 (enacted 6 Aug 2026, aligned with BNSS 2023), registration delayed by 1–2 years needs DM/SDM/Executive Magistrate permission, while >2 years requires a First Class Judicial Magistrate order.',
-        'MSMED Amendment Bill 2026 replaces the 2006 Act completely, and the NSDC–AWS Cloud & AI Skill Initiative targets 5 lakh learners.'
+        'MP Sanjay Jaiswal (21 LS + 10 RS); Ministry of Petroleum & Natural Gas',
+        'MP Jagdambika Pal; Ministry of Jal Shakti',
+        'MP Sanjay Jaiswal; Ministry of New & Renewable Energy',
+        'MP P.P. Chaudhary; Ministry of Petroleum & Natural Gas'
       ],
-      answer: 3,
-      explanation: 'MSMED Amendment Bill 2026 updates (amends) the MSMED Act 2006 to speed up delayed-payment recovery. The NSDC + Cults Education + AWS Cloud & AI Skill Initiative (23 Aug 2026) targets 1,50,000 learners for basic AI/cloud literacy and 10,000 via AWS re/Start.',
-      hook: 'FCRA JPC = 31 members (Chair Sanjay Jaiswal); GOBARdhan = ₹23,731 cr (10 yrs, MoPNG); Birth-Death Act = 1–2 yr DM/SDM, >2 yr JMFC; NSDC+AWS = 1.5L + 10K.'
+      answer: 0,
+      explanation: 'West Champaran MP Dr. Sanjay Jaiswal chairs the 31-member FCRA JPC; GOBARdhan (₹23,731 cr, effective 1 Sep 2026) runs under MoPNG! Also on p. 7: Births & Deaths (Amendment) Act 2026 (1–2 yrs delay → DM/SDM; >2 yrs → 1st Class Judicial Magistrate); MSMED Amendment Bill 2026; NSDC + AWS Cloud & AI Skill Initiative (1.5L learners).',
+      hook: 'FCRA JPC = Sanjay Jaiswal (31 members); GOBARdhan = ₹23,731 cr (MoPNG, 10 yrs); Birth-Death Act = 1–2y DM/SDM, >2y JMFC.'
     },
     {
       id: 'c1a_q14',
@@ -210,40 +220,50 @@ window.BPSC_CHAPTERS.push({
       catLabel: 'Global Ties, UNESCO & Culture',
       page: 'p. 7',
       badge: null,
-      text: 'Consider the following February 2026 milestones:\n1. 7th Asia Economic Dialogue (AED 2026, 26–28 Feb, Pune Intl Centre, MEA) had 9 countries under theme "Geo-economics Beyond Globalisation: Tariffs, Tech & Strategic Alignment".\n2. India was named "Country of the Year" at BIOFACH 2026 (10–13 Feb, Nuremberg, Germany) under APEDA.\n3. India & the 6-nation GCC (UAE, Bahrain, Saudi Arabia, Oman, Qatar, Kuwait) signed FTA Terms of Reference on 5 Feb 2026 (FY 2024–25 bilateral trade: $178.56 billion).\n4. Namo Bharat RRTS (82.15 km Delhi–Ghaziabad–Meerut) became fully operational in Feb 2026; PIB also cleared Delhi–Gurugram–Rewari–Bawal and Delhi–Sonipat–Panipat–Karnal corridors.\n5. India AI Stack has 5 layers (Application, Model, Compute, Infrastructure, Energy), while J.P. Nadda launched SAHI & BODH (IIT Kanpur + NHA) on 17 Feb 2026.\nHow many of these 5 statements are correct?',
-      options: ['Only three', 'Only four', 'All five', 'Only two'],
-      answer: 2,
-      explanation: 'All five statements are exact Edu Teria p. 7 facts. SAHI = Strategy for AI in Healthcare for India; BODH = Benchmarking Open Data Platform for Health AI.',
-      hook: 'AED 7th = Pune; BIOFACH = Nuremberg (India Country of Year); GCC FTA ToR = $178.56B; RRTS = 82.15 km + 2 new corridors; SAHI & BODH = IIT Kanpur + NHA.'
+      text: 'At BIOFACH 2026 (Nuremberg, Germany), India was named "Country of the Year". Meanwhile, who developed the health-AI benchmarking platform "BODH" (launched alongside "SAHI" by J.P. Nadda)?',
+      options: [
+        'IIT Kanpur and National Health Authority (NHA)',
+        'AIIMS Delhi and MeitY',
+        'IIT Madras and ICMR',
+        'IISc Bengaluru and NHA'
+      ],
+      answer: 0,
+      explanation: 'SAHI (Strategy for AI in Healthcare for India) & BODH (Benchmarking Open Data Platform for Health AI) were developed by IIT Kanpur + NHA. Also on p. 7: 7th Asia Economic Dialogue (Pune, MEA); India AI Stack (5 layers); Namo Bharat RRTS (82.15 km operational + 2 new corridors cleared); India–GCC FTA ToR ($178.56B trade).',
+      hook: 'BIOFACH = Nuremberg (India Country of Year); SAHI & BODH = IIT Kanpur + NHA; RRTS = 82.15 km; GCC FTA ToR = $178.56B.'
     },
     {
       id: 'c1a_q15',
       cat: 'governance',
       catLabel: 'Governance, Bills & Schemes',
       page: 'p. 8',
-      badge: 'New 2026',
-      text: 'Which of the following statements about February 2026 initiatives (Bee Corridor, Ol Chiki Centenary, Bharat Taxi, Black Swan Summit) is INCORRECT?',
+      badge: 'High Yield',
+      text: 'What is "Bharat Taxi" (launched 5 Feb 2026 by Amit Shah), and who invented the Santhali "Ol Chiki" script whose centenary (1925–2025) President Murmu inaugurated on 16 Feb 2026?',
       options: [
-        'NHAI announced India\'s first "Bee Corridor" (Madhumakkhi Galiyara): ~60% of 40 lakh highway trees planted in 2026–27 will be nectar-bearing native species (neem, karanj, mahua, palash, jamun, siris).',
-        'President Murmu inaugurated the Ol Chiki script centenary (16 Feb 2026, New Delhi); invented in 1925 by Guru Gomke Pandit Raghunath Murmu, Santhali entered the 8th Schedule in 2003 and the Constitution was released in Ol Chiki.',
-        'Amit Shah launched "Bharat Taxi" (5 Feb 2026), India\'s first zero-commission cooperative ride-hailing platform (registered 6 Jun 2025 under MSCS Act 2002; drivers called "Sarathi").',
-        'Black Swan Summit India 2026 (6 Feb 2026) was held in Bengaluru under Karnataka\'s BharatNetra initiative with GFTN Singapore.'
+        'India\'s 1st zero-commission cooperative ride-hailing platform (drivers = "Sarathi"); Guru Gomke Pandit Raghunath Murmu',
+        'An electric govt taxi fleet; Birsa Munda',
+        'India\'s 1st cooperative ride-hailing platform; Sidhu Murmu',
+        'A railway cab aggregator; Pandit Raghunath Murmu'
       ],
-      answer: 3,
-      explanation: 'Black Swan Summit India 2026 (6 Feb 2026) was held in Bhubaneswar, Odisha (under Odisha\'s "BharatNetra" initiative with GFTN Singapore; President Murmu was Chief Guest, 24 countries participated).',
-      hook: 'NHAI Bee Corridor = 60% of 40L trees; Ol Chiki = 1925 Raghunath Murmu (8th Sch 2003); Bharat Taxi = 0% comm "Sarathi"; Black Swan = Bhubaneswar (Odisha).'
+      answer: 0,
+      explanation: 'Bharat Taxi (registered under MSCS Act 2002; NCDC/IFFCO/NABARD) charges 0% commission to "Sarathi" drivers. Ol Chiki was invented in 1925 by Pandit Raghunath Murmu (Santhali added to 8th Schedule in 2003; Constitution published in Ol Chiki). Also on p. 8: NHAI "Bee Corridor" (60% of 40L highway trees); Black Swan Summit India 2026 (Bhubaneswar, Odisha).',
+      hook: 'Bharat Taxi = 0% comm ("Sarathi"); Ol Chiki = 1925 Raghunath Murmu (8th Sch 2003); NHAI Bee Corridor = 60% of 40L trees; Black Swan = Bhubaneswar.'
     },
     {
       id: 'c1a_q16',
       cat: 'sci_ai_def',
       catLabel: 'Sci-Tech, AI & Defence',
       page: 'p. 8',
-      badge: 'BPSC Trap',
-      text: 'Match the following July 2026 milestones with their exact verified facts:\n1. INS Sudarshini — "Lokayan 26" voyage, Sail Boston 2026 & Sail4th 250 (NY), >22,000 NM, returned to Kochi on 2 Nov 2026\n2. NIPU-2026 (15 Jul 2026) — Replaces NIP-2012 to boost gas-based urea manufacturing self-reliance\n3. NIDAR 2.0 (MeitY + DFI under SwaYaan) — National Innovation Challenge for Drone Application & Research using Indian chips\n4. India\'s 1st Indigenous Hydrogen Train (17 Jul 2026) — Jind–Sonipat (Haryana), 10-car, 2,600 passengers, 110 km/h max, ICF Chennai + RDSO + Medha Servo Drives\n5. Samudra Pradakshina (22 Jul 2026) — 1st tri-service all-women sailing expedition on IASV Triveni (314 days, 25,500 NM)\nHow many pairs are correctly matched?',
-      options: ['Only three', 'Only four', 'All five', 'Only two'],
-      answer: 2,
-      explanation: 'All five pairs are exact Edu Teria p. 8 facts. SwaYaan was launched in July 2022 and NIDAR 1.0 in March 2025; IASV Triveni sailed from 11 Sep 2025 to 22 Jul 2026.',
-      hook: 'Sudarshini = Lokayan 26 (22K NM); NIPU-2026 replaces NIP-2012; NIDAR 2.0 = SwaYaan drones; H2 Train = Jind–Sonipat (10-car, ICF); IASV Triveni = 314d, 25,500 NM.'
+      badge: 'High Yield',
+      text: 'On which route did India\'s FIRST indigenous 10-car Hydrogen Train (ICF Chennai + RDSO + Medha Servo Drives) launch on 17 July 2026, and which vessel completed India\'s 1st tri-service all-women sailing expedition "Samudra Pradakshina" (314 days, 25,500 NM)?',
+      options: [
+        'Jind–Sonipat (Haryana, Northern Railway); IASV Triveni',
+        'Kalka–Shimla (HP); INSV Tarini',
+        'Jind–Sonipat (Haryana); INSV Mhadei',
+        'Ahmedabad–Vadodara; IASV Triveni'
+      ],
+      answer: 0,
+      explanation: 'India\'s 1st Hydrogen Train = Jind–Sonipat (Haryana, 2,600 passengers, 110 km/h max). Samudra Pradakshina = IASV Triveni (22 Jul 2026, 314 days, 25,500 NM). Also on p. 8: INS Sudarshini ("Lokayan 26", >22,000 NM); NIPU-2026 replaces NIP-2012; MeitY+DFI NIDAR 2.0 drone challenge under SwaYaan.',
+      hook: '1st Hydrogen Train = Jind–Sonipat (Haryana); Samudra Pradakshina = IASV Triveni (314d, 25,500 NM); NIPU-2026 replaces NIP-2012.'
     },
     {
       id: 'c1a_q17',
@@ -251,7 +271,7 @@ window.BPSC_CHAPTERS.push({
       catLabel: 'Global Ties, UNESCO & Culture',
       page: 'p. 9',
       badge: 'High Yield',
-      text: 'At the 48th UNESCO World Heritage Committee session in Busan (South Korea), Sarnath (Varanasi, UP) became India\'s 45th World Heritage Site. What is India\'s updated breakdown and global/regional rank?',
+      text: 'At UNESCO\'s 48th WHC session in Busan (South Korea), Sarnath (Varanasi) became India\'s 45th World Heritage Site. What is India\'s updated breakdown and global/Asia-Pacific rank?',
       options: [
         '37 Cultural, 7 Natural, 1 Mixed — 6th globally and 2nd in Asia-Pacific',
         '36 Cultural, 8 Natural, 1 Mixed — 5th globally and 1st in Asia-Pacific',
@@ -259,131 +279,297 @@ window.BPSC_CHAPTERS.push({
         '37 Cultural, 7 Natural, 1 Mixed — 4th globally and 2nd in Asia-Pacific'
       ],
       answer: 0,
-      explanation: 'Sarnath (where Buddha delivered his first sermon, Dharmachakra Pravartana — including Chaukhandi, Dhamek & Dharmarajika stupas, Mulagandhakuti Vihara, and Ashoka Pillar) took India to 45 sites: 37 Cultural + 7 Natural + 1 Mixed (6th globally, 2nd in Asia-Pacific).',
+      explanation: 'Sarnath (45th site) takes India to 37 Cultural + 7 Natural + 1 Mixed = 6th globally, 2nd in Asia-Pacific.',
       hook: 'Sarnath = 45th UNESCO site (48th WHC Busan) → 37C + 7N + 1M = 6th globally, 2nd Asia-Pacific.'
     },
     {
       id: 'c1a_q18',
-      cat: 'global_culture',
-      catLabel: 'Global Ties, UNESCO & Culture',
-      page: 'p. 9',
-      badge: null,
-      text: 'Which of the following July 2026 defence and diplomatic developments is INCORRECTLY stated?',
-      options: [
-        'Project-75(I) builds 6 AIP-equipped diesel-electric submarines jointly by MDL Mumbai and Germany\'s TKMS.',
-        'PM Modi announced the "Ganga-Mahakam Vision" in Indonesia\'s Parliament (with Pres. Prabowo Subianto; Indonesia is India\'s 2nd largest ASEAN trade partner).',
-        'The 1st India–Mali Export Promotion Forum was held in Bamako on 3 Jul 2026 as FY 2025–26 bilateral trade jumped 55% to $326 million.',
-        'At the 3rd India–Australia Annual Summit in Sydney (9 Jul 2026), both countries signed their first-ever Civil Nuclear Agreement targeting 50 GW by 2047.'
-      ],
-      answer: 3,
-      explanation: 'The 3rd India–Australia Annual Summit was held in Melbourne (not Sydney) on 9 Jul 2026; it finalised administrative arrangements for uranium exports under the existing pact (signed Sep 2014, in force Nov 2015) supporting India\'s 100 GW Nuclear Energy Mission by 2047.',
-      hook: 'P-75(I) = MDL+TKMS (6 AIP subs); Ganga-Mahakam = Indonesia; Mali Forum = Bamako ($326M); Aus Nuclear = Melbourne (signed 2014, 100 GW by 2047).'
-    },
-    {
-      id: 'c1a_q19',
       cat: 'governance',
       catLabel: 'Governance, Bills & Schemes',
       page: 'p. 9',
       badge: 'Bihar Special',
-      text: 'Consider the following July 2026 domestic initiatives:\n1. Under Amrit Bharat Station Scheme (ABSS, launched Dec 2022, target 1,340 stations), PM Modi inaugurated 75 stations across 20 states on 17 Jul 2026, taking total redeveloped stations to 261.\n2. The Public Examinations (Prevention of Unfair Means) Amendment Bill 2026 raised jail terms from 3–5 years to 5–10 years and maximum fine from ₹10 lakh to ₹50 lakh.\n3. Union Cabinet approved BHAVYA-Rasayan Yojana to set up 3 dedicated chemical parks.\n4. Shivraj Singh Chouhan launched "PRAGATI" (7 Jul 2026) to build 20,000 rural agri-entrepreneurs benefiting 20 lakh small farmers across states including Bihar, MP, UP, and Jharkhand.\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements are exact Edu Teria p. 9 facts. PRAGATI stands for Promoting Regenerative Agriculture, Growth, Agri-Entrepreneurship and Transformative Innovation.',
-      hook: 'ABSS = 261/1,340 done; Paper-leak Bill 2026 = 5–10 yrs & ₹50L fine; BHAVYA-Rasayan = 3 chem parks; PRAGATI = 20K youth → 20L farmers (incl. Bihar).'
+      text: 'Under the Public Examinations (Prevention of Unfair Means) Amendment Bill 2026, jail terms were raised from 3–5 years to 5–10 years and max fine from ₹10L to ₹50L. Meanwhile, which national agri-entrepreneurship initiative (covering Bihar & 7 other states) did Shivraj Singh Chouhan launch on 7 July 2026?',
+      options: [
+        'PRAGATI (20,000 rural agri-entrepreneurs → 20 lakh small & marginal farmers)',
+        'KRISHI MITRA',
+        'UNNATI',
+        'SWAVALAMBAN'
+      ],
+      answer: 0,
+      explanation: 'PRAGATI (7 Jul 2026) targets 20,000 rural youth & 20L farmers across MP, Bihar, UP, Assam, WB, JH, MH & RJ. Also on p. 9: ABSS reached 261/1,340 stations; BHAVYA-Rasayan = 3 dedicated chemical parks; Project-75(I) = 6 AIP subs (MDL + TKMS Germany); Ganga–Mahakam Vision = Indonesia; 3rd India–Australia Summit (Melbourne) finalised uranium export arrangements (100 GW Nuclear Mission by 2047); 1st India–Mali Forum (Bamako).',
+      hook: 'Paper-Leak Bill 2026 = 5–10 yrs / ₹50L; PRAGATI = 20K youth → 20L farmers (incl. Bihar); P-75(I) = MDL+TKMS; Ganga-Mahakam = Indonesia.'
+    },
+    {
+      id: 'c1a_q19',
+      cat: 'global_culture',
+      catLabel: 'Global Ties, UNESCO & Culture',
+      page: 'p. 10',
+      badge: 'High Yield',
+      text: 'Where was India\'s FIRST immersive language museum "Shabdalok" (Museum of Words — 22 official + ~380 languages, 9 galleries) inaugurated by Amit Shah on 19 July 2026?',
+      options: [
+        'Belvedere House, National Library Campus, Kolkata',
+        'Bharat Mandapam, New Delhi',
+        'Victoria Memorial, Kolkata',
+        'Indira Gandhi National Centre for the Arts, New Delhi'
+      ],
+      answer: 0,
+      explanation: '"Shabdalok" opened at Belvedere House, National Library, Kolkata! Also on p. 10: 16th India–Japan Summit (New Delhi, PM Sanae Takaichi — 10 trillion yen target/decade); PM Modi Auckland visit (NZ$7B trade by 2030, Kiwifruit CoEs in Nagaland & Uttarakhand); India–UK CETA effective 15 Jul 2026 (~99% duty-free, $100B by 2030); MAHSR Bullet Train (508 km, Surat–Vapi 1st service Aug 2027); INS Mahendragiri (6th P-17A, MDL); White Rabbit IST fiber sync (CSIR-NPL + ISRO); Saushrutam 2026 (AIIA Delhi); 1st ICAR CSR Conclave.',
+      hook: 'Shabdalok = Belvedere House, Kolkata; Japan (Sanae Takaichi) = ¥10T; UK CETA = 15 Jul 2026 (99% duty-free); White Rabbit = CSIR-NPL+ISRO.'
     },
     {
       id: 'c1a_q20',
-      cat: 'global_culture',
-      catLabel: 'Global Ties, UNESCO & Culture',
-      page: 'p. 10',
-      badge: 'BPSC Trap',
-      text: 'Examine these July 2026 international summits & trade agreements:\n1. 16th India–Japan Annual Summit (1–3 Jul 2026, New Delhi; PM Modi & Japan PM Sanae Takaichi) set a 10 trillion yen Japanese investment target over a decade.\n2. PM Modi\'s Auckland visit (11 Jul 2026) elevated New Zealand ties to a Strategic Partnership ("Roadmap 2030"), aiming to double trade to NZ$7B by 2030 with Kiwifruit CoEs in Nagaland & Uttarakhand.\n3. India–UK CETA (FTA) took effect on 15 Jul 2026, giving duty-free UK access to ~99% of Indian exports (100% marine) with a $100B bilateral trade target by 2030.\nWhich statements are correct?',
-      options: ['1 and 2 only', '2 and 3 only', '1 and 3 only', '1, 2 and 3'],
-      answer: 3,
-      explanation: 'All three are exact Edu Teria p. 10 facts. Note Japan\'s PM Sanae Takaichi and the exact New Zealand Kiwifruit Action Plan CoE states: Nagaland and Uttarakhand.',
-      hook: 'Japan (Sanae Takaichi) = ¥10T/decade; NZ (Auckland) = NZ$7B + Kiwifruit CoEs (Nagaland, UK); UK CETA (15 Jul 2026) = 99% duty-free, $100B by 2030.'
-    },
-    {
-      id: 'c1a_q21',
-      cat: 'sci_ai_def',
-      catLabel: 'Sci-Tech, AI & Defence',
-      page: 'p. 10',
-      badge: null,
-      text: 'Which of the following statements about MAHSR, INS Mahendragiri, White Rabbit IST, Shabdalok, ICAR CSR, and Saushrutam 2026 is INCORRECT?',
-      options: [
-        'MAHSR Bullet Train (508 km, 12 stations, 350 km/h design / 320 km/h operational) is expected to begin its first service between Surat and Vapi by August 2027.',
-        'INS Mahendragiri (commissioned 11 Jul 2026 at Visakhapatnam) is the 6th Project 17A indigenous stealth frigate built by MDL Mumbai with motto "Mighty Majestic Matchless".',
-        'India\'s first "White Rabbit" IST dissemination network (sub-nanosecond fiber sync replacing GPS reliance) was jointly developed by Consumer Affairs, CSIR-NPL, and ISRO.',
-        'India\'s first immersive language museum "Shabdalok" was inaugurated by Amit Shah at Bharat Mandapam, New Delhi, while Saushrutam 2026 was held in Varanasi.'
-      ],
-      answer: 3,
-      explanation: '"Shabdalok" (Museum of Words — 22 official + ~380 languages, 9 galleries) was inaugurated on 19 Jul 2026 by Amit Shah at Belvedere House, National Library campus, Kolkata (not New Delhi). "Saushrutam 2026" (15–17 Jul, Sushruta Jayanti, inaugurated by President Murmu) was held at AIIA, New Delhi; 1st ICAR CSR Conclave (15 Jul) was at NASC New Delhi with Agrinnovate India.',
-      hook: 'MAHSR = 508 km (Surat–Vapi Aug 2027); Mahendragiri = 6th P-17A (MDL); White Rabbit = CSIR-NPL+ISRO; Shabdalok = Kolkata (Belvedere House); Saushrutam = AIIA Delhi.'
-    },
-    {
-      id: 'c1a_q22',
       cat: 'governance',
       catLabel: 'Governance, Bills & Schemes',
       page: 'p. 11',
-      badge: 'New 2026',
-      text: 'Match the following June/July 2026 domestic milestones:\n1. PARIVARTAN Scheme (14 Jul 2026, MoRTH + NCRPB) — Replace >2 lakh old Delhi-NCR trucks/buses with BS-VI/EV; 1st beneficiary Mahendra Singh (Alwar, RJ)\n2. 29th National e-Governance Conference (1–2 Jul 2026, Jaipur) — Adopted "Jaipur Declaration" (DARPG + MeitY + Rajasthan)\n3. PMSMA 10 Years (launched 9 Jun 2016) — ₹75 commemorative coin & ₹5 stamp; 7.5 cr+ women, MMR cut by 86%, institutional delivery 90.6%, ANC 95.9%\n4. VYOMA Innovation Challenge (Jun 2026, MeitY/DIBD + Current AI + Kalpa Impact) — Built on "Suno Sutra" portable handheld AI device\nHow many pairs are correctly matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four are exact Edu Teria p. 11 facts. The 29th e-Gov theme was "Viksit Bharat 2047: AI-Enabled, Data-Driven and Secure Digital Governance".',
-      hook: 'PARIVARTAN = >2L Delhi-NCR EV/BS-VI (Mahendra Singh, Alwar); 29th e-Gov = Jaipur Declaration; PMSMA@10 = ₹75 coin, MMR −86%; VYOMA = Suno Sutra.'
-    },
-    {
-      id: 'c1a_q23',
-      cat: 'sci_ai_def',
-      catLabel: 'Sci-Tech, AI & Defence',
-      page: 'p. 11',
-      badge: 'BPSC Trap',
-      text: 'Consider the following facts on Netra AEW&C, Seafood Exports FY 2025–26, GAGAN, SkyCast, Op Amistad, and the Yamuna Water MoU:\n1. IAF received Final Operational Clearance (25 Jun 2026) for DRDO-CABS\'s indigenous Netra AEW&C mounted on Embraer EMB-145.\n2. FY 2025–26 seafood exports hit a record ₹73,890.46 crore ($8.46B, 19.72 lakh MT): frozen shrimp led (66.52% value); USA was #1 importer by value and China #1 by volume.\n3. DGCA completed India\'s first GAGAN-based satellite landing on a commercial jet (ISRO+AAI, launched 13 Jul 2015), while India became the 19th country to deploy "SkyCast" (29 May 2026, IGI Airport, Mission Mausam).\n4. Op Amistad (26 Jun 2026) sent 35+ tonnes of HADR & 2 BHISHM Cubes to Venezuela; Rajasthan & Haryana signed the Yamuna Water MoU (29 Jun 2026) to pipe water from Hathnikund Barrage to Shekhawati (Churu, Sikar, Jhunjhunu) & Bhiwani/Fatehabad.\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements are exact Edu Teria p. 11 facts. Note the classic BPSC value-vs-volume trap in seafood exports: USA = #1 by value, China = #1 by volume.',
-      hook: 'Netra = CABS/EMB-145; Seafood $8.46B (USA value, China volume, 66.52% shrimp); GAGAN = ISRO+AAI; SkyCast = IGI (19th nation); Amistad = Venezuela; Yamuna MoU = RJ+HR.'
-    },
-    {
-      id: 'c1a_q24',
-      cat: 'global_culture',
-      catLabel: 'Global Ties, UNESCO & Culture',
-      page: 'p. 12',
-      badge: null,
-      text: 'Which of the following June 2026 events on p. 12 is INCORRECTLY matched?',
+      badge: 'High Yield',
+      text: 'Which scheme launched on 14 July 2026 (MoRTH + NCRPB) aims to replace over 2 lakh old trucks & buses in Delhi-NCR with BS-VI/EVs (1st beneficiary: Mahendra Singh, Alwar), and where was the 29th National e-Governance Conference held?',
       options: [
-        '11th NITI Aayog Governing Council (11 Jun 2026, Rashtrapati Bhavan Cultural Centre) — Theme: "Inclusive Human Development for Viksit Bharat by 2047" (28 states + 5 UTs)',
-        'Bharat Innovates 2026 (14–16 Jun 2026, Nice, France) — Jointly inaugurated by PM Modi & Pres. Macron under India–France Year of Innovation 2026 (120 deep-tech innovators)',
-        'Sacred relics of Sariputta & Moggallana — Flown by IAF IL-76 to Gandantegchinlen Monastery, Ulaanbaatar (Mongolia) for Buddha Purnima 2026 (31 May–10 Jun; "Vessels of Light" exhibition)',
-        'UNCTAD Ship Recycling Report 2025 — India ranked 2nd behind Bangladesh with a 28.4% global share'
+        'PARIVARTAN Scheme; Jaipur (adopted "Jaipur Declaration")',
+        'PM E-DRIVE; New Delhi',
+        'PARIVARTAN Scheme; Gurugram',
+        'SWACHH VAHAN; Jaipur'
       ],
-      answer: 3,
-      explanation: 'Per UNCTAD, India emerged as the world\'s #1 ship recycling nation in 2025: its global share jumped from 30.1% (2024) to 35.4% (2025), and volume grew ~60% from 1.86M GT to 2.99M GT—meeting the Maritime India Vision 2030 target 5 years early.',
-      hook: '11th NITI GC = Inclusive Human Dev 2047; Bharat Innovates = Nice, France; Buddha Relics = Mongolia (Sariputta & Moggallana); Ship Recycling = India #1 (35.4% share).'
+      answer: 0,
+      explanation: 'PARIVARTAN (MoRTH + NCRPB) replaces >2L old Delhi-NCR trucks/buses; 29th National e-Gov Conference adopted the Jaipur Declaration. Also on p. 11: PMSMA@10 (₹75 coin + ₹5 stamp, MMR cut 86%, institutional delivery 90.6%); VYOMA Challenge ("Suno Sutra" handheld AI); Netra AEW&C FOC (DRDO-CABS on EMB-145); FY25-26 Seafood Exports record ₹73,890 cr / $8.46B (USA #1 value, China #1 volume); GAGAN commercial jet landing; SkyCast at IGI Airport (India 19th country); Op Amistad (Venezuela); Rajasthan–Haryana Yamuna Water MoU.',
+      hook: 'PARIVARTAN = >2L NCR EV/BS-VI; 29th e-Gov = Jaipur Declaration; PMSMA@10 = ₹75 coin, MMR −86%; Seafood $8.46B (USA value, China volume); SkyCast = IGI (19th).'
     },
     {
-      id: 'c1a_q25',
+      id: 'c1a_q21',
       cat: 'infra_econ',
       catLabel: 'Economy, Infra & Surveys',
       page: 'p. 12',
       badge: 'High Yield',
-      text: 'Consider the following statements about PM-VBRY and India\'s first Commercial Coal-to-Ammonium Nitrate Project:\n1. PM Viksit Bharat Rozgar Yojana (PM-VBRY; 1 Aug 2025 – 31 Jul 2027) has a ₹99,446 crore outlay targeting 3.5 crore+ formal jobs, giving first-time EPFO registrants (salary ≤₹1 lakh/month) 1 month\'s wage up to ₹15,000 in 2 tranches.\n2. India\'s first commercial Coal-to-Ammonium Nitrate project (₹25,016 crore) is being set up at Lakhanpur, Jharsuguda (Odisha) by BCGCL (a BHEL + Coal India JV).\nWhich of the above statements is/are correct?',
-      options: ['1 only', '2 only', 'Both 1 and 2', 'Neither 1 nor 2'],
-      answer: 2,
-      explanation: 'Both statements are exact Edu Teria p. 12 facts. PM-VBRY completed 1 year of implementation on 1 August 2026 under the Ministry of Labour & Employment.',
-      hook: 'PM-VBRY = ₹99,446 cr (3.5 cr jobs, ≤₹1L salary → ₹15K in 2 tranches); 1st Coal-to-Ammonium Nitrate = Jharsuguda, Odisha (BCGCL = BHEL+CIL, ₹25,016 cr).'
+      text: 'Per UNCTAD, India emerged as the world\'s #1 ship recycling nation in 2025 (35.4% global share, meeting MIV 2030 5 yrs early). Meanwhile, where is India\'s FIRST commercial Coal-to-Ammonium Nitrate project (₹25,016 cr, BHEL + CIL JV BCGCL) being set up?',
+      options: [
+        'Lakhanpur, Jharsuguda district (Odisha)',
+        'Talcher, Angul district (Odisha)',
+        'Singrauli (Madhya Pradesh)',
+        'Dhanbad (Jharkhand)'
+      ],
+      answer: 0,
+      explanation: 'BCGCL (BHEL + Coal India JV) is building India\'s 1st commercial Coal-to-Ammonium Nitrate project at Lakhanpur, Jharsuguda (Odisha).',
+      hook: 'Ship Recycling = India #1 (35.4%); 1st Coal-to-Ammonium Nitrate = Jharsuguda (Odisha).'
+    },
+    {
+      id: 'c1a_q22',
+      cat: 'env_energy',
+      catLabel: 'Environment, Energy & Water',
+      page: 'p. 3',
+      badge: null,
+      text: 'Where was CBD COP-17 held (where India released I-OECM Guidelines 2026), where will CBD COP-18 (2028) be held, and which four nations signed the "Badr MoU" in Doha?',
+      options: [
+        'COP-17: Yerevan (Armenia); COP-18: Quito (Ecuador); Badr MoU: Qatar, Turkey, Pakistan & Indonesia',
+        'COP-17: Cali (Colombia); COP-18: Yerevan; Badr MoU: Saudi Arabia, UAE, Qatar & Turkey',
+        'COP-17: Yerevan (Armenia); COP-18: Nairobi (Kenya); Badr MoU: Qatar, Iran, Pakistan & Turkey',
+        'COP-17: Baku (Azerbaijan); COP-18: Quito (Ecuador); Badr MoU: Qatar, Turkey, Pakistan & Indonesia'
+      ],
+      answer: 0,
+      explanation: 'CBD COP-17 took place in Yerevan (Armenia) where India released I-OECM Guidelines 2026; COP-18 (2028) will be in Quito (Ecuador). The Badr MoU in Doha was signed by Qatar, Turkey, Pakistan & Indonesia. World Health Summit 2026 was held in Berlin.',
+      hook: 'CBD COP-17 = Yerevan (I-OECM 2026), COP-18 = Quito; Badr MoU = Qatar-Turkey-Pak-Indonesia; WHS 2026 = Berlin.'
+    },
+    {
+      id: 'c1a_q23',
+      cat: 'governance',
+      catLabel: 'Governance, Bills & Schemes',
+      page: 'p. 4',
+      badge: 'High Yield',
+      text: 'At the 3rd Anti-Narcotics Task Force (ANTF) Conference in New Delhi (by NCB), what deadline was set to end the illegal drug trade in India, and on which river is the Kishau Multipurpose Project (90:10 funding) being built?',
+      options: [
+        '31 December 2029 (100-week "Nasha Mukt Yuva" launched 2 Aug 2026); Tons River (232.6 m dam)',
+        '31 December 2030; Yamuna River',
+        '31 December 2029; Sutlej River',
+        '15 August 2027; Tons River'
+      ],
+      answer: 0,
+      explanation: 'The 3rd ANTF Conference set 31 Dec 2029 as the target to end illegal drug trade (with 100-week "Nasha Mukt Yuva" launched 2 Aug 2026). Kishau Multipurpose Project is on the Tons river (90% Centre / 10% across UK, HP, UP, HR, RJ, DL).',
+      hook: 'ANTF drug-free target = 31 Dec 2029; Nasha Mukt Yuva = 100 weeks; Kishau Dam = Tons river (232.6m, 90:10).'
+    },
+    {
+      id: 'c1a_q24',
+      cat: 'env_energy',
+      catLabel: 'Environment, Energy & Water',
+      page: 'p. 4',
+      badge: null,
+      text: 'Where was UNCCD COP-17 held (where India launched its first Open Natural Ecosystems / ONEs guidelines), and what did the UN declare 2026 as?',
+      options: [
+        'Ulaanbaatar, Mongolia; International Year of Rangelands and Pastoralists',
+        'Riyadh, Saudi Arabia; International Year of Deserts',
+        'Ulaanbaatar, Mongolia; International Year of Glaciers',
+        'Almaty, Kazakhstan; International Year of Rangelands and Pastoralists'
+      ],
+      answer: 0,
+      explanation: 'UNCCD COP-17 was held in Ulaanbaatar (Mongolia), where India launched its 1st Open Natural Ecosystems (ONEs) guidelines. The UN designated 2026 as the International Year of Rangelands & Pastoralists.',
+      hook: 'UNCCD COP-17 = Ulaanbaatar (Mongolia, 1st ONEs guidelines); UN 2026 = Rangelands & Pastoralists.'
+    },
+    {
+      id: 'c1a_q25',
+      cat: 'global_culture',
+      catLabel: 'Global Ties, UNESCO & Culture',
+      page: 'p. 5',
+      badge: 'High Yield',
+      text: 'Which European bloc (Poland, Hungary, Slovakia, Czechia) backed India for a permanent UNSC seat at the 81st UNGA, and where is India\'s first port-based e-Methanol plant (150 TPD, ₹2,300 cr) being set up?',
+      options: [
+        'Visegrad Group (V4); Kandla / Deendayal Port (DPA + APCL)',
+        'Nordic Council; Paradip Port',
+        'Visegrad Group (V4); Tuticorin (VOC) Port',
+        'Benelux Union; Kandla Port'
+      ],
+      answer: 0,
+      explanation: 'The Visegrad Group (V4: Poland, Hungary, Slovakia, Czechia) backed India for a permanent UNSC seat at the 81st UNGA. India\'s 1st port-based e-Methanol plant (150 TPD, ₹2,300 cr) is at Kandla (DPA + APCL).',
+      hook: 'V4 (PL-HU-SK-CZ) backed UNSC seat; 1st port e-Methanol = Kandla (150 TPD, ₹2,300 cr).'
     },
     {
       id: 'c1a_q26',
+      cat: 'sci_ai_def',
+      catLabel: 'Sci-Tech, AI & Defence',
+      page: 'p. 5',
+      badge: null,
+      text: 'What are "AASHVAST Lab" (Indian Army, New Delhi), "EOS-05" (4 Sep 2026), and "Padma Dori" featured on p. 5?',
+      options: [
+        'AASHVAST = drone/CCTV hardware security lab | EOS-05 = India\'s 1st dedicated GEO imaging satellite | Padma Dori = fusion of NE Eri silk & MP Chanderi',
+        'AASHVAST = AI radar | EOS-05 = polar satellite | Padma Dori = cotton handloom',
+        'AASHVAST = cyber defence school | EOS-05 = lunar orbiter | Padma Dori = Assam Muga silk',
+        'AASHVAST = drone/CCTV lab | EOS-05 = navigation satellite | Padma Dori = Banarasi silk'
+      ],
+      answer: 0,
+      explanation: 'All three are exact p. 5 items! Also on p. 5: Suryapath Tiranga (54 countries, Suva Fiji → San Francisco); Cell Broadcast System (C-DOT + SACHET).',
+      hook: 'AASHVAST = Army hardware security lab; EOS-05 = 1st GEO imaging sat; Padma Dori = Eri + Chanderi; CBS = C-DOT + SACHET.'
+    },
+    {
+      id: 'c1a_q27',
+      cat: 'governance',
+      catLabel: 'Governance, Bills & Schemes',
+      page: 'p. 7',
+      badge: 'High Yield',
+      text: 'Under the Registration of Births and Deaths (Amendment) Act 2026, who is authorised to approve delayed registration of 1–2 years vs. beyond 2 years?',
+      options: [
+        '1–2 years: DM / SDM; Beyond 2 years: 1st Class Judicial Magistrate (JMFC)',
+        '1–2 years: Tehsildar; Beyond 2 years: High Court',
+        '1–2 years: Registrar; Beyond 2 years: DM / SDM',
+        '1–2 years: BDO; Beyond 2 years: Sessions Judge'
+      ],
+      answer: 0,
+      explanation: 'Under the Births & Deaths (Amendment) Act 2026, 1–2 years delay requires DM/SDM approval and >2 years requires a 1st Class Judicial Magistrate. Also on p. 7: NSDC + AWS Cloud & AI Skill Initiative targets 1.5 lakh learners; 7th Asia Economic Dialogue was held in Pune (MEA).',
+      hook: 'Birth-Death Act 2026: 1–2 yrs = DM/SDM, >2 yrs = JMFC; 7th Asia Economic Dialogue = Pune.'
+    },
+    {
+      id: 'c1a_q28',
+      cat: 'infra_econ',
+      catLabel: 'Economy, Infra & Surveys',
+      page: 'p. 7',
+      badge: null,
+      text: 'What is the operational length of the Namo Bharat RRTS corridor (with 2 new corridors cleared), and what is India\'s bilateral trade volume cited during the India–GCC FTA Terms of Reference signing?',
+      options: [
+        '82.15 km operational; $178.56 billion India–GCC trade',
+        '64.50 km operational; $120 billion India–GCC trade',
+        '82.15 km operational; $100 billion India–GCC trade',
+        '105 km operational; $178.56 billion India–GCC trade'
+      ],
+      answer: 0,
+      explanation: 'Namo Bharat RRTS reached 82.15 km operational (+2 new corridors cleared), and India–GCC signed FTA Terms of Reference on a $178.56B trade base. Also on p. 7: India AI Stack has 5 layers.',
+      hook: 'Namo Bharat RRTS = 82.15 km; India–GCC FTA ToR = $178.56B trade; India AI Stack = 5 layers.'
+    },
+    {
+      id: 'c1a_q29',
       cat: 'env_energy',
       catLabel: 'Environment, Energy & Water',
+      page: 'p. 8',
+      badge: null,
+      text: 'Under NHAI\'s "Bee Corridor" initiative, what share of 40 lakh highway trees will be nectar/pollen-bearing species, and which city hosted the Black Swan Summit India 2026?',
+      options: [
+        '60% of 40 lakh highway trees; Bhubaneswar (Odisha)',
+        '40% of 40 lakh highway trees; Bengaluru (Karnataka)',
+        '60% of 40 lakh highway trees; New Delhi',
+        '75% of 20 lakh highway trees; Bhubaneswar (Odisha)'
+      ],
+      answer: 0,
+      explanation: 'NHAI\'s Bee Corridor earmarks 60% of 40 lakh highway trees for pollinator-friendly species. Bhubaneswar hosted Black Swan Summit India 2026. Also on p. 8: INS Sudarshini ("Lokayan 26", >22,000 NM); NIPU-2026 replaces NIP-2012; MeitY+DFI launched NIDAR 2.0 drone challenge under SwaYaan.',
+      hook: 'NHAI Bee Corridor = 60% of 40L trees; Black Swan Summit = Bhubaneswar; INS Sudarshini = Lokayan 26; NIPU-2026 replaces NIP-2012.'
+    },
+    {
+      id: 'c1a_q30',
+      cat: 'global_culture',
+      catLabel: 'Global Ties, UNESCO & Culture',
+      page: 'p. 9',
+      badge: 'High Yield',
+      text: 'With which country did India unveil the "Ganga–Mahakam Vision", and which German shipbuilder partnered with Mazagon Dock (MDL) for 6 AIP submarines under Project-75(I)?',
+      options: [
+        'Indonesia (Ganga–Mahakam Vision); TKMS (ThyssenKrupp Marine Systems, Germany)',
+        'Thailand; Naval Group (France)',
+        'Indonesia; Navantia (Spain)',
+        'Vietnam; TKMS (Germany)'
+      ],
+      answer: 0,
+      explanation: 'Ganga–Mahakam Vision is with Indonesia; Project-75(I) pairs MDL with Germany\'s TKMS for 6 AIP submarines! Also on p. 9: 3rd India–Australia Summit (Melbourne) finalised uranium export arrangements (for 100 GW Nuclear Mission by 2047); 1st India–Mali Forum held in Bamako; ABSS reached 261/1,340 stations; BHAVYA-Rasayan = 3 dedicated chemical parks.',
+      hook: 'Ganga–Mahakam = Indonesia; P-75(I) = MDL + TKMS Germany (6 AIP subs); Australia Summit (Melbourne) = uranium for 100 GW nuclear 2047.'
+    },
+    {
+      id: 'c1a_q31',
+      cat: 'global_culture',
+      catLabel: 'Global Ties, UNESCO & Culture',
+      page: 'p. 10',
+      badge: 'High Yield',
+      text: 'During the 16th India–Japan Summit in New Delhi (with PM Sanae Takaichi), what decade investment target was set, and on what date did the India–UK CETA (~99% duty-free) take effect?',
+      options: [
+        '10 trillion yen over a decade; 15 July 2026 ($100B trade target by 2030)',
+        '5 trillion yen over 5 years; 1 April 2026',
+        '10 trillion yen over a decade; 1 January 2026',
+        '15 trillion yen over a decade; 15 July 2026'
+      ],
+      answer: 0,
+      explanation: '16th India–Japan Summit (PM Sanae Takaichi) set a ¥10 trillion decade target; India–UK CETA took effect on 15 July 2026 (~99% duty-free, $100B by 2030). Also on p. 10: PM Modi Auckland visit (NZ$7B by 2030, Kiwifruit CoEs in Nagaland & UK); MAHSR Bullet Train (508 km, Surat–Vapi 1st service Aug 2027); White Rabbit IST fiber sync (CSIR-NPL + ISRO); INS Mahendragiri (6th P-17A, MDL); Saushrutam 2026 (AIIA Delhi).',
+      hook: 'Japan (Sanae Takaichi) = ¥10T/decade; UK CETA = 15 Jul 2026 (99% duty-free); Bullet Train 1st run = Surat–Vapi Aug 2027; White Rabbit = CSIR-NPL+ISRO.'
+    },
+    {
+      id: 'c1a_q32',
+      cat: 'infra_econ',
+      catLabel: 'Economy, Infra & Surveys',
+      page: 'p. 11',
+      badge: 'High Yield',
+      text: 'In FY 2025–26, India\'s seafood exports hit a record ₹73,890 crore ($8.46 billion). Which countries were #1 by VALUE and #1 by VOLUME respectively?',
+      options: [
+        'USA (#1 by value) and China (#1 by volume)',
+        'China (#1 by value) and USA (#1 by volume)',
+        'Japan (#1 by value) and EU (#1 by volume)',
+        'USA (#1 by value) and Vietnam (#1 by volume)'
+      ],
+      answer: 0,
+      explanation: 'Classic BPSC trap: USA was #1 by value while China was #1 by volume in India\'s record $8.46B (₹73,890 cr) FY25-26 seafood exports! Also on p. 11: PMSMA@10 (₹75 coin + ₹5 stamp, MMR cut 86%, institutional delivery 90.6%); SkyCast aviation weather at IGI Airport (India 19th country); Netra AEW&C FOC (DRDO-CABS on EMB-145); VYOMA Challenge ("Suno Sutra"); Op Amistad (Venezuela); Rajasthan–Haryana Yamuna Water MoU.',
+      hook: 'Seafood Exports FY25-26 = ₹73,890 cr / $8.46B (USA #1 value, China #1 volume); PMSMA@10 = ₹75 coin, MMR −86%; SkyCast = IGI (19th).'
+    },
+    {
+      id: 'c1a_q33',
+      cat: 'governance',
+      catLabel: 'Governance, Bills & Schemes',
       page: 'p. 12',
-      badge: 'BPSC Trap',
-      text: 'Match the following strategic water, hydro & infrastructure projects on p. 12:\n1. Kishau Multipurpose Dam — 422 MW hydro, 97,000 ha irrigation, Tons river (6 states)\n2. Kirthai-II Hydroelectric Project — 930 MW (840 MW underground + 90 MW dam-toe) run-of-river on Chenab river, Kishtwar (J&K; 121m dam, 4.29 km tunnel)\n3. MAHA Water Mission (1 Jun 2026) — Jal Shakti Ministry + ANRF, ₹200 crore for 5 years\n4. Great Nicobar Project — ₹81,000 crore, 166.10 sq km, implemented by ANIIDCO (NITI Aayog): Galathea Bay ICTT, greenfield airport, gas+solar hybrid power plant, modern township\nHow many pairs are correctly matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four are exact Edu Teria p. 12 facts. Remember Galathea Bay for Great Nicobar\'s International Container Transshipment Terminal (ICTT) and Chenab river for Kirthai-II.',
-      hook: 'Kishau = 422 MW / 97K ha; Kirthai-II = 930 MW Chenab (Kishtwar); MAHA Water = Jal Shakti+ANRF (₹200 cr); Great Nicobar = ₹81,000 cr, 166.10 km², Galathea Bay.'
+      badge: 'High Yield',
+      text: 'What is the outlay and job target of the PM Viksit Bharat Rozgar Yojana (PM-VBRY, ₹15,000 EPFO first-timer incentive), and what was the theme of the 11th NITI Aayog Governing Council?',
+      options: [
+        '₹99,446 crore for 3.5 crore jobs; "Inclusive Human Development for Viksit Bharat by 2047"',
+        '₹50,000 crore for 2 crore jobs; "Viksit Rajya for Viksit Bharat"',
+        '₹99,446 crore for 5 crore jobs; "Inclusive Human Development for Viksit Bharat by 2047"',
+        '₹1.5 lakh crore for 3.5 crore jobs; "Sabka Saath, Sabka Vikas"'
+      ],
+      answer: 0,
+      explanation: 'PM-VBRY outlay = ₹99,446 cr targeting 3.5 cr jobs (₹15,000 EPFO incentive). 11th NITI Aayog Governing Council theme = "Inclusive Human Development for Viksit Bharat by 2047". Also on p. 12: Bharat Innovates 2026 (Nice, France); Buddha disciples Sariputta & Moggallana relics exhibited in Mongolia.',
+      hook: 'PM-VBRY = ₹99,446 cr (3.5 cr jobs, ₹15,000 EPFO); 11th NITI GC = "Inclusive Human Dev for Viksit Bharat 2047"; Sariputta & Moggallana relics → Mongolia.'
+    },
+    {
+      id: 'c1a_q34',
+      cat: 'infra_econ',
+      catLabel: 'Economy, Infra & Surveys',
+      page: 'p. 12',
+      badge: null,
+      text: 'On which river is the 930 MW Kirthai-II Hydroelectric Project (Kishtwar, J&K) being built, and what is the outlay and transshipment port site of the Great Nicobar Project?',
+      options: [
+        'Chenab River (930 MW Kirthai-II); ₹81,000 crore (166.10 sq km) with ICTT at Galathea Bay',
+        'Jhelum River; ₹50,000 crore at Campbell Bay',
+        'Chenab River; ₹81,000 crore at Port Blair',
+        'Indus River; ₹72,000 crore at Galathea Bay'
+      ],
+      answer: 0,
+      explanation: 'Kirthai-II (930 MW, Kishtwar) is on the Chenab River, and the ₹81,000 cr Great Nicobar Project (166.10 sq km) includes the International Container Transshipment Terminal (ICTT) at Galathea Bay. Also on p. 12: MAHA Water Mission (₹200 cr, Jal Shakti + ANRF).',
+      hook: 'Kirthai-II = 930 MW Chenab (Kishtwar); Great Nicobar = ₹81,000 cr (166.10 sq km, Galathea Bay ICTT); MAHA Water = ₹200 cr.'
     }
   ]
 });

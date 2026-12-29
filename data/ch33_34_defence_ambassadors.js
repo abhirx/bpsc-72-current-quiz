@@ -2,8 +2,8 @@ window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
 window.BPSC_CHAPTERS.push({
   id: 'ch33_34_defence_ambassadors',
   chapterNumber: '33–34',
-  title: 'Defence (Exercises, Missiles, Drones, Ships) & Brand Ambassadors',
-  subtitle: 'Zero-omission coverage of pp. 83–98: All Exercises, Agni/BrahMos/Kusha/BMD, Drones, Project-17A/Aridaman/Tamal, Brand Ambassadors, Bihar Museum #1 Asia & Words of the Year',
+  title: 'Defence & Brand Ambassadors (Expanded Standalone)',
+  subtitle: '36 crisp standalone BPSC MCQs covering Exercises, Missiles, BMD, Drones, Ships, Bihar Museum #1 Asia, Brand Ambassadors & Words of the Year (pp. 83–98)',
   source: 'Edu Teria Ch. 33–34 (pp. 83–98)',
   categories: [
     { id: 'exercises_dom_multi', label: 'Domestic & Multilateral Exercises' },
@@ -20,28 +20,33 @@ window.BPSC_CHAPTERS.push({
       catLabel: 'Domestic & Multilateral Exercises',
       page: 'p. 83',
       badge: 'High Yield',
-      text: 'Match the following 2025–26 Indian Domestic Military Exercises (p. 83) with their exact venues & forces:\n1. Sea Vigil-2026 (5th ed, Nov 2026) — Entire Indian coastline & EEZ (Navy, ICG) | AJHE-26 / Sahayata Setu (Nov 2026) — AFS Jamnagar, Gujarat (Tri-service, ICG, NDRF + 24 friendly nations)\n2. ReSAREX-2026 (Sep 2026, ICG) — Mumbai coast | Rattleclap-III 2026 (Aug 2026, IAF) — Pokhran FFR, Jaisalmer (counter-UAS/anti-drone)\n3. Amogh Jwala 2026 (Mar 2026, Southern Command) — Babina FFR, Jhansi (UP) | Dweep Shakti 2026 (Mar 2026, A&N Command) — Port Blair\n4. Kharga Shakti 2026 (Feb 2026, Western Command) — Mahajan FFR, Bikaner | Agni Varsha 2026 (Southern Command) & Vayu Shakti-2026 (IAF, President Chief Guest) — Pokhran, Rajasthan\nHow many of these 4 groups are accurately matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four groups are exact Edu Teria p. 83 facts! Also note on p. 83: 4th Tri-Service Future Warfare Course-26 (Aug 2026, Manekshaw Centre, New Delhi); Sagar Kavach 2026 (Mahe/Kerala & Gujarat/Daman-Diu); Agni Pariksha 2026 (Army+ITBP, Arunachal Pradesh, Jan 2026); RPREX-2025 (ICG, Mumbai coast, Dec 2025); Poorvi Prachand Prahar 2025 (Tri-service, Mechuka, Arunachal, Nov 2025); Trishul 2025 (Navy-led Tri-service, Gujarat/RJ/N. Arabian Sea); Vayu Samanvay-II 2025 (Southern Command, Rajasthan desert).',
-      hook: 'Sea Vigil 5th = coastline; Sahayata Setu = Jamnagar; Rattleclap-III = IAF counter-drone Pokhran; Amogh Jwala = Babina Jhansi; Poorvi Prachand Prahar = Mechuka.'
+      text: 'Which 2026 Indian Air Force domestic exercise at Pokhran (Jaisalmer) focused specifically on Counter-UAS (anti-drone) operations, and where was the 2026 annual HADR exercise "Sahayata Setu (AJHE-26)" held?',
+      options: [
+        'Rattleclap-III 2026 (Pokhran); AFS Jamnagar, Gujarat (24 friendly nations)',
+        'Vayu Shakti 2026 (Pokhran); Port Blair',
+        'Rattleclap-III 2026 (Jodhpur); Visakhapatnam',
+        'Amogh Jwala 2026 (Pokhran); AFS Jamnagar'
+      ],
+      answer: 0,
+      explanation: 'Rattleclap-III 2026 (IAF, Pokhran, Aug 2026) focused on counter-UAS/anti-drone warfare. Sahayata Setu (AJHE-26, Nov 2026) was at AFS Jamnagar. Also on p. 83: Sea Vigil-2026 (5th ed, coastline); Amogh Jwala (Babina, Jhansi); Dweep Shakti (Port Blair); Kharga Shakti (Mahajan, Bikaner); Agni Varsha & Vayu Shakti (Pokhran); Poorvi Prachand Prahar (Mechuka, Arunachal); Trishul 2025 (Gujarat/RJ/Arabian Sea).',
+      hook: 'Rattleclap-III = IAF anti-drone (Pokhran); Sahayata Setu = Jamnagar; Poorvi Prachand Prahar = Mechuka (Arunachal).'
     },
     {
       id: 'c33_q02',
       cat: 'exercises_dom_multi',
       catLabel: 'Domestic & Multilateral Exercises',
       page: 'p. 84',
-      badge: null,
-      text: 'Which of the following remaining Domestic (p. 84) & Multilateral Exercises is INCORRECTLY matched?',
+      badge: 'High Yield',
+      text: 'Where was the FIRST BIMSTEC Maritime Security Exercise held (Oct–Nov 2026), and where was the 30th Malabar 2026 (with INS Sahyadri) held?',
       options: [
-        'NATPOLREX-X (ICG, Chennai coast), Amogh Fury 2025 (Thar Desert), Samanvay Shakti 2025 (Tinsukia, Assam), Prachand Shakti 2025 (Meerut, UP), & Divya Drishti 2025 (Sikkim)',
-        'Malabar 2026 (30th ed, Nov 2026, Yokosuka/Kanto, Japan — INS Sahyadri) & 1st BIMSTEC Maritime Security Exercise (Oct–Nov 2026, Andaman & Nicobar — Bangladesh, Myanmar, SL, Thailand ships + Nepal/Bhutan reps)',
-        'SAREX-2026 (12th ed, Paradip coast, Odisha; ICG + 30 nations) & Tarang Shakti 2026 (2nd ed, Jodhpur, Rajasthan; IAF\'s largest multilateral air exercise — 8 friendly + 32 observers)',
-        'IBSAMAR IX (Oct 2026) was held in Goa, while Pitch Black 2026 was hosted by France.'
+        'Andaman & Nicobar Islands (1st BIMSTEC Maritime); Yokosuka/Kanto, Japan (30th Malabar)',
+        'Visakhapatnam; Guam, USA',
+        'Andaman & Nicobar Islands; Darwin, Australia',
+        'Paradip, Odisha; Yokosuka, Japan'
       ],
-      answer: 3,
-      explanation: 'IBSAMAR IX (Oct 2026; India–Brazil–South Africa, est. 2008) was held at SIMON\'S TOWN, SOUTH AFRICA (INS Tarkash + Chetak heli)! Pitch Black 2026 (Jul–Aug 2026; IAF Rafales deployed) was hosted by AUSTRALIA (Darwin, Tindal & Amberley airbases). Also note on p. 84: 2nd ASEAN–India Maritime Exercise AIME 2026 (Subic Bay, Philippines — INS Sahyadri & INS Kulish); Operation Southern Readiness OSR 26-2 (1st time in India — Kochi, CMF CTF-154, 27 nations).',
-      hook: 'Malabar 30th = Japan (Sahyadri); 1st BIMSTEC Maritime = A&N; SAREX 12th = Paradip; Tarang Shakti 2nd = Jodhpur; IBSAMAR IX = Simon\'s Town (Tarkash); Pitch Black = Australia.'
+      answer: 0,
+      explanation: '1st BIMSTEC Maritime Security Exercise = Andaman & Nicobar; 30th Malabar 2026 = Yokosuka/Kanto, Japan (INS Sahyadri). Also on p. 84: 2nd Tarang Shakti = Jodhpur (IAF\'s largest multilateral air drill); 12th SAREX = Paradip (Odisha); IBSAMAR IX = Simon\'s Town, South Africa (INS Tarkash); 2nd AIME (ASEAN–India) = Subic Bay, Philippines; Pitch Black 2026 = Australia (IAF Rafales); OSR 26-2 = Kochi (1st time in India, CMF CTF-154).',
+      hook: '1st BIMSTEC Maritime = A&N; 30th Malabar = Japan (Sahyadri); Tarang Shakti 2nd = Jodhpur; IBSAMAR IX = South Africa.'
     },
     {
       id: 'c33_q03',
@@ -49,23 +54,28 @@ window.BPSC_CHAPTERS.push({
       catLabel: 'Domestic & Multilateral Exercises',
       page: 'p. 85',
       badge: 'BPSC Trap',
-      text: 'Consider these 2025–26 Multilateral Exercises on p. 85:\n1. RIMPAC 2026 (30th ed, Hawaii/Pearl Harbor, 30 nations, theme "Partners: Integrated and Prepared"): India deployed P-8I and served as Deputy Commander Task Force for Theatre ASW.\n2. Khaan Quest 2026 (23rd ed, Ulaanbaatar, Mongolia, 18 nations); PRAGATI 2026 (1st ed, Umroi, Meghalaya, 13 nations); Balikatan 2026 (41st ed, Philippines–USA + 5 nations, "Shoulder-to-Shoulder").\n3. MILAN 2026 (13th ed, Visakhapatnam/Bay of Bengal, 74 nations, closed aboard INS Vikrant); Kakadu 2026 (17th ed, Darwin, Australia — INS Nilgiri); Sea Dragon 2026 (Guam — P-8I); IONS IMEX TTX 2026 (Kochi — India assumed 2026–28 IONS Chair after 16 yrs).\n4. Dosti 2026 (17th ed, Maldives — ICG, SLCG, MNDF; Bangladesh observer); Malabar 2025 (29th ed, Guam — INS Sahyadri); Ocean Sky 2025 (Gando AB, Canary Islands, Spain — India became 1st non-NATO nation to join); Bright Star 2025 (Cairo West AB, Egypt).\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements cover every single multilateral exercise on p. 85 accurately! Note the standout BPSC trap: India became the 1st non-NATO country to participate in Spain\'s Ocean Sky 2025 (Canary Islands).',
-      hook: 'RIMPAC 30th = Hawaii (P-8I); MILAN 13th = Vizag (74 nations, Vikrant); Kakadu 17th = Nilgiri; Ocean Sky 2025 (Spain) = India 1st non-NATO nation; Dosti 17th = Maldives.'
+      text: 'In which NATO-run multilateral air exercise (Canary Islands, Spain, Oct 2025) did India become the FIRST non-NATO nation to participate?',
+      options: ['Pitch Black 2026', 'Ocean Sky 2025 (Gando Air Base, Spain)', 'Cold Response 2026', 'Bright Star 2025'],
+      answer: 1,
+      explanation: 'India became the 1st non-NATO nation to join Spain\'s Ocean Sky 2025! Also on p. 85: 30th RIMPAC (Hawaii, P-8I); 13th MILAN 2026 (Visakhapatnam, 74 nations, closed on INS Vikrant); 17th Kakadu (Darwin, INS Nilgiri); 1st PRAGATI 2026 (Umroi, Meghalaya, 13 nations); 23rd Khaan Quest (Mongolia); 41st Balikatan (Philippines); 17th Dosti (Maldives, ICG).',
+      hook: 'Ocean Sky 2025 (Spain) = India 1st non-NATO nation; 13th MILAN = Vizag (74 nations, INS Vikrant); 17th Kakadu = INS Nilgiri.'
     },
     {
       id: 'c33_q04',
       cat: 'exercises_bilateral',
       catLabel: 'Bilateral & Foreign Exercises',
       page: 'p. 86',
-      badge: 'High Yield',
-      text: 'Match India\'s 2025–26 Bilateral Exercises with USA, Japan, France, UK, Australia & Indonesia (p. 86):\n1. USA: Tiger Triumph 2026 (5th, Vizag — NDRF joined 1st time), Yudh Abhyas 2026 (22nd, Auli UK & Mahajan RJ), EOD 2026 (8th, Kochi), Vajra Prahar 2026 (16th, Bakloh HP)\n2. Japan: JIMEX 2026 (8th, Honshu — INS Sahyadri & JS Ise), Veer Guardian 2026 (2nd, AFS Jodhpur), Dharma Guardian 2026 (7th, Chaubattia UK — Ladakh Scouts)\n3. France: Varuna 2026 (24th, Toulon — INS Trishul), Garuda-2025 (8th, Mont-de-Marsan), Shakti-2025 (8th, La Cavalerie)\n4. UK / Australia / Indonesia: Konkan 2026 (Plymouth, UK), Ajeya Warrior 2025 (8th, Mahajan RJ); Austrahind 2026 (5th, Thiruvananthapuram), AUSINDEX 2025 (Guam/Perth); Garuda Shakti 2026 (11th, Banyuwangi, Indonesia), Samudra Shakti 2025 (5th, Vizag)\nHow many of these 4 groups are accurately matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four groups match every single row of p. 86 accurately! Remember: Tiger Triumph 2026 saw NDRF participate for the first time; Dharma Guardian 2026 was held at Chaubattia (Uttarakhand) with Ladakh Scouts.',
-      hook: 'USA: Tiger Triumph (Vizag, NDRF), Yudh Abhyas (Auli+Mahajan), Vajra Prahar (Bakloh) | Japan: JIMEX (Honshu), Veer Guardian (Jodhpur), Dharma Guardian (Chaubattia) | France: Varuna (Toulon).'
+      badge: null,
+      text: 'Which bilateral India–USA tri-service exercise (5th ed, Visakhapatnam, Nov 2026) saw NDRF participate for the FIRST time, and where was the 22nd Yudh Abhyas 2026 held?',
+      options: [
+        'Tiger Triumph 2026 (NDRF 1st time); Auli (Uttarakhand) & Mahajan (Rajasthan)',
+        'Vajra Prahar 2026; Bakloh (Himachal Pradesh)',
+        'Tiger Triumph 2026; Fort Wainwright, Alaska',
+        'Cope India 2026; Auli (Uttarakhand)'
+      ],
+      answer: 0,
+      explanation: 'Tiger Triumph 2026 (Vizag) included NDRF for the 1st time; 22nd Yudh Abhyas 2026 = Auli & Mahajan (16th Vajra Prahar = Bakloh HP). Also on p. 86: Japan — JIMEX 8th (Honshu, Sahyadri), Veer Guardian 2nd (Jodhpur), Dharma Guardian 7th (Chaubattia UK, Ladakh Scouts); France — Varuna 24th (Toulon, Trishul), Garuda 8th & Shakti 8th (France); UK — Konkan (Plymouth), Ajeya Warrior 8th (Mahajan); Australia — Austrahind 5th (Thiruvananthapuram); Indonesia — Garuda Shakti 11th (Banyuwangi).',
+      hook: 'Tiger Triumph 26 = Vizag (NDRF 1st time); Yudh Abhyas 22nd = Auli+Mahajan; Veer Guardian = Jodhpur; Dharma Guardian = Chaubattia.'
     },
     {
       id: 'c33_q05',
@@ -73,28 +83,28 @@ window.BPSC_CHAPTERS.push({
       catLabel: 'Bilateral & Foreign Exercises',
       page: 'p. 87',
       badge: 'BPSC Trap',
-      text: 'Which of the following 2025–26 Bilateral Exercises on p. 87 is INCORRECTLY matched with its partner country or venue?',
+      text: 'Which India–UAE high-altitude army exercise debuted in Chaubattia (Uttarakhand) in Oct 2026, and which bilateral exercise with Seychelles featured ALL THREE Indian services for the first time?',
       options: [
-        'Sri Lanka: Mitra Shakti 2026 (12th, Maduru Oya) & SLINEX-2026 (13th, Vizag) | Malaysia: Udara Shakti 2026, Harimau Shakti 2026 (6th) & Samudra Laksamana (4th) — all in Malaysia',
-        'Myanmar: 1st Rahat Mitra 2026 (Tri-service, Chennai), IMBAX 2026 (5th, Umroi, Meghalaya), IMNEX-26 (8th, Vizag — INS Rana & INS Sumedha) | Singapore: SIMBEX-2026 (33rd, Vizag — INS Nilgiri & INS Kamorta)',
-        'UAE: 1st Mountain Guardian 2026 (Chaubattia, UK) | Kazakhstan: KAZIND 2026 (9th, Oskemen) | Mongolia: Nomadic Elephant-26 (18th, Pithoragarh, UK) | Thailand: Maitree 2026 (15th, Surat Thani)',
-        'Seychelles: Lamitiye 2026 (11th, Army only) | Kyrgyzstan: Khanjar 2026 (13th, Bishkek) | Egypt: Cyclone 2026 (4th, Rajasthan)'
+        '1st Mountain Guardian 2026 (India–UAE); 11th Lamitiye 2026 (India–Seychelles)',
+        'Desert Cyclone (India–UAE); 12th Mitra Shakti (Sri Lanka)',
+        '1st Rahat Mitra 2026 (India–UAE); 11th Lamitiye 2026',
+        '1st Mountain Guardian 2026 (India–Oman); 13th Khanjar 2026'
       ],
-      answer: 3,
-      explanation: 'Three traps in Option D: Lamitiye 2026 (11th, Seychelles) featured ALL THREE Indian services (Tri-service) for the FIRST time; Khanjar 2026 (13th, India–Kyrgyzstan) was held at Misamari, Sonitpur (Assam); Cyclone 2026 (4th, India–Egypt) was held at Anshas, Egypt! Also note on p. 87: INDRA 2025 (India–Russia, Chennai & Mahajan); CINBAX-II 2026 (Cambodia); DUSTLIK 2026 (7th, Namangan, Uzbekistan).',
-      hook: '1st Mountain Guardian = India–UAE (Chaubattia); 1st Rahat Mitra = India–Myanmar (Chennai); Lamitiye 11th = 1st Tri-Service (Seychelles); Khanjar 13th = Misamari (Assam); Cyclone 4th = Egypt.'
+      answer: 0,
+      explanation: '1st Mountain Guardian 2026 = India–UAE (Chaubattia UK); 11th Lamitiye 2026 = India–Seychelles (1st Tri-service)! Also on p. 87: 1st Rahat Mitra = India–Myanmar tri-service (Chennai); 13th Khanjar (Kyrgyzstan) = Misamari, Assam; 4th Cyclone (Egypt) = Anshas, Egypt; 18th Nomadic Elephant (Mongolia) = Pithoragarh; 9th KAZIND = Oskemen, Kazakhstan; 7th DUSTLIK = Uzbekistan; 15th Maitree = Thailand; 33rd SIMBEX = Vizag (Nilgiri & Kamorta); 12th Mitra Shakti = Sri Lanka.',
+      hook: '1st Mountain Guardian = UAE (Chaubattia); 1st Rahat Mitra = Myanmar (Chennai); Lamitiye 11th = 1st Tri-Service (Seychelles); Khanjar 13th = Misamari (Assam).'
     },
     {
       id: 'c33_q06',
       cat: 'exercises_bilateral',
       catLabel: 'Bilateral & Foreign Exercises',
       page: 'p. 88',
-      badge: 'BPSC Trap',
-      text: 'Consider the remaining Bilateral (p. 88) and Non-Indian Military Exercises:\n1. India Bilateral: Bongosagar & IN-BN CORPAT (Bangladesh), Ekuverin 2025 (14th, Thiruvananthapuram — Maldives), Surya Kiran 2025 (19th, Pithoragarh — Nepal), VINBAX 2025 (6th, Hanoi — Vietnam), Bold Kurukshetra 2025 (14th, Jodhpur — Singapore), Ja Maata 2025 (Chennai — Japan CG), 1st Tiger Claw-2025 (N. India — US IAF), 2nd Sahyog HopTac (Chennai — Vietnam CG).\n2. Non-Indian: Tiger Lightning 2026 (Bangladesh–USA, Sylhet), SAREX (Japan–South Korea, Jeju, resumed after 9 yrs), Freedom Shield 2026 (USA–South Korea), Cold Response 2026 (NATO, Norway/Finland/Arctic), Gulf Shield 2026 (6 GCC Air Forces, Saudi Arabia).\n3. "Will for Peace 2026" (BRICS+ Naval Exercise, Cape Town, South Africa, Jan 2026): South Africa, China, Russia, Iran & UAE participated (Brazil, Indonesia, Ethiopia, Egypt observers), while INDIA DID NOT PARTICIPATE (MEA clarified it was South Africa\'s initiative, not an official BRICS institutional activity).\nWhich statements are correct?',
-      options: ['1 and 2 only', '2 and 3 only', '1 and 3 only', '1, 2 and 3'],
-      answer: 3,
-      explanation: 'All three statements cover every single row of p. 88 accurately! "Will for Peace 2026" (India opted out) is a classic BPSC Prelims trap.',
-      hook: '1st Tiger Claw = India–US Air Force; Ja Maata = Japan CG ("See you again"); Will for Peace 2026 (Cape Town) = BRICS+ naval drill where INDIA DID NOT PARTICIPATE.'
+      badge: 'High Yield',
+      text: 'Which BRICS+ naval exercise near Cape Town (South Africa, Jan 2026) — featuring South Africa, China, Russia, Iran & UAE — did INDIA explicitly NOT participate in?',
+      options: ['IBSAMAR IX', 'Will for Peace 2026', 'Mosi-III', 'Gulf Shield 2026'],
+      answer: 1,
+      explanation: 'India opted out of "Will for Peace 2026" (Cape Town, Jan 2026), clarifying it was South Africa\'s unilateral initiative, not an official BRICS institutional event! Also on p. 88: 1st Tiger Claw-2025 = India–US Air Force; Ja Maata = India–Japan Coast Guard (Chennai); Surya Kiran 19th = Pithoragarh (Nepal); Ekuverin 14th = Thiruvananthapuram (Maldives); VINBAX 6th = Hanoi (Vietnam); Tiger Lightning 2026 = Bangladesh–USA.',
+      hook: 'Will for Peace 2026 (Cape Town BRICS+ naval drill) = INDIA DID NOT PARTICIPATE!'
     },
     {
       id: 'c33_q07',
@@ -102,28 +112,33 @@ window.BPSC_CHAPTERS.push({
       catLabel: 'Missiles, BMD & Air Defence',
       page: 'p. 89',
       badge: 'High Yield',
-      text: 'Match India\'s Air-to-Surface, Air-to-Air, and Surface-to-Surface missiles (p. 89) with their exact specs:\n1. Rudram-II (DRDO RCI Hyderabad, tested from Su-30MKI) — Anti-radiation SEAD missile, range 300–350 km, Mach 5.5\n2. TARA (Tactical Advanced Range Augmentation, 1st flight 7 May 2026) — Indigenous glide weapon (no engine), range 150–180 km, 640–1,200 km/h\n3. ULPGM-V3 (Kurnool, AP) — UAV-launched 12.5 kg fire-and-forget missile (IIR seeker) | Astra Mk-1 — 1st indigenous BVRAAM (>100 km) | NASM-SR — Naval helicopter anti-ship missile (~55 km, 100 kg warhead)\n4. Surface-to-Surface: Pralay (quasi-ballistic, 150–500 km, 350–1,000 kg, Mach 6.1; twin salvo tested), LRLACM (15 Jun 2026, 1,000–1,500 km cruise), MPATGM (2.5 km, 15 kg, Ahilyanagar MH), Pinaka LRGR-120 (120 km guided rocket)\nHow many of these 4 groups are accurately matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four groups cover every single missile row on p. 89 accurately!',
-      hook: 'Rudram-II = 300–350 km Mach 5.5; TARA = 1st glide weapon (150–180 km); ULPGM-V3 = drone missile; Pralay = 150–500 km quasi-ballistic; LRLACM = 1,000–1,500 km; Pinaka LRGR = 120 km.'
+      text: 'What is "TARA" (Tactical Advanced Range Augmentation, 1st flight 7 May 2026, DRDO RCI Hyderabad), and what is the range of India\'s indigenous Pinaka LRGR-120 guided rocket?',
+      options: [
+        'India\'s 1st indigenous glide weapon system (no engine, 150–180 km); Pinaka LRGR-120 = 120 km',
+        'An anti-radiation missile (350 km); Pinaka LRGR-120 = 90 km',
+        'A drone-launched missile; Pinaka LRGR-120 = 120 km',
+        'A hypersonic cruise missile; Pinaka LRGR-120 = 150 km'
+      ],
+      answer: 0,
+      explanation: 'TARA is India\'s 1st indigenous glide weapon (150–180 km, 640–1,200 km/h); Pinaka LRGR-120 = 120 km. Also on p. 89: Rudram-II (anti-radiation SEAD, 300–350 km, Mach 5.5); ULPGM-V3 (12.5 kg UAV missile, Kurnool); Astra Mk-1 (BVRAAM >100 km); NASM-SR (55 km heli anti-ship); Pralay (150–500 km quasi-ballistic, twin salvo tested); LRLACM (1,000–1,500 km cruise, 15 Jun 2026); MPATGM (2.5 km, 15 kg).',
+      hook: 'TARA = 1st glide weapon (150–180 km); Rudram-II = 300–350 km Mach 5.5; Pralay = 150–500 km; LRLACM = 1,000–1,500 km; Pinaka LRGR = 120 km.'
     },
     {
       id: 'c33_q08',
       cat: 'missiles_bmd',
       catLabel: 'Missiles, BMD & Air Defence',
       page: 'p. 90',
-      badge: 'BPSC Trap',
-      text: 'Examine the Agni Series, BrahMos & K-4 SLBM table on p. 90. Which statement is INCORRECT?',
+      badge: 'High Yield',
+      text: 'From which nuclear submarine did India successfully test the 3,500 km solid-fuel K-4 SLBM, and from what mobile platform was Agni-Prime (Agni-P, 1,000–2,000 km) tested on 24 September 2025?',
       options: [
-        'Agni-I (SRBM, 700–900 km, 1-stage, tested 22 May 2026), Agni-II (MRBM, 2,000–3,000 km), Agni-III (IRBM, 3,000+ km, tested 6 Feb 2026), Agni-IV (IRBM, 4,000+ km, tested 6 Aug 2026).',
-        'Agni-V (5,000+ km, 3-stage, Mission Divyastra MIRV) made India the 6th nation with MIRV capability (after USA, Russia, China, UK, France); Agni-Prime (Agni-P, 1,000–2,000 km) was tested from a rail-based canisterised launcher on 24 Sep 2025; Agni-VI (proposed ICBM, 8,000–12,000 km).',
-        'BrahMos (DRDO + Russia NPO Mashinostroyenia, Mach 2.8–3, 290 km base; BrahMos-NG ~Mach 5): delivered to Philippines ($375M), deals signed with Vietnam & Indonesia in 2026, talks with UAE (~$800M).',
-        'K-4 is a 750 km liquid-fuel SLBM tested from INS Arihant.'
+        'INS Arighaat (Bay of Bengal off Visakhapatnam); Rail-based canisterised launcher',
+        'INS Arihant; Road-mobile TEL',
+        'INS Aridaman; Ship-based VLS',
+        'INS Arighaat; Underground silo'
       ],
-      answer: 3,
-      explanation: 'K-4 is a ~3,500 km, 2-stage SOLID-fuel Submarine-Launched Ballistic Missile (SLBM) successfully tested from INS ARIGHAAT off Visakhapatnam in the Bay of Bengal!',
-      hook: 'Agni-V MIRV = India 6th nation; Agni-P = rail-launcher tested (24 Sep 2025); BrahMos exports = Philippines, Vietnam, Indonesia; K-4 SLBM = 3,500 km solid-fuel from INS Arighaat.'
+      answer: 0,
+      explanation: 'K-4 SLBM (~3,500 km, 2-stage solid) was tested from INS Arighaat; Agni-Prime was tested from a rail-based canisterised launcher (24 Sep 2025). Agni-V (5,000+ km, Mission Divyastra MIRV) made India the 6th MIRV nation; BrahMos deals signed with Philippines, Vietnam & Indonesia.',
+      hook: 'K-4 SLBM (3,500 km) = INS Arighaat; Agni-P = rail-based launcher (24 Sep 2025); Agni-V MIRV = India 6th nation.'
     },
     {
       id: 'c33_q09',
@@ -131,158 +146,470 @@ window.BPSC_CHAPTERS.push({
       catLabel: 'Missiles, BMD & Air Defence',
       page: 'p. 91',
       badge: 'High Yield',
-      text: 'Consider India\'s Hypersonic, Multi-Layered BMD, and Air Defence breakthroughs on p. 91:\n1. LR-AShM (Long Range Anti-Ship Hypersonic Glide Missile) has a ~1,500 km range and Mach 8–10 speed (2-stage solid rocket + HGV).\n2. After June 2026 DRDO tests intercepting 5,000–10,000 km ICBMs (both exo- & endo-atmospheric), India became the 5th nation with Multi-Layered BMD capability (after USA, Russia, China, Israel).\n3. "Mission Sudarshan Chakra" integrates radars, EW jammers, Project Kusha interceptors, and laser DEWs with S-400, Akash, and QRSAM into a unified Kill-Web Grid.\n4. Akash-NG (80 km range, Mach 2.5, 10 simultaneous targets) completed user trials; Project Kusha (ERADS, tested from APJ Abdul Kalam Island) develops 3 indigenous LR-SAM interceptors: M1 (~150 km), M2 (~250 km), and M3 (350–400 km).\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements are exact Edu Teria p. 91 facts! Memorise India\'s 5th-nation BMD rank and Project Kusha\'s 3 ranges (M1: 150 km, M2: 250 km, M3: 350–400 km).',
-      hook: 'LR-AShM = 1,500 km Mach 8–10; Multi-Layered BMD = India 5th nation (Jun 2026); Akash-NG = 80 km; Project Kusha = M1 (150), M2 (250), M3 (350–400 km).'
+      text: 'After June 2026 DRDO flight tests intercepting 5,000–10,000 km ICBMs, India became the FIFTH country with Multi-Layered Ballistic Missile Defence (BMD) capability — after which four nations?',
+      options: [
+        'USA, Russia, China, and Israel',
+        'USA, Russia, France, and UK',
+        'USA, Russia, China, and France',
+        'USA, Russia, Japan, and Israel'
+      ],
+      answer: 0,
+      explanation: 'India became the 5th nation with Multi-Layered (exo- & endo-atmospheric) BMD after USA, Russia, China, and Israel! Also on p. 91: LR-AShM hypersonic anti-ship glide missile (~1,500 km, Mach 8–10); Mission Sudarshan Chakra (Kill-Web Grid); Akash-NG (80 km, Mach 2.5, 10 targets).',
+      hook: 'Multi-Layered BMD = India 5th nation (after USA, Russia, China, Israel); LR-AShM = 1,500 km Mach 8–10; Akash-NG = 80 km.'
     },
     {
       id: 'c33_q10',
       cat: 'missiles_bmd',
       catLabel: 'Missiles, BMD & Air Defence',
-      page: 'p. 92',
-      badge: null,
-      text: 'Match the following Foreign Missiles in news (2025–26, p. 92) with their exact countries:\n1. Yildirimhan (ICBM unveiled at SAHA 2026) — Turkey | RS-28 Sarmat, Oreshnik (hypersonic) & R-37M (Mach 6 "AWACS Killer", India buying for Su-30MKI) — Russia\n2. LGM-30G Minuteman-III ("Doomsday Missile", 13,000 km, Mach 23) — USA | Sky Sting (6th-gen 250 km BVRAAM by Rafael) — Israel\n3. YJ-20 & YJ-21 (hypersonic anti-ship) — China | Taimoor (ALCM) & Fatah-4 (750 km cruise) — Pakistan\n4. Zam-2.0 (AI underwater torpedo, Oct 2026) — North Korea | M51.3 (SLBM from Le Vigilant) — France | Flamingo FP-5 (3,000 km cruise) — Ukraine\nHow many of these 4 groups are accurately matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four groups match every single foreign missile on p. 92! Also note Germany supplied Patriot air defence to Ukraine, and South Korea tested its 1st indigenous hypersonic HGV missile (>Mach 5).',
-      hook: 'Yildirimhan = Turkey; Oreshnik/R-37M = Russia; Minuteman-III = USA; Sky Sting = Israel; YJ-20/21 = China; Taimoor/Fatah-4 = Pak; Zam-2.0 = N. Korea; M51.3 = France; Flamingo FP-5 = Ukraine.'
+      page: 'p. 91',
+      badge: 'BPSC Trap',
+      text: 'Under DRDO\'s indigenous air-defence shield "Project Kusha" (ERADS — India\'s alternative to S-400), what are the ranges of its three LR-SAM interceptors M1, M2, and M3?',
+      options: [
+        'M1: ~150 km | M2: ~250 km | M3: 350–400 km',
+        'M1: 80 km | M2: 150 km | M3: 250 km',
+        'M1: 100 km | M2: 200 km | M3: 500 km',
+        'M1: 150 km | M2: 300 km | M3: 600 km'
+      ],
+      answer: 0,
+      explanation: 'Project Kusha develops 3 LR-SAM interceptors: M1 (~150 km), M2 (~250 km), and M3 (350–400 km), tested from APJ Abdul Kalam Island.',
+      hook: 'Project Kusha (indigenous S-400): M1 = 150 km · M2 = 250 km · M3 = 350–400 km.'
     },
     {
       id: 'c33_q11',
-      cat: 'drones_antidrone',
-      catLabel: 'Drones & Anti-Drone Systems',
-      page: 'pp. 92–93',
-      badge: 'High Yield',
-      text: 'Consider India\'s new Military Drone Units & Indigenous Drones (pp. 92–93):\n1. Indian Army formed "Shaurya Squadrons" (armoured drone sub-units; infantry version = Ashwini Platoons), 15–20 "Shaktibaan Regiments" (Artillery, 5–500 km), and "Baz Battalion"; BSF unveiled all-women "Durga Drone Squadron".\n2. Exercises: Army\'s "Drone Prahar" (East Siang, Arunachal Pradesh); 1st India–EU counter-terror drone drill (Manesar, Gurugram, Oct 2025).\n3. Indigenous Drones: Divyastra Mk-1 & Mk-2 (1,500–2,000 km, Hoverit Lucknow), Ahuti Mk-II (498 km/h fastest multi-rotor UAV in South Asia, Apollyon Dynamics Hyderabad), Peacekeeper/Agniveg (106 kamikaze drones, SMPP), Vayu Astra-1 (Nibe Pune), Kaal Bhairav (3,000 km / 30 hrs, FWDA Bengaluru + Sketchpixel Portugal under Op 777).\n4. Project Vayu Baan (IAF heli-launched kamikaze), Sheshnag-150 (1,000 km swarm, NRT Bengaluru), AVATAAR (India\'s 1st amphibious drone, AquaAirX Bengaluru), & Arjun (DGCA-certified agri drone, PRYMA Aerospace).\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements cover every single drone unit and indigenous drone on pp. 92–93 accurately!',
-      hook: 'Durga Drone Sqn = BSF women; Shaktibaan = Artillery; Ahuti Mk-II = 498 km/h fastest; Kaal Bhairav = 3,000 km AI drone; AVATAAR = 1st amphibious drone; Sheshnag-150 = 1,000 km swarm.'
+      cat: 'missiles_bmd',
+      catLabel: 'Missiles, BMD & Air Defence',
+      page: 'p. 92',
+      badge: null,
+      text: 'Which country developed the "R-37M" (AWACS Killer, being procured for Su-30MKI) & "Oreshnik" missiles, and which country developed the 250 km "Sky Sting" BVRAAM?',
+      options: [
+        'Russia (R-37M & Oreshnik) and Israel (Sky Sting)',
+        'France (R-37M) and USA (Sky Sting)',
+        'Russia (R-37M) and France (Sky Sting)',
+        'Israel (R-37M) and USA (Sky Sting)'
+      ],
+      answer: 0,
+      explanation: 'R-37M & Oreshnik are Russian missiles, and Sky Sting (250 km BVRAAM) is Israeli.',
+      hook: 'R-37M & Oreshnik = Russia; Sky Sting (250 km) = Israel.'
     },
     {
       id: 'c33_q12',
       cat: 'drones_antidrone',
       catLabel: 'Drones & Anti-Drone Systems',
-      page: 'p. 93',
-      badge: 'BPSC Trap',
-      text: 'Which of the following Anti-Drone Systems & global drone news items on p. 93 is INCORRECTLY stated?',
+      page: 'pp. 92–93',
+      badge: 'High Yield',
+      text: 'Which paramilitary force unveiled the all-women "Durga Drone Squadron", and what are the Indian Army\'s new Artillery drone regiments (5–500 km swarm/loitering) called?',
       options: [
-        'SAKSHAM (Situational Awareness for Kinetic Soft and Hard Kill Assets Management) — Army counter-drone grid developed with BEL Ghaziabad (3,000m / 10,000 ft TBS, synced with Akashteer).',
-        'Bhargavastra — Indigenous counter-drone system by Solar Industries (Nagpur) firing 64 guided micro-missiles in 10 seconds (detection 6–10 km, kill range 2.5 km).',
-        '"Baaj Akh" — Launched by Punjab Police as India\'s 1st state-level anti-drone system on the international border to curb cross-border drug smuggling.',
-        'India\'s National Military Drone Technology Hub (₹500 cr) is being set up at IIT Delhi, while Russia developed the "Ghost Jellyfish" underwater drone.'
+        'BSF (Durga Drone Squadron); Shaktibaan Regiments (15–20 regiments)',
+        'CRPF; Shaurya Squadrons',
+        'BSF; Baz Battalion',
+        'ITBP; Shaktibaan Regiments'
       ],
-      answer: 3,
-      explanation: 'India\'s National Military Drone Technology Hub (₹500 crore) is being set up at IIT KANPUR (not IIT Delhi)! And CHINA developed the "Ghost Jellyfish" underwater drone & "GJ-21" stealth UAV; RUSSIA tested the nuclear-powered "Poseidon" underwater drone; AUSTRALIA developed the "MQ-28A Ghost Bat".',
-      hook: 'SAKSHAM = BEL; Bhargavastra = Solar Industries (64 micro-missiles/10s); Baaj Akh = Punjab Police; Military Drone Hub = IIT KANPUR (₹500 cr); Ghost Jellyfish = China; Poseidon = Russia.'
+      answer: 0,
+      explanation: 'BSF unveiled the all-women "Durga Drone Squadron". Army formed 15–20 "Shaktibaan Regiments" (Artillery), "Shaurya Squadrons" (Armoured), "Ashwini Platoons" (Infantry), and "Baz Battalion".',
+      hook: 'Durga Drone Sqn = BSF women; Shaktibaan = Army Artillery drones; Shaurya = Armoured; Ashwini = Infantry.'
     },
     {
       id: 'c33_q13',
-      cat: 'ships_misc',
-      catLabel: 'Warships, Submarines & Defence Misc',
-      page: 'p. 94',
-      badge: 'High Yield',
-      text: 'Consider Project 17A (Nilgiri-class, ₹45,000 cr, 7 stealth guided-missile frigates with ≥75% indigenous content) and other ships on p. 94:\n1. Four frigates were built by MDL Mumbai (INS Nilgiri — 1st, commissioned 15 Jan 2025; Udaygiri; Taragiri F41; Mahendragiri) and three by GRSE Kolkata (Himgiri, Dunagiri, and Vindhyagiri — 7th & final frigate delivered 27 Nov 2026).\n2. India\'s first indigenous Fleet Support Ship "Surya" (FSS-1, ~82% indigenous) was launched on 6 Oct 2026 at Hindustan Shipyard Ltd (HSL), Visakhapatnam.\n3. INS Samarthak (Navy\'s 1st Multi-Purpose Vessel, built by L&T Shipyard) was commissioned on 16 Oct 2026 at Karwar, Karnataka.\n4. ORV Sagar Manthan (89.5m indigenous Ocean Research Vessel by GRSE Kolkata for NCPOR/MoES, replacing 43-yr-old ORV Sagar Kanya) was launched on 9 Sep 2026.\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements cover every single ship on p. 94 accurately! With Vindhyagiri\'s delivery on 27 Nov 2026, all 7 Project-17A frigates are complete.',
-      hook: 'Project-17A (7 frigates: 4 MDL + 3 GRSE, last = Vindhyagiri 27 Nov 2026); Surya FSS-1 = HSL; INS Samarthak = 1st MPV (L&T); ORV Sagar Manthan = GRSE (replaces Sagar Kanya).'
+      cat: 'drones_antidrone',
+      catLabel: 'Drones & Anti-Drone Systems',
+      page: 'pp. 92–93',
+      badge: null,
+      text: 'Which indigenous drone clocked 498 km/h to become South Asia\'s fastest multi-rotor UAV, and what is India\'s FIRST amphibious (air-to-water) drone developed by Bengaluru\'s AquaAirX?',
+      options: [
+        'Ahuti Mk-II (Apollyon Dynamics, Hyderabad); AVATAAR',
+        'Kaal Bhairav (FWDA, 3,000 km); Sheshnag-150',
+        'Divyastra Mk-2 (Hoverit, Lucknow); AVATAAR',
+        'Ahuti Mk-II; Vayu Astra-1'
+      ],
+      answer: 0,
+      explanation: 'Ahuti Mk-II (498 km/h, Apollyon Dynamics) is South Asia\'s fastest multi-rotor UAV; AVATAAR (AquaAirX Bengaluru) is India\'s 1st amphibious drone. Also: Kaal Bhairav (3,000 km / 30 hr AI combat drone, FWDA + Portugal Op 777); Sheshnag-150 (1,000 km swarm); Peacekeeper/Agniveg (106 kamikaze, SMPP); Project Vayu Baan (IAF heli-launched); Divyastra Mk-1/2 (Hoverit Lucknow).',
+      hook: 'Ahuti Mk-II = 498 km/h fastest; AVATAAR = 1st amphibious drone; Kaal Bhairav = 3,000 km AI drone; Sheshnag-150 = 1,000 km swarm.'
     },
     {
       id: 'c33_q14',
-      cat: 'ships_misc',
-      catLabel: 'Warships, Submarines & Defence Misc',
-      page: 'p. 95',
-      badge: null,
-      text: 'Match the indigenous vessels inducted on p. 95:\n1. INS Sanshodhak — 4th & final Survey Vessel Large (SVL) by GRSE + L&T (others: Sandhayak, Nirdeshak, Ikshak)\n2. Hovercraft "H-561" (18 Jun 2026) — ICG\'s 1st indigenous Air Cushion Vehicle (1st of 6, built by Chowgule & Co, Goa)\n3. ICGS Adamya (1st of 8 FPVs) & ICGS Achal (5th) — Fast Patrol Vessels built by Goa Shipyard Ltd (GSL)\n4. ASW-SWC (16 total: 8 Arnala-class by GRSE + 8 Mahe-class by CSL/L&T) — INS Amini (5th), INS Agray, INS Anjadip ("Dolphin Hunter", 3rd), INS Androth (2nd, Lakshadweep island), & INS Malwan (2nd Mahe-class by Cochin Shipyard)\nHow many of these 4 groups are accurately matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four groups cover every single ship on p. 95 accurately! Remember "Dolphin Hunter" for INS Anjadip (commissioned 27 Feb 2026, Chennai).',
-      hook: 'Sanshodhak = 4th SVL; H-561 = 1st ICG indigenous hovercraft (Chowgule); Adamya/Achal = GSL FPVs; Anjadip = "Dolphin Hunter" ASW-SWC; Malwan = Cochin Shipyard.'
+      cat: 'drones_antidrone',
+      catLabel: 'Drones & Anti-Drone Systems',
+      page: 'p. 93',
+      badge: 'High Yield',
+      text: 'Which Nagpur firm developed India\'s counter-drone system "Bhargavastra" (firing 64 micro-missiles in 10s), and at which IIT is India\'s ₹500 crore National Military Drone Technology Hub being set up?',
+      options: [
+        'Solar Industries (Nagpur); IIT Kanpur',
+        'BEL (Ghaziabad); IIT Delhi',
+        'Solar Industries (Nagpur); IIT Madras',
+        'DRDO; IIT Kanpur'
+      ],
+      answer: 0,
+      explanation: 'Solar Industries (Nagpur) built Bhargavastra (BEL Ghaziabad built Army\'s SAKSHAM grid). India\'s ₹500 cr National Military Drone Tech Hub is at IIT Kanpur! Also on p. 93: Punjab Police launched "Baaj Akh" (1st state-level border anti-drone system); China = "Ghost Jellyfish" underwater drone & GJ-21; Russia = nuclear "Poseidon"; Australia = MQ-28A Ghost Bat.',
+      hook: 'Bhargavastra = Solar Industries (64 micro-missiles/10s); SAKSHAM = BEL; Baaj Akh = Punjab Police; Military Drone Hub = IIT KANPUR (₹500 cr).'
     },
     {
       id: 'c33_q15',
       cat: 'ships_misc',
       catLabel: 'Warships, Submarines & Defence Misc',
-      page: 'p. 96',
+      page: 'p. 94',
       badge: 'High Yield',
-      text: 'Which of the following critical naval inductions on p. 96 is INCORRECTLY stated?',
-      options: [
-        'INS Aridaman — India\'s 3rd indigenous nuclear-powered ballistic missile submarine (SSBN under ATV Project, after INS Arihant 2016 & INS Arighaat 2024) was inducted in April 2026 at Visakhapatnam.',
-        'INS Tamal (F71) — 8th Krivak-class & 2nd Tushil-class frigate from Russia, marking the LAST warship India will ever import from abroad (subsequent Triput-class built at GSL).',
-        'NGOPV Sanghamitra (Yard 3039, named after Ashoka\'s daughter) & NGOPV Shruti (Yard 3037, 11 Aug 2026) by GRSE; ICGS Samudra Pratap (GSL\'s 1st indigenous Pollution Control Vessel — 1st with 2 women officers); DSC A20/A21/A24 (Titagarh Rail Systems); INS Nistar & INS Nipun (HSL Diving Support Vessels).',
-        'DAC approved Project 18A Next-Gen Destroyers to replace Kolkata-class, and MDL signed a tech-transfer pact with HD KSOE (South Korea).'
-      ],
-      answer: 3,
-      explanation: 'Project 18A (Next-Gen Destroyers, designed by WDB) will replace VISAKHAPATNAM-class (Project 15B) destroyers, and COCHIN SHIPYARD LTD (CSL) — not MDL — partnered with South Korea\'s HD KSOE! Also note INS Ikshak operates from Kochi Naval Base.',
-      hook: 'INS Aridaman = 3rd SSBN (Apr 2026); INS Tamal = LAST imported warship; ICGS Samudra Pratap = 1st indigenous PCV (2 women officers); Project 18A = Next-Gen Destroyers.'
+      text: 'With the delivery of which 7th & final stealth frigate by GRSE Kolkata on 27 November 2026 were all 7 warships of Project 17A (Nilgiri-class, ₹45,000 cr) completed?',
+      options: ['INS Mahendragiri', 'INS Vindhyagiri', 'INS Taragiri', 'INS Dunagiri'],
+      answer: 1,
+      explanation: 'INS Vindhyagiri (GRSE, 27 Nov 2026) completed all 7 Project 17A frigates (4 by MDL: Nilgiri, Udaygiri, Taragiri, Mahendragiri; 3 by GRSE: Himgiri, Dunagiri, Vindhyagiri). Also on p. 94: India\'s 1st indigenous Fleet Support Ship "Surya" (FSS-1, HSL Vizag); Navy\'s 1st MPV "INS Samarthak" (L&T, Karwar); ORV Sagar Manthan (GRSE, replacing Sagar Kanya).',
+      hook: 'Project 17A (7 frigates) completed by = INS Vindhyagiri (GRSE, 27 Nov 2026); Surya FSS-1 = HSL; INS Samarthak = 1st MPV (L&T).'
     },
     {
       id: 'c33_q16',
       cat: 'ships_misc',
       catLabel: 'Warships, Submarines & Defence Misc',
-      page: 'p. 97',
-      badge: 'High Yield',
-      text: 'Consider these high-yield Defence Miscellaneous facts on p. 97:\n1. Rajnath Singh inaugurated the world\'s highest War Memorial (14,500 ft) in Galwan Valley, Ladakh; IAF Chief Air Chief Marshal A.P. Singh inaugurated India\'s newest & highest fighter-capable airbase at Nyoma, Ladakh (built by BRO, 12 Nov 2025); India fully vacated Ayni Airbase in Tajikistan.\n2. India established its first overseas defence manufacturing plant (TASL) at Berrechid, Morocco; Indian Army launched its first community radio station "Radio Dirang 88.4 FM" (Arunachal Pradesh, Gajraj Corps).\n3. On Kargil Vijay Diwas (26 Jul), Army Chief announced 3 new units: Rudra Brigade, Bhairav Light Commando (plus Bhairav special drone force of 1 lakh+ operators), and Shaktibaan Regiment; Suryastra (Nibe + Israel, 300 km multi-calibre rocket launcher); Kautilya & Q-FORCE (AI logistics/intel); DIME platform.\n4. Squadron Leader Bhawana Kanth became the 1st woman fighter pilot to complete TACDE\'s Elite Fighter Combat Leader course (Gwalior); World Directory of Modern Military Aircraft 2026 ranked IAF 3rd strongest globally (after USA & Russia).\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements are exact Edu Teria p. 97 facts! Also note on p. 97: 10th India–Thailand Defence Dialogue (Bangkok); 1st India–Zimbabwe JDC (4 Jun 2026, New Delhi); SHAPE 2025 (AHRR); ₹4,666 cr MoD deals (4.25L+ CQB carbines ₹2,770 cr + torpedoes ₹1,896 cr); Samudra Sahas (Artillery 200th anniv sailing); WB 3D policy (Detect, Delete, Deport) & 4,096 km Bangladesh smart fencing; 2 new NCC Directorates (AP & Jharkhand → total 19); ADC-150 (150 kg Navy+DRDO air-drop); World\'s 1st Autonomous Maritime Shipbuilding Centre (Juvvaladinne, Nellore, AP); ICCC (Andaman & Nicobar); Agnishodh (Army + IIT Madras); NALSA Veer Parivar Sahayata Yojana; Quad-at-Sea Ship Observer Mission; Lt. Parul Dhadwal (Ordnance Corps); Ran Samvad 2025 (Army War College, Mhow MP).',
-      hook: 'Galwan = world\'s highest War Memorial (14,500 ft); Nyoma = highest fighter airbase; Morocco (Berrechid) = 1st overseas plant; Bhawana Kanth = 1st woman TACDE; IAF = 3rd strongest.'
+      page: 'p. 95',
+      badge: null,
+      text: 'Which ASW Shallow Water Craft (built by GRSE Kolkata) is nicknamed "Dolphin Hunter", and what is the name of ICG\'s FIRST indigenous Air Cushion Vehicle (Hovercraft, built by Chowgule, Goa)?',
+      options: [
+        'INS Anjadip ("Dolphin Hunter"); Hovercraft "H-561" (18 Jun 2026)',
+        'INS Androth; ICGS Adamya',
+        'INS Amini; Hovercraft "H-561"',
+        'INS Malwan; ICGS Achal'
+      ],
+      answer: 0,
+      explanation: 'INS Anjadip is known as "Dolphin Hunter" (3rd of 8 GRSE Arnala-class ASW-SWC; others include Amini, Agray, Androth; Malwan is Mahe-class by CSL). H-561 is ICG\'s 1st indigenous hovercraft; INS Sanshodhak is 4th & final SVL.',
+      hook: 'INS Anjadip = "Dolphin Hunter"; H-561 = 1st ICG indigenous hovercraft; Sanshodhak = 4th SVL.'
     },
     {
       id: 'c33_q17',
       cat: 'ships_misc',
       catLabel: 'Warships, Submarines & Defence Misc',
-      page: 'p. 98',
-      badge: 'BPSC Trap',
-      text: 'Consider these remaining Defence updates on p. 98:\n1. BrahMos Aerospace (CEO & MD: Jaiteerth R. Joshi) signed deals with Indonesia ($200–350M initial order, Jul 2026) & Vietnam ($629–700M, May 2026) after supplying the Philippines.\n2. Per CDS Gen. N.S. Raja Subramani, the Centre approved a 2-year service extension for 75% of Agniveers after their initial 4-year term.\n3. Defence industrial licensing authority was shifted to DPIIT; Defence Minister unveiled "Raksha" (10-year defence diplomacy document); DRDO launched SHIELD (S-band High-Power Microwave testing) and is building a new missile test centre at Junput village, Purba Medinipur (West Bengal).\nWhich statements are correct?',
-      options: ['1 and 2 only', '2 and 3 only', '1 and 3 only', '1, 2 and 3'],
-      answer: 3,
-      explanation: 'All three are exact Edu Teria p. 98 facts! Also note: Ukraine HUR published 3D model of Russia\'s new "Filin" cruise missile; USA & Japan plan joint AIM-120 AMRAAM production for F-35.',
-      hook: 'Agniveers = 2-yr extension for 75% (CDS Gen. N.S. Raja Subramani); DRDO new test centre = Junput (Purba Medinipur, WB); SHIELD = microwave defence; Raksha = 10-yr diplomacy doc.'
+      page: 'p. 96',
+      badge: 'High Yield',
+      text: 'Which submarine inducted in April 2026 at Visakhapatnam became India\'s THIRD indigenous nuclear-powered ballistic missile submarine (SSBN), and which Russian-built frigate marks the LAST warship India will ever import?',
+      options: [
+        'INS Aridaman (3rd SSBN, after Arihant & Arighaat); INS Tamal (F71 — last foreign-built warship)',
+        'INS Arighaat; INS Tushil',
+        'INS Aridaman; INS Triput',
+        'INS Chakra-III; INS Tamal'
+      ],
+      answer: 0,
+      explanation: 'INS Aridaman (Apr 2026) is India\'s 3rd indigenous SSBN under the ATV Project, and INS Tamal (F71) is India\'s LAST imported warship! Also on p. 96: ICGS Samudra Pratap (GSL\'s 1st indigenous PCV — 1st with 2 women officers); NGOPV Sanghamitra & Shruti (GRSE); INS Nistar & Nipun (HSL diving support); DSC A20/A21/A24 (Titagarh Rail Systems); DAC approved Project 18A Next-Gen Destroyers.',
+      hook: 'INS Aridaman = 3rd SSBN (Apr 2026); INS Tamal = LAST imported warship; ICGS Samudra Pratap = 1st indigenous PCV (2 women officers).'
     },
     {
       id: 'c33_q18',
-      cat: 'ambassadors_bihar_woty',
-      catLabel: 'Ch. 34 Ambassadors, Bihar Museum & WOTY',
-      page: 'p. 98',
-      badge: 'Bihar Special',
-      text: 'In Germany\'s travel guide "Worth a Journey"\'s "World\'s 100 Best Museums 2026" list (p. 98), what rank did Bihar Museum (Patna) achieve, and who designed it?',
+      cat: 'ships_misc',
+      catLabel: 'Warships, Submarines & Defence Misc',
+      page: 'p. 97',
+      badge: 'High Yield',
+      text: 'Where did India establish its FIRST overseas defence manufacturing plant (TASL, inaugurated by Rajnath Singh), and which airbase in Tajikistan did India completely vacate?',
       options: [
-        '9th in the World and 1st in Asia; designed by Pritzker Prize-winning Japanese architect Fumihiko Maki & Mumbai\'s Studio Opolis',
-        '15th in the World and 2nd in Asia; designed by B.V. Doshi & Charles Correa',
-        '5th in the World and 1st in Asia; designed by Tadao Ando & Studio Lotus',
-        '12th in the World and 1st in South Asia; designed by Fumihiko Maki alone'
+        'Berrechid, Morocco (1st overseas defence plant); Ayni Airbase (Tajikistan)',
+        'Abu Dhabi, UAE; Farkhor Airbase',
+        'Berrechid, Morocco; Manas Airbase',
+        'Cairo, Egypt; Ayni Airbase'
       ],
       answer: 0,
-      explanation: 'HUGE Bihar BPSC Prelims question! Bihar Museum (Patna) ranked 9th globally and 1st in Asia in "World\'s 100 Best Museums 2026" (Worth a Journey). Designed by Fumihiko Maki & Mumbai\'s Studio Opolis; holds 20,000+ Maurya, Gupta & Pala artefacts including Didarganj Yakshi; partial opening 2015, full opening 2 October 2017.',
-      hook: 'Bihar Museum (Patna): 9th World / 1st Asia (Worth a Journey 2026); Architect = Fumihiko Maki + Studio Opolis; Didarganj Yakshi; Full open = 2 Oct 2017.'
+      explanation: 'India\'s 1st overseas defence manufacturing plant (TASL) opened in Berrechid, Morocco, and India vacated Ayni Airbase in Tajikistan. Also on p. 97: World\'s highest War Memorial (14,500 ft) in Galwan Valley; India\'s highest fighter airbase at Nyoma (Ladakh, BRO); Radio Dirang 88.4 FM (Arunachal); Army\'s 3 new units (Rudra Brigade, Bhairav Light Commando, Shaktibaan); Suryastra (300 km rocket launcher); 2 new NCC Directorates (AP & Jharkhand → total 19); World\'s 1st Autonomous Maritime Shipbuilding Centre in Nellore (AP).',
+      hook: '1st overseas defence plant = Berrechid (Morocco); Vacated = Ayni Airbase (Tajikistan); Galwan = 14,500 ft War Memorial; Nyoma = highest fighter airbase.'
     },
     {
       id: 'c33_q19',
-      cat: 'ambassadors_bihar_woty',
-      catLabel: 'Ch. 34 Ambassadors, Bihar Museum & WOTY',
-      page: 'p. 98',
-      badge: 'Bihar Special',
-      text: 'Match the following Ch. 34 Brand Ambassadors (2025–26, p. 98):\n1. PUMA = Vaibhav Suryavanshi | Bihar Election SVEEP Icons = Neetu Chandra & Kranti Prakash Jha | SBI General Insurance = Pankaj Tripathi\n2. Freyr Energy & ICC T20 WC 2026 = Rohit Sharma | UNICEF India Celebrity Advocate = Smriti Mandhana | Viksit Bharat Buildathon 2025 = Shubhanshu Shukla\n3. National Census 2027 = Sudarsan Pattnaik | PNB Bank = Harmanpreet Kaur | BHIM UPI & Kuku TV = M.S. Dhoni | Paradeep Phosphates (PPL) = Rahul Dravid\n4. Infosys = Carlos Alcaraz | VISA = Shah Rukh Khan | Maldives Global = Katrina Kaif | EPL India = Sanju Samson | F1 India = Shreyas Iyer | World Para Athletics = Kangana Ranaut\nHow many of these 4 groups are accurately matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four groups are exact Edu Teria p. 98 matches! Also note the remaining ambassadors on p. 98: Mantra Group = Ranbir Kapoor; FICCI Frames 2026 = Ayushmann Khurrana; Insurance Dekho = Sourav Ganguly; Namo Yuva Run = Milind Soman; Delhi Khel Mahakumbh = Shikhar Dhawan; Policy Bazaar = Amitabh Bachchan; Commonwealth Youth Peace Ambassador = Sukanya Sonowal; Australia Tourism = Sara Tendulkar; Jindal Stainless (JSL) = Ranveer Singh; MSRTC = Riteish & Genelia Deshmukh; Yamaha Music India = A.R. Rahman; Laureus Movement = Shelly-Ann Fraser-Pryce (Jamaica).',
-      hook: 'PUMA = Vaibhav Suryavanshi; Bihar SVEEP = Neetu Chandra & Kranti Prakash Jha; Census 2027 = Sudarsan Pattnaik; PNB = Harmanpreet; SBI Gen = Pankaj Tripathi; Buildathon = Shubhanshu Shukla.'
+      cat: 'ships_misc',
+      catLabel: 'Warships, Submarines & Defence Misc',
+      page: 'pp. 97–98',
+      badge: 'High Yield',
+      text: 'Who became the FIRST woman fighter pilot to complete TACDE\'s Elite Fighter Combat Leader course (Gwalior), and where is DRDO building its new missile & weapon testing centre in West Bengal?',
+      options: [
+        'Squadron Leader Bhawana Kanth; Junput village, Purba Medinipur (West Bengal)',
+        'Flight Lieutenant Avani Chaturvedi; Haldia (West Bengal)',
+        'Squadron Leader Bhawana Kanth; Digha (West Bengal)',
+        'Squadron Leader Shivangi Singh; Junput (West Bengal)'
+      ],
+      answer: 0,
+      explanation: 'Sqn Ldr Bhawana Kanth became the 1st woman TACDE Fighter Combat Leader (IAF also ranked 3rd strongest air force globally after USA & Russia). DRDO\'s new missile test centre is at Junput (Purba Medinipur, WB). Also on p. 98: Per CDS Gen. N.S. Raja Subramani, 75% of Agniveers get a 2-yr service extension; DRDO launched SHIELD (microwave defence testing); "Raksha" 10-yr defence diplomacy document.',
+      hook: 'Bhawana Kanth = 1st woman TACDE; IAF = 3rd strongest; DRDO new test centre = Junput (WB); Agniveers = 2-yr extension for 75%.'
     },
     {
       id: 'c33_q20',
       cat: 'ambassadors_bihar_woty',
       catLabel: 'Ch. 34 Ambassadors, Bihar Museum & WOTY',
       page: 'p. 98',
+      badge: 'Bihar Special',
+      text: 'In Germany\'s travel guide "Worth a Journey"\'s "World\'s 100 Best Museums 2026" list (p. 98), what global and Asian rank did BIHAR MUSEUM (Patna) achieve?',
+      options: [
+        '9th in the World and 1st in Asia (designed by Fumihiko Maki & Studio Opolis)',
+        '15th in the World and 2nd in Asia',
+        '5th in the World and 1st in Asia',
+        '12th in the World and 1st in South Asia'
+      ],
+      answer: 0,
+      explanation: 'HUGE Bihar BPSC Prelims gem! Bihar Museum (Patna; full opening 2 Oct 2017; Didarganj Yakshi; 20,000+ Maurya/Gupta/Pala artefacts) ranked 9th globally and 1st in Asia!',
+      hook: 'Bihar Museum (Patna) = 9th in World & 1st in Asia (Worth a Journey 2026); Architect = Fumihiko Maki + Studio Opolis.'
+    },
+    {
+      id: 'c33_q21',
+      cat: 'ambassadors_bihar_woty',
+      catLabel: 'Ch. 34 Ambassadors, Bihar Museum & WOTY',
+      page: 'p. 98',
+      badge: 'Bihar Special',
+      text: 'Who were appointed as Brand Ambassadors for PUMA, Bihar Election SVEEP Icons, National Census 2027, and SBI General Insurance (Ch. 34, p. 98)?',
+      options: [
+        'PUMA: Vaibhav Suryavanshi | Bihar SVEEP: Neetu Chandra & Kranti Prakash Jha | Census 2027: Sudarsan Pattnaik | SBI General: Pankaj Tripathi',
+        'PUMA: Virat Kohli | Bihar SVEEP: Maithili Thakur | Census 2027: Amitabh Bachchan | SBI General: M.S. Dhoni',
+        'PUMA: Vaibhav Suryavanshi | Bihar SVEEP: Pankaj Tripathi | Census 2027: Sudarsan Pattnaik | SBI General: Neetu Chandra',
+        'PUMA: Rohit Sharma | Bihar SVEEP: Neetu Chandra | Census 2027: Harmanpreet Kaur | SBI General: Pankaj Tripathi'
+      ],
+      answer: 0,
+      explanation: 'All four Bihar-linked / high-yield Brand Ambassadors from Ch. 34 (p. 98) are exact! Also: Rohit Sharma (Freyr Energy & ICC T20 WC), Smriti Mandhana (UNICEF India), Shubhanshu Shukla (Viksit Bharat Buildathon), Harmanpreet Kaur (PNB), M.S. Dhoni (BHIM UPI & Kuku TV), Rahul Dravid (PPL), Carlos Alcaraz (Infosys), Shah Rukh Khan (VISA), Katrina Kaif (Maldives Global), Sanju Samson (EPL India), Shreyas Iyer (F1 India), Kangana Ranaut (World Para Athletics), A.R. Rahman (Yamaha Music India), Sourav Ganguly (Insurance Dekho), Shikhar Dhawan (Delhi Khel Mahakumbh).',
+      hook: 'PUMA = Vaibhav Suryavanshi; Bihar SVEEP = Neetu Chandra & Kranti Prakash Jha; Census 2027 = Sudarsan Pattnaik; SBI Gen = Pankaj Tripathi.'
+    },
+    {
+      id: 'c33_q22',
+      cat: 'ambassadors_bihar_woty',
+      catLabel: 'Ch. 34 Ambassadors, Bihar Museum & WOTY',
+      page: 'p. 98',
       badge: 'High Yield',
-      text: 'Match the Dictionaries with their Word of the Year for 2025 and 2026 (p. 98):\n1. Cambridge Dictionary — 2025: Parasocial | 2026: Human\n2. Oxford Dictionary — 2025: Rage Bait | 2026: Slopaganda\n3. Collins Dictionary — 2025: Vibe Coding | 2026: Mogging\n4. Dictionary.com — 2025: six-seven | 2026: Maxxing (and Merriam-Webster 2025: Slop)\nHow many of these 4 pairs are accurately matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four pairs match the exact "Word of the Year 2025 & 2026" table at the bottom right of p. 98!',
-      hook: 'WOTY 2025→2026: Cambridge (Parasocial→Human) · Oxford (Rage Bait→Slopaganda) · Collins (Vibe Coding→Mogging) · Dict.com (six-seven→Maxxing) · Merriam-Webster (Slop).'
+      text: 'Which Word of the Year 2026 pairings from Edu Teria p. 98 are exact across Cambridge, Oxford, Collins, and Dictionary.com?',
+      options: [
+        'Cambridge: Human (2025: Parasocial) | Oxford: Slopaganda (2025: Rage Bait) | Collins: Mogging (2025: Vibe Coding) | Dictionary.com: Maxxing (2025: six-seven; Merriam-Webster 2025: Slop)',
+        'Cambridge: Slop | Oxford: Vibe Coding | Collins: Human | Dictionary.com: Rage Bait',
+        'Cambridge: Parasocial | Oxford: Mogging | Collins: Slopaganda | Dictionary.com: six-seven',
+        'Cambridge: Human | Oxford: Rage Bait | Collins: Maxxing | Dictionary.com: Mogging'
+      ],
+      answer: 0,
+      explanation: 'Exact 2025 → 2026 Word of the Year table on p. 98!',
+      hook: 'WOTY 2026: Cambridge = Human · Oxford = Slopaganda · Collins = Mogging · Dict.com = Maxxing.'
+    },
+    {
+      id: 'c33_q23',
+      cat: 'exercises_dom_multi',
+      catLabel: 'Domestic & Multilateral Exercises',
+      page: 'p. 83',
+      badge: null,
+      text: 'Where were the Indian military domestic exercises "Poorvi Prachand Prahar", "Amogh Jwala", and "Kharga Shakti" conducted (p. 83)?',
+      options: [
+        'Mechuka (Arunachal Pradesh), Babina (Jhansi, UP), and Mahajan (Bikaner, Rajasthan)',
+        'Tawang (Arunachal), Pokhran (Rajasthan), and Ambala (Haryana)',
+        'Mechuka (Arunachal), Port Blair (A&N), and Pokhran (Rajasthan)',
+        'Leh (Ladakh), Babina (UP), and Mahajan (Rajasthan)'
+      ],
+      answer: 0,
+      explanation: 'Poorvi Prachand Prahar = Mechuka (Arunachal); Amogh Jwala = Babina (Jhansi); Kharga Shakti = Mahajan (Bikaner). Also: Dweep Shakti = Port Blair; Agni Varsha & Vayu Shakti = Pokhran; Sea Vigil-2026 = 5th ed coastline.',
+      hook: 'Poorvi Prachand Prahar = Mechuka; Amogh Jwala = Babina; Kharga Shakti = Mahajan; Dweep Shakti = Port Blair.'
+    },
+    {
+      id: 'c33_q24',
+      cat: 'exercises_dom_multi',
+      catLabel: 'Domestic & Multilateral Exercises',
+      page: 'p. 84',
+      badge: 'High Yield',
+      text: 'Where were the 2nd "Tarang Shakti" (IAF\'s largest multilateral air drill), "IBSAMAR IX" (INS Tarkash), and "2nd AIME" (ASEAN–India Maritime) held?',
+      options: [
+        'Jodhpur (Rajasthan), Simon\'s Town (South Africa), and Subic Bay (Philippines)',
+        'Sulur (Tamil Nadu), Rio de Janeiro (Brazil), and Singapore',
+        'Jodhpur (Rajasthan), Goa, and Subic Bay (Philippines)',
+        'Jamnagar (Gujarat), Simon\'s Town (South Africa), and Visakhapatnam'
+      ],
+      answer: 0,
+      explanation: '2nd Tarang Shakti = Jodhpur; IBSAMAR IX = Simon\'s Town, South Africa (INS Tarkash); 2nd AIME = Subic Bay, Philippines. Also: 12th SAREX = Paradip (Odisha); OSR 26-2 = Kochi (1st time in India, CMF CTF-154); Pitch Black 2026 = Australia.',
+      hook: 'Tarang Shakti 2nd = Jodhpur; IBSAMAR IX = S. Africa (Tarkash); 2nd AIME = Subic Bay; OSR 26-2 = Kochi.'
+    },
+    {
+      id: 'c33_q25',
+      cat: 'exercises_dom_multi',
+      catLabel: 'Domestic & Multilateral Exercises',
+      page: 'p. 85',
+      badge: 'High Yield',
+      text: 'Where was the 13th MILAN 2026 naval exercise (74 nations, closed aboard INS Vikrant) held, and where did India host the 1st multilateral "PRAGATI 2026" (13 nations)?',
+      options: [
+        'Visakhapatnam (13th MILAN 2026); Umroi, Meghalaya (1st PRAGATI 2026)',
+        'Kochi (MILAN); Chaubattia, Uttarakhand (PRAGATI)',
+        'Visakhapatnam (MILAN); Belagavi, Karnataka (PRAGATI)',
+        'Port Blair (MILAN); Umroi, Meghalaya (PRAGATI)'
+      ],
+      answer: 0,
+      explanation: '13th MILAN 2026 = Visakhapatnam (74 nations, INS Vikrant); 1st PRAGATI 2026 = Umroi, Meghalaya (13 nations). Also: 17th Kakadu = Darwin (INS Nilgiri); 30th RIMPAC = Hawaii (P-8I); 23rd Khaan Quest = Mongolia; 17th Dosti = Maldives (ICG).',
+      hook: '13th MILAN = Vizag (74 nations, Vikrant); 1st PRAGATI = Umroi (Meghalaya); 17th Kakadu = INS Nilgiri.'
+    },
+    {
+      id: 'c33_q26',
+      cat: 'exercises_bilateral',
+      catLabel: 'Bilateral & Foreign Exercises',
+      page: 'p. 86',
+      badge: null,
+      text: 'Where were India\'s 2nd "Veer Guardian" (Japan), 7th "Dharma Guardian" (Japan), and 24th "Varuna" (France) bilateral exercises held in 2026?',
+      options: [
+        'Veer Guardian: Jodhpur; Dharma Guardian: Chaubattia (UK, Ladakh Scouts); Varuna: Toulon (France, INS Trishul)',
+        'Veer Guardian: Tokyo; Dharma Guardian: Mahajan; Varuna: Arabian Sea',
+        'Veer Guardian: Jodhpur; Dharma Guardian: Belagavi; Varuna: Toulon (France)',
+        'Veer Guardian: Jamnagar; Dharma Guardian: Chaubattia; Varuna: Goa'
+      ],
+      answer: 0,
+      explanation: 'Veer Guardian 2nd = Jodhpur; Dharma Guardian 7th = Chaubattia (UK); Varuna 24th = Toulon, France (INS Trishul). Also: JIMEX 8th = Honshu (INS Sahyadri); Austrahind 5th = Thiruvananthapuram; Ajeya Warrior 8th (UK) = Mahajan.',
+      hook: 'Veer Guardian = Jodhpur; Dharma Guardian = Chaubattia; Varuna 24th = Toulon (Trishul); Austrahind 5th = Thiruvananthapuram.'
+    },
+    {
+      id: 'c33_q27',
+      cat: 'exercises_bilateral',
+      catLabel: 'Bilateral & Foreign Exercises',
+      page: 'pp. 87–88',
+      badge: null,
+      text: 'With which countries does India conduct "1st Rahat Mitra" (Chennai), "13th Khanjar" (Misamari, Assam), and "19th Surya Kiran" (Pithoragarh, UK)?',
+      options: [
+        'Myanmar (Rahat Mitra), Kyrgyzstan (Khanjar), and Nepal (Surya Kiran)',
+        'Bangladesh (Rahat Mitra), Kazakhstan (Khanjar), and Nepal (Surya Kiran)',
+        'Myanmar (Rahat Mitra), Uzbekistan (Khanjar), and Bhutan (Surya Kiran)',
+        'Sri Lanka (Rahat Mitra), Kyrgyzstan (Khanjar), and Nepal (Surya Kiran)'
+      ],
+      answer: 0,
+      explanation: '1st Rahat Mitra = India–Myanmar tri-service (Chennai); 13th Khanjar = Kyrgyzstan (Misamari, Assam); 19th Surya Kiran = Nepal (Pithoragarh). Also: Ekuverin 14th = Maldives (Thiruvananthapuram); Nomadic Elephant 18th = Mongolia (Pithoragarh); Ja Maata = India–Japan Coast Guard (Chennai).',
+      hook: 'Rahat Mitra = Myanmar; Khanjar = Kyrgyzstan (Misamari); Surya Kiran = Nepal; Ja Maata = Japan Coast Guard.'
+    },
+    {
+      id: 'c33_q28',
+      cat: 'missiles_bmd',
+      catLabel: 'Missiles, BMD & Air Defence',
+      page: 'p. 89',
+      badge: 'High Yield',
+      text: 'What are the ranges and roles of DRDO\'s "Rudram-II", "Pralay", and "LRLACM" missiles tested in 2025–26?',
+      options: [
+        'Rudram-II: 300–350 km anti-radiation (Mach 5.5) | Pralay: 150–500 km quasi-ballistic | LRLACM: 1,000–1,500 km cruise missile',
+        'Rudram-II: 100 km air-to-air | Pralay: 1,000 km ballistic | LRLACM: 500 km cruise',
+        'Rudram-II: 300–350 km anti-radiation | Pralay: 50–100 km SAM | LRLACM: 3,000 km ICBM',
+        'Rudram-II: 500 km anti-ship | Pralay: 150–500 km quasi-ballistic | LRLACM: 1,000–1,500 km cruise'
+      ],
+      answer: 0,
+      explanation: 'Rudram-II = 300–350 km Mach 5.5 SEAD anti-radiation; Pralay = 150–500 km quasi-ballistic (twin salvo tested); LRLACM = 1,000–1,500 km cruise (15 Jun 2026). Also: ULPGM-V3 = 12.5 kg UAV missile (Kurnool); NASM-SR = 55 km heli anti-ship; MPATGM = 2.5 km.',
+      hook: 'Rudram-II = 300–350 km Mach 5.5; Pralay = 150–500 km; LRLACM = 1,000–1,500 km; ULPGM-V3 = 12.5 kg UAV missile.'
+    },
+    {
+      id: 'c33_q29',
+      cat: 'missiles_bmd',
+      catLabel: 'Missiles, BMD & Air Defence',
+      page: 'p. 91',
+      badge: null,
+      text: 'What are the speed and range of DRDO\'s "LR-AShM" hypersonic anti-ship glide missile, and what is the range of the "Akash-NG" SAM (capable of engaging 10 targets)?',
+      options: [
+        'LR-AShM: ~1,500 km at Mach 8–10; Akash-NG: 80 km (Mach 2.5)',
+        'LR-AShM: 500 km at Mach 3; Akash-NG: 25 km',
+        'LR-AShM: ~1,500 km at Mach 5; Akash-NG: 150 km',
+        'LR-AShM: 3,500 km at Mach 10; Akash-NG: 80 km'
+      ],
+      answer: 0,
+      explanation: 'LR-AShM = ~1,500 km hypersonic anti-ship glide missile (Mach 8–10); Akash-NG = 80 km, Mach 2.5, 10 targets simultaneously. Also on p. 91: Mission Sudarshan Chakra = integrated Kill-Web Air Defence Grid.',
+      hook: 'LR-AShM = 1,500 km Mach 8–10; Akash-NG = 80 km (10 targets); Mission Sudarshan Chakra = Kill-Web Grid.'
+    },
+    {
+      id: 'c33_q30',
+      cat: 'missiles_bmd',
+      catLabel: 'Missiles, BMD & Air Defence',
+      page: 'p. 92',
+      badge: null,
+      text: 'Which countries developed the foreign missiles "Yildirimhan" (ICBM), "Zam-2.0" (AI torpedo), "M51.3" (SLBM), and "Flamingo FP-5" (3,000 km cruise)?',
+      options: [
+        'Turkey (Yildirimhan), North Korea (Zam-2.0), France (M51.3), and Ukraine (Flamingo FP-5)',
+        'Iran, China, UK, and Poland',
+        'Turkey, Russia, France, and Germany',
+        'Pakistan, North Korea, USA, and Ukraine'
+      ],
+      answer: 0,
+      explanation: 'Exact p. 92 foreign missiles: Yildirimhan = Turkey; Zam-2.0 = North Korea; M51.3 = France; Flamingo FP-5 = Ukraine (also: Minuteman-III = USA 13,000 km; YJ-20/21 = China; Taimoor & Fatah-4 = Pakistan).',
+      hook: 'Yildirimhan = Turkey; Zam-2.0 = N. Korea; M51.3 = France; Flamingo FP-5 = Ukraine; YJ-20/21 = China.'
+    },
+    {
+      id: 'c33_q31',
+      cat: 'drones_antidrone',
+      catLabel: 'Drones & Anti-Drone Systems',
+      page: 'pp. 92–93',
+      badge: 'High Yield',
+      text: 'What are India\'s "Kaal Bhairav" (FWDA) and "Sheshnag-150" drones, and which state police launched "Baaj Akh" (India\'s 1st state-level border anti-drone system)?',
+      options: [
+        'Kaal Bhairav = 3,000 km / 30-hr AI combat drone | Sheshnag-150 = 1,000 km swarm drone | Baaj Akh = Punjab Police',
+        'Kaal Bhairav = underwater drone | Sheshnag-150 = 150 km drone | Baaj Akh = Rajasthan Police',
+        'Kaal Bhairav = 3,000 km AI drone | Sheshnag-150 = 500 km drone | Baaj Akh = Gujarat Police',
+        'Kaal Bhairav = kamikaze drone | Sheshnag-150 = 1,000 km swarm | Baaj Akh = J&K Police'
+      ],
+      answer: 0,
+      explanation: 'Kaal Bhairav (3,000 km, 30 hr, FWDA + Portugal Op 777), Sheshnag-150 (1,000 km swarm), and Punjab Police\'s "Baaj Akh" border anti-drone system are all on pp. 92–93! Also: BEL Ghaziabad built Army\'s SAKSHAM counter-drone grid; Russia = nuclear Poseidon; China = Ghost Jellyfish.',
+      hook: 'Kaal Bhairav = 3,000 km AI drone; Sheshnag-150 = 1,000 km swarm; Baaj Akh = Punjab Police; SAKSHAM = BEL.'
+    },
+    {
+      id: 'c33_q32',
+      cat: 'ships_misc',
+      catLabel: 'Warships, Submarines & Defence Misc',
+      page: 'p. 94',
+      badge: null,
+      text: 'Which shipyard built India\'s FIRST indigenous Fleet Support Ship "Surya" (FSS-1), and which private shipbuilder built the Navy\'s FIRST Multi-Purpose Vessel "INS Samarthak"?',
+      options: [
+        'Hindustan Shipyard Ltd (HSL, Visakhapatnam) and L&T Shipbuilding (Kattupalli)',
+        'Cochin Shipyard Ltd and Mazagon Dock (MDL)',
+        'GRSE Kolkata and L&T Shipbuilding',
+        'HSL Visakhapatnam and Goa Shipyard Ltd'
+      ],
+      answer: 0,
+      explanation: 'FSS-1 "Surya" was built by HSL (Visakhapatnam), and INS Samarthak (1st MPV, based at Karwar) was built by L&T! Also on p. 94: ORV Sagar Manthan (GRSE, replacing Sagar Kanya).',
+      hook: '1st Fleet Support Ship "Surya" = HSL Vizag; 1st MPV "INS Samarthak" = L&T; ORV Sagar Manthan = GRSE.'
+    },
+    {
+      id: 'c33_q33',
+      cat: 'ships_misc',
+      catLabel: 'Warships, Submarines & Defence Misc',
+      page: 'p. 96',
+      badge: null,
+      text: 'Which Goa Shipyard-built vessel became India\'s FIRST indigenous Pollution Control Vessel (PCV) — and the first with 2 women officers aboard — and which Kolkata firm built Diving Support Crafts A20/A21/A24?',
+      options: [
+        'ICGS Samudra Pratap (GSL); Titagarh Rail Systems Ltd (TRSL)',
+        'ICGS Samudra Prahari; GRSE Kolkata',
+        'ICGS Samudra Pratap; Cochin Shipyard',
+        'INS Nistar; Titagarh Rail Systems Ltd'
+      ],
+      answer: 0,
+      explanation: 'ICGS Samudra Pratap (GSL) is India\'s 1st indigenous PCV (with 2 women officers); Titagarh Rail Systems built DSC A20/A21/A24! Also on p. 96: INS Nistar & Nipun = HSL diving support vessels; DAC approved Project 18A Next-Gen Destroyers.',
+      hook: 'ICGS Samudra Pratap = 1st indigenous PCV (GSL, 2 women officers); DSC A20/21/24 = Titagarh; Project 18A = Next-Gen Destroyers.'
+    },
+    {
+      id: 'c33_q34',
+      cat: 'ships_misc',
+      catLabel: 'Warships, Submarines & Defence Misc',
+      page: 'p. 97',
+      badge: 'High Yield',
+      text: 'Where did BRO build India\'s highest fighter airbase and the world\'s highest War Memorial (14,500 ft), and which two states got new NCC Directorates taking the national total to 19?',
+      options: [
+        'Nyoma (Ladakh) & Galwan Valley (14,500 ft); Andhra Pradesh & Jharkhand',
+        'Daulat Beg Oldi & Kargil; Bihar & Jharkhand',
+        'Nyoma (Ladakh) & Siachen; Telangana & Odisha',
+        'Leh & Galwan Valley; Andhra Pradesh & Chhattisgarh'
+      ],
+      answer: 0,
+      explanation: 'Nyoma (Ladakh) = India\'s highest fighter airbase; Galwan Valley = world\'s highest War Memorial (14,500 ft); 2 new NCC Directorates = Andhra Pradesh & Jharkhand (total 19). Also on p. 97: World\'s 1st Autonomous Maritime Shipbuilding Centre in Nellore (AP); Suryastra = 300 km rocket launcher; Radio Dirang 88.4 FM (Arunachal).',
+      hook: 'Nyoma = highest fighter airbase; Galwan = 14,500 ft War Memorial; 19 NCC Directorates (+AP, +JH); Autonomous Shipbuilding = Nellore (AP).'
+    },
+    {
+      id: 'c33_q35',
+      cat: 'ships_misc',
+      catLabel: 'Warships, Submarines & Defence Misc',
+      page: 'p. 98',
+      badge: null,
+      text: 'According to CDS Gen. N.S. Raja Subramani (p. 98), what percentage of Agniveers will receive a 2-year service extension, and what rank did the Indian Air Force hold among the world\'s strongest air forces?',
+      options: [
+        '75% of Agniveers; 3rd strongest air force globally (after USA & Russia)',
+        '50% of Agniveers; 4th strongest air force globally',
+        '75% of Agniveers; 4th strongest air force globally',
+        '25% of Agniveers; 3rd strongest air force globally'
+      ],
+      answer: 0,
+      explanation: '75% of Agniveers get a 2-yr service extension; IAF ranked 3rd strongest globally (after USA & Russia). Also on p. 98: DRDO launched SHIELD (microwave defence testing); "Raksha" 10-yr defence diplomacy document.',
+      hook: 'Agniveer 2-yr extension = 75%; IAF = 3rd strongest globally; DRDO SHIELD = microwave defence testing.'
+    },
+    {
+      id: 'c33_q36',
+      cat: 'ambassadors_bihar_woty',
+      catLabel: 'Ch. 34 Ambassadors, Bihar Museum & WOTY',
+      page: 'p. 98',
+      badge: 'High Yield',
+      text: 'Match these high-yield Brand Ambassadors from Ch. 34 (p. 98): UNICEF India, Viksit Bharat Buildathon, BHIM UPI, and Punjab National Bank (PNB):',
+      options: [
+        'Smriti Mandhana (UNICEF India), Shubhanshu Shukla (Viksit Bharat Buildathon), M.S. Dhoni (BHIM UPI), and Harmanpreet Kaur (PNB)',
+        'PV Sindhu (UNICEF), Neeraj Chopra (Buildathon), Virat Kohli (BHIM), and Smriti Mandhana (PNB)',
+        'Smriti Mandhana (UNICEF), Rakesh Sharma (Buildathon), M.S. Dhoni (BHIM), and Rohit Sharma (PNB)',
+        'Harmanpreet Kaur (UNICEF), Shubhanshu Shukla (Buildathon), Rohit Sharma (BHIM), and Smriti Mandhana (PNB)'
+      ],
+      answer: 0,
+      explanation: 'Exact Ch. 34 (p. 98) ambassadors: Smriti Mandhana (UNICEF India), Shubhanshu Shukla (Viksit Bharat Buildathon), M.S. Dhoni (BHIM UPI & Kuku TV), Harmanpreet Kaur (PNB). Also: Rohit Sharma (Freyr Energy & ICC T20 WC), Carlos Alcaraz (Infosys), Shah Rukh Khan (VISA), Katrina Kaif (Maldives Global), Sanju Samson (EPL India), Shreyas Iyer (F1 India), Kangana Ranaut (World Para Athletics), A.R. Rahman (Yamaha Music India), Sourav Ganguly (Insurance Dekho).',
+      hook: 'UNICEF = Smriti Mandhana; Buildathon = Shubhanshu Shukla; BHIM = M.S. Dhoni; PNB = Harmanpreet Kaur; Infosys = Alcaraz.'
     }
   ]
 });

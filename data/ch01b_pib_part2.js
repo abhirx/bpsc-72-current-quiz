@@ -2,8 +2,8 @@ window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
 window.BPSC_CHAPTERS.push({
   id: 'ch01b_pib_part2',
   chapterNumber: '1B',
-  title: 'PIB All Out — Part 2 (pp. 13–22)',
-  subtitle: 'Zero-omission coverage of all ~95 PIB topics: NDC 3.0, SC 38 Judges, NH-GCI (Bihar Top 5), NARI (Patna 59.0), 16th FC, MANAV AI & UPSC@100',
+  title: 'PIB All Out — Part 2 (pp. 13–22 · Standalone)',
+  subtitle: '32 crisp standalone BPSC MCQs covering every PIB box on pp. 13–22: NDC 3.0, SC 38 Judges, NH-GCI (Bihar Top 5), NARI (Patna 59.0), 16th FC, MANAV AI & UPSC@100',
   source: 'Edu Teria Ch. 1 (pp. 13–22)',
   categories: [
     { id: 'governance', label: 'Governance, Law & Schemes' },
@@ -19,361 +19,538 @@ window.BPSC_CHAPTERS.push({
       catLabel: 'Environment, Energy & Agri',
       page: 'p. 13',
       badge: 'High Yield',
-      text: 'On 25 March 2026, the Union Cabinet approved India\'s new climate pledge — NDC 3.0 (2031–2035). Which set of 2035 targets is exact?',
+      text: 'Under India\'s new climate pledge NDC 3.0 (2031–35, approved 25 Mar 2026), what are the three 2035 targets?',
       options: [
-        'Cut GDP emissions intensity by 47% (vs 2005), achieve ~60% non-fossil installed power capacity, and create 3.5–4 billion tonnes of additional carbon sink',
-        'Cut GDP emissions intensity by 45% (vs 2005), achieve 50% non-fossil power capacity, and create 2.5–3 billion tonnes of carbon sink',
-        'Cut GDP emissions intensity by 55% (vs 2010), achieve 70% non-fossil capacity, and reach Net-Zero by 2050',
-        'Cut GDP emissions intensity by 47% (vs 2015), achieve 50% non-fossil capacity, and create 5 billion tonnes of carbon sink'
+        '47% cut in GDP emissions intensity (vs 2005), ~60% non-fossil power capacity, and 3.5–4 billion tonnes additional carbon sink',
+        '45% intensity cut, 50% non-fossil power, 2.5–3 Bt carbon sink',
+        '55% intensity cut, 70% non-fossil power, Net-Zero 2050',
+        '47% intensity cut, 50% non-fossil power, 5 Bt carbon sink'
       ],
       answer: 0,
-      explanation: 'NDC 3.0 (2031–35) targets by 2035: 47% reduction in GDP emissions intensity from 2005 levels, ~60% installed electric capacity from non-fossil sources, and 3.5–4 billion tonnes of additional carbon sink.',
-      hook: 'NDC 3.0 (2031–35): 47% intensity cut (vs 2005) · ~60% non-fossil power · 3.5–4 Bt carbon sink by 2035.'
+      explanation: 'NDC 3.0 (2031–35) targets by 2035: 47% intensity cut (vs 2005), ~60% non-fossil installed power capacity, and 3.5–4 Bt additional carbon sink.',
+      hook: 'NDC 3.0 (2031–35): 47% intensity cut · ~60% non-fossil · 3.5–4 Bt carbon sink by 2035.'
     },
     {
       id: 'c1b_q02',
       cat: 'infra_econ',
       catLabel: 'Economy, Infra & Indices',
       page: 'p. 13',
-      badge: 'BPSC Trap',
-      text: 'Consider the following March–May 2026 milestones on p. 13:\n1. NITI Aayog\'s "DPI@2047" roadmap (27 Apr 2026, with EkStep & Deloitte) targets a $30 trillion economy and $18,000 per capita income by 2047 (DPI 2.0: 2025–35; DPI 3.0: 2035–47).\n2. India\'s first semiconductor fab plant at Dholera SEZ (66.166 ha, ₹91,000 crore) is being developed by Tata Semiconductor Manufacturing Pvt Ltd (TSMPL).\n3. Atal Pension Yojana (launched 9 May 2015, ₹1,000–₹5,000 pension at 60) crossed 9 crore total enrolments on 21 April 2026 (1.35 cr+ added in FY 2025–26).\n4. India\'s first commercial seaplane service launched in Lakshadweep (Kochi–Lakshadweep test flight 13 May 2026; 5 islands: Kavaratti, Agatti, Kalpeni, Kadmat, Kiltan; Skyhop Aviation with 19-seat DHC-6-400 Twin Otter).\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements are exact Edu Teria p. 13 facts. Note DGCA granted India\'s first dedicated commercial seaplane AOC to Skyhop Aviation.',
-      hook: 'DPI@2047 = $30T / $18K; Dholera Fab = TSMPL ₹91,000 cr; APY = 9 cr; 1st Seaplane = Lakshadweep (Skyhop Aviation, Twin Otter).'
+      badge: 'High Yield',
+      text: 'Where did India\'s FIRST commercial seaplane service launch in 2026 (operated by Skyhop Aviation with 19-seat Twin Otter), and what is the investment of Tata\'s 1st semiconductor fab at Dholera SEZ?',
+      options: [
+        'Lakshadweep (5 islands + Kochi); ₹91,000 crore (TSMPL, 66.166 ha)',
+        'Andaman & Nicobar; ₹75,000 crore',
+        'Lakshadweep; ₹22,516 crore',
+        'Gujarat (Kevadia); ₹91,000 crore'
+      ],
+      answer: 0,
+      explanation: 'India\'s 1st commercial seaplane service launched in Lakshadweep (Skyhop Aviation); Dholera Tata Fab = ₹91,000 cr. Also on p. 13: NITI "DPI@2047" ($30T economy & $18,000 per capita); APY crossed 9 crore enrolments (21 Apr 2026); Mission MITRA (ISRO+IAM analog space mission, Leh); Nyaya Setu (22-lang AI legal platform, mascot "Dishika"); Kalai-II Hydro (1,200 MW, Lohit river, Arunachal); "Bhavasagar" National Deep-Sea Repository (CMLRE Kochi); Nari Shakti Yuva Sansad (17 cities incl. Patna).',
+      hook: '1st Seaplane = Lakshadweep (Skyhop); Dholera Fab = ₹91,000 cr; APY = 9 cr; Nyaya Setu mascot = Dishika; Bhavasagar = CMLRE Kochi.'
     },
     {
       id: 'c1b_q03',
-      cat: 'sci_ai_def',
-      catLabel: 'Sci-Tech, AI & Defence',
-      page: 'p. 13',
-      badge: 'Bihar Special',
-      text: 'Match the following p. 13 initiatives with their exact agency, mascot, or location:\n1. Mission MITRA (2 Apr 2026, Leh, Ladakh) — ISRO + IAF IAM analog space mission for Gaganyaan (Mapping of Interoperable Traits & Response Assessment)\n2. Nyaya Setu (31 Mar 2026, DISHA, Vigyan Bhawan) — 22-language voice-first AI legal assistant by DIBD/BHASHINI; mascot "Dishika"\n3. Nari Shakti Yuva Sansad 2026 (12 Apr 2026, MY Bharat) — 17 cities including Patna & Ranchi\n4. Kalai-II Hydroelectric Project (1,200 MW, ₹14,105.83 cr) — Lohit river (Anjaw, Arunachal Pradesh; THDC India + Arunachal JV)\n5. "Bhavasagar" National Deep-Sea Specimen Repository — CMLRE Kochi (>3,500 specimens, notified under Sec. 39 Biological Diversity Act 2002)\nHow many pairs are correctly matched?',
-      options: ['Only three', 'Only four', 'All five', 'Only two'],
-      answer: 2,
-      explanation: 'All five are exact Edu Teria p. 13 facts. Patna was one of the 17 cities hosting Nari Shakti Yuva Sansad 2026 ("Nari Shakti: Viksit Bharat ki Awaaz — Samaveshi Loktantra ko Sudridh Karna").',
-      hook: 'MITRA = Leh (ISRO+IAM); Nyaya Setu = 22 langs, mascot Dishika; Nari Shakti Yuva Sansad = 17 cities incl. Patna; Kalai-II = Lohit (1,200 MW); Bhavasagar = CMLRE Kochi.'
+      cat: 'governance',
+      catLabel: 'Governance, Law & Schemes',
+      page: 'p. 14',
+      badge: 'High Yield',
+      text: 'How many provisions across 79 Central Acts were amended (and how many decriminalised) by the Jan Vishwas (Amendment of Provisions) Bill 2026 (April 2026)?',
+      options: [
+        '784 provisions amended across 79 Acts (717 provisions decriminalised)',
+        '500 provisions amended (400 decriminalised)',
+        '183 provisions amended across 42 Acts',
+        '784 provisions amended (all 784 decriminalised)'
+      ],
+      answer: 0,
+      explanation: 'Jan Vishwas Bill 2026 amends 784 provisions across 79 Acts of 23 ministries, decriminalising 717 provisions. Also on p. 14: National Sports Governance Board (1 Chair + 2 members) & National Sports Tribunal Rules 2026; Sadhana Saptah 2026 (5 yrs Mission Karmayogi); PM-AJAY Portal & App (Dr. Virendra Kumar, SC welfare).',
+      hook: 'Jan Vishwas 2026 = 784 provisions (717 decrim) / 79 Acts; Sports Board = 1+2 members; PM-AJAY = SC welfare.'
     },
     {
       id: 'c1b_q04',
-      cat: 'governance',
-      catLabel: 'Governance, Law & Schemes',
-      page: 'p. 14',
-      badge: 'BPSC Trap',
-      text: 'Which of the following statements about April–May 2026 governance laws & initiatives on p. 14 is INCORRECT?',
-      options: [
-        'Jan Vishwas (Amendment of Provisions) Bill 2026 (Apr 2026) amends 784 provisions across 79 Central Acts of 23 ministries, decriminalising 717 provisions.',
-        'Sadhana Saptah 2026 (2–8 Apr) marked 5 years of Mission Karmayogi & CBC Foundation Day on 3 sutras: Technology, Tradition, and Tangible Outcomes.',
-        'Under the National Sports Governance Act 2025, the Centre notified Rules 2026 creating a National Sports Governance Board (1 Chair + 2 members) and a National Sports Tribunal.',
-        'PM-AJAY Portal & AJAY Mobile App were launched by the Ministry of Tribal Affairs for ST scholarship disbursement.'
-      ],
-      answer: 3,
-      explanation: 'PM-AJAY Portal & AJAY Mobile App were launched by Union Social Justice & Empowerment Minister Dr. Virendra Kumar for Scheduled Caste (SC) welfare schemes (Adarsh Gram, grants-in-aid, hostel construction).',
-      hook: 'Jan Vishwas 2026 = 784 provisions (717 decrim) / 79 Acts; Sports Board = 1+2 members; PM-AJAY = Dr. Virendra Kumar (SC welfare, not ST).'
-    },
-    {
-      id: 'c1b_q05',
       cat: 'sci_ai_def',
       catLabel: 'Sci-Tech, AI & Defence',
       page: 'p. 14',
-      badge: 'New 2026',
-      text: 'Consider the following p. 14 milestones in energy, space, defence, and fisheries:\n1. India\'s first geothermal project began operating wells (1,000m deep, >135°C, 1 MW pilot by ONGC Energy Centre) in Puga Valley, East Ladakh (>14,000 ft) in July 2026.\n2. "Pathfinder Mission" is India\'s first orbital data-centre satellite (LEO GPU), built by Pixxel and Sarvam AI.\n3. At the 23rd Shangri-La Dialogue (29–31 May 2026, Singapore), Defence Secretary Rajesh Kumar Singh led India; Kalam & Kavach 3.0 (14 May 2026, Manekshaw Centre, Sanjay Seth) had theme "Taking JAI Forward with AI".\n4. Hazaribagh (Jharkhand) was declared India\'s first "Pearl Production Cluster" under PMMSY; Tamil Nadu Assembly passed a resolution opposing Karnataka\'s 400 MW Mekedatu dam (Cauvery–Arkavathi confluence).\n5. Bharat Tribes Fest 2026 (Sunder Nursery, 18 Mar–5 Apr) and 4th ISGF 2026 (Yashobhoomi, target sports exports ₹3,000 cr → ₹80,000 cr) were held in New Delhi.\nHow many of these 5 statements are correct?',
-      options: ['Only three', 'Only four', 'All five', 'Only two'],
-      answer: 2,
-      explanation: 'All five statements are exact Edu Teria p. 14 facts. Note Hazaribagh (Jharkhand) as India\'s first Pearl Production Cluster under PMMSY.',
-      hook: '1st Geothermal = Puga Valley (ONGC, 1 MW); Pathfinder = Pixxel+Sarvam AI; 1st Pearl Cluster = Hazaribagh (JH); Mekedatu = Cauvery+Arkavathi (400 MW); ISGF = ₹80,000 cr target.'
+      badge: 'High Yield',
+      text: 'Where did India\'s FIRST geothermal energy project begin operating wells (>135°C, 1 MW pilot by ONGC Energy Centre), and which Jharkhand district was declared India\'s FIRST "Pearl Production Cluster" under PMMSY?',
+      options: [
+        'Puga Valley, East Ladakh (>14,000 ft); Hazaribagh (Jharkhand)',
+        'Manikaran, Himachal Pradesh; Ranchi (Jharkhand)',
+        'Puga Valley, Ladakh; Dhanbad (Jharkhand)',
+        'Tattapani, Chhattisgarh; Hazaribagh (Jharkhand)'
+      ],
+      answer: 0,
+      explanation: 'India\'s 1st geothermal project = Puga Valley, East Ladakh (ONGC, 1 MW); 1st Pearl Production Cluster = Hazaribagh (Jharkhand)! Also on p. 14: Pathfinder orbital AI satellite (Pixxel + Sarvam AI); 23rd Shangri-La Dialogue (Singapore); Kalam & Kavach 3.0 ("Taking JAI Forward with AI"); TN Assembly opposed Karnataka\'s 400 MW Mekedatu dam (Cauvery–Arkavathi); 4th ISGF (target ₹80,000 cr sports exports).',
+      hook: '1st Geothermal = Puga Valley (ONGC); 1st Pearl Cluster = Hazaribagh (JH); Pathfinder = Pixxel+Sarvam AI; Mekedatu = 400 MW.'
     },
     {
-      id: 'c1b_q06',
+      id: 'c1b_q05',
       cat: 'governance',
       catLabel: 'Governance, Law & Schemes',
       page: 'p. 15',
       badge: 'High Yield',
-      text: 'Examine the following landmark 2026 judicial and statutory developments on p. 15:\n1. The Supreme Court (Number of Judges) Amendment Bill 2026 (amending the 1956 Act) raises SC judge strength from 33 to 37—taking total strength including CJI to 38.\n2. In Harish Rana v. Union of India (11 March 2026), the Supreme Court granted India\'s first direct permission to withdraw life support (Passive Euthanasia) under Article 21 and the 2018 Common Cause guidelines.\n3. PRARAMBH 2026 (20 Mar 2026, Nirmala Sitharaman; Income Tax Dept) educates taxpayers on the new Income Tax Act 2025 (effective 1 Apr 2026, replacing the 1961 Act).\nWhich statements are correct?',
-      options: ['1 and 2 only', '2 and 3 only', '1 and 3 only', '1, 2 and 3'],
-      answer: 3,
-      explanation: 'All three are high-yield BPSC Polity/Current Affairs facts from p. 15. PRARAMBH stands for Policy Reform and Responsible Action for Mission Viksit Bharat.',
-      hook: 'SC Strength = 37+1 CJI = 38 (amends 1956 Act); Passive Euthanasia = Harish Rana case (11 Mar 2026, Art. 21); PRARAMBH = Income Tax Act 2025 (from 1 Apr 2026).'
+      text: 'The Supreme Court (Number of Judges) Amendment Bill 2026 (amending the 1956 Act) raises Supreme Court judge strength from 33 to 37 (total 38 including CJI). In which landmark 11 March 2026 case did SC grant India\'s FIRST direct life-support withdrawal (Passive Euthanasia) under Art. 21?',
+      options: ['Harish Rana v. Union of India', 'Aruna Shanbaug v. Union of India', 'Common Cause v. Union of India', 'Gian Kaur v. State of Punjab'],
+      answer: 0,
+      explanation: 'In Harish Rana v. Union of India (11 Mar 2026), SC gave its 1st direct approval for passive euthanasia under Art. 21 & the 2018 Common Cause framework! Also on p. 15: PRARAMBH 2026 (IT Dept campaign for Income Tax Act 2025 effective 1 Apr 2026).',
+      hook: 'SC Strength = 37+1 CJI = 38; Passive Euthanasia 1st direct order = Harish Rana case (11 Mar 2026, Art. 21).'
     },
     {
-      id: 'c1b_q07',
+      id: 'c1b_q06',
       cat: 'env_agri',
       catLabel: 'Environment, Energy & Agri',
       page: 'p. 15',
       badge: 'Bihar Special',
-      text: 'In the first-ever National Highway Green Cover Index (NH-GCI) 2025–26 released in March 2026 by NHAI & ISRO\'s NRSC (covering ~30,000 km across 24 states), which group of states recorded the HIGHEST green cover?',
+      text: 'In the first National Highway Green Cover Index (NH-GCI) 2025–26 (Mar 2026, NHAI + ISRO NRSC), which FIVE states recorded the HIGHEST highway green cover?',
       options: [
         'Assam, Gujarat, Telangana, Bihar, and Tamil Nadu',
         'Kerala, Himachal Pradesh, Uttarakhand, Sikkim, and Goa',
-        'Madhya Pradesh, Chhattisgarh, Odisha, Jharkhand, and Bihar',
-        'Assam, Maharashtra, Karnataka, Punjab, and Haryana'
+        'Assam, Maharashtra, Karnataka, Punjab, and Bihar',
+        'Madhya Pradesh, Chhattisgarh, Odisha, Jharkhand, and Bihar'
       ],
       answer: 0,
-      explanation: 'Assam recorded the highest highway green cover, followed by Gujarat, Telangana, Bihar, and Tamil Nadu! The lowest green cover was recorded in Himachal Pradesh, Delhi, Chhattisgarh, Odisha, and Jammu & Kashmir.',
-      hook: 'NH-GCI 2025–26 (NHAI+NRSC): Top 5 = Assam, Gujarat, Telangana, BIHAR, TN; Bottom 5 = HP, Delhi, CG, Odisha, J&K.'
+      explanation: 'Top 5 in NH-GCI 2025–26: Assam, Gujarat, Telangana, BIHAR, and Tamil Nadu! (Lowest: HP, Delhi, Chhattisgarh, Odisha, J&K). Also on p. 15: Modified UDAN Scheme (₹28,840 cr, 100 airports + 200 heliports, launched 4 Jul 2026 Jodhpur); IVFRT extended to 31 Mar 2031; Operation Urja Suraksha (Indian Navy escort in Strait of Hormuz); Krishi Sakhi (FAO 2026 = Intl Year of Woman Farmer); RISA tribal brand (Tripura).',
+      hook: 'NH-GCI 2025–26 Top 5 = Assam, Gujarat, Telangana, BIHAR, TN; Modified UDAN = ₹28,840 cr (Jodhpur); FAO 2026 = Woman Farmer.'
     },
     {
-      id: 'c1b_q08',
-      cat: 'infra_econ',
-      catLabel: 'Economy, Infra & Indices',
-      page: 'p. 15',
-      badge: null,
-      text: 'Match the remaining March–July 2026 initiatives on p. 15:\n1. Krishi Sakhi Initiative (Mar 2026, AIC) — Empowers women farmers & crop insurance; aligns with FAO declaring 2026 "International Year of the Woman Farmer"\n2. Operation Urja Suraksha — Indian Navy escort mission for LNG/LPG/crude vessels in Persian Gulf & Strait of Hormuz\n3. IVFRT Scheme — Extended 5 years (1 Apr 2026 – 31 Mar 2031; originally approved 2010)\n4. Modified UDAN Scheme (launched 4 Jul 2026, Jodhpur) — ₹28,840 cr (FY 2026–27 to 2035–36), 100 new airports + 200 heliports\n5. RISA: Timeless Tribal (18 Mar 2026, MoTA+TRIFED) & 40th AAHAR 2026 (Bharat Mandapam, MoFPI+ITPO) — RISA inspired by Tripura\'s traditional handwoven textile (10 clusters incl. Manipur Longpi pottery & CG Dhokra)\nHow many pairs are correctly matched?',
-      options: ['Only three', 'Only four', 'All five', 'Only two'],
-      answer: 2,
-      explanation: 'All five are exact Edu Teria p. 15 facts. Note Modified UDAN\'s exact 10-year outlay (₹28,840 cr) and launch city (Jodhpur, 4 Jul 2026).',
-      hook: 'FAO 2026 = Woman Farmer; Urja Suraksha = Hormuz escort; IVFRT → 2031; Modified UDAN = ₹28,840 cr (100 airports+200 heliports, Jodhpur); RISA = Tripura.'
-    },
-    {
-      id: 'c1b_q09',
+      id: 'c1b_q07',
       cat: 'governance',
       catLabel: 'Governance, Law & Schemes',
       page: 'p. 16',
       badge: 'High Yield',
-      text: 'Consider the following February–March 2026 major launches on p. 16:\n1. Jal Jeevan Mission 2.0 (approved 10 Mar 2026) extends JJM until December 2028 with a total outlay of ₹8.69 lakh crore (Centre\'s share: ₹3.59 lakh crore).\n2. Amit Shah unveiled "Pragati" (female) and "Vikas" (male) on 5 Mar 2026 as official mascots for Census 2027 (India\'s first fully digital census).\n3. PM Modi launched the Nationwide HPV Vaccination Campaign from Ajmer (Rajasthan) on 28 Feb 2026 for 14-year-old girls using a single dose of quadrivalent Gardasil-4.\n4. On 28 Feb 2026, PM Modi inaugurated Micron Technology\'s first semiconductor ATMP plant (₹22,516 cr, DRAM/NAND) at Sanand, Gujarat.\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four are exact Edu Teria p. 16 facts. JJM 1.0 was originally launched in August 2019; JJM 2.0 shifts focus to water quality, source sustainability, and Gram Panchayat-led O&M.',
-      hook: 'JJM 2.0 → Dec 2028 (₹8.69L cr, Centre ₹3.59L cr); Census 2027 mascots = Pragati & Vikas; HPV = Ajmer (14-yr girls, Gardasil-4); Micron ATMP = Sanand (₹22,516 cr).'
-    },
-    {
-      id: 'c1b_q10',
-      cat: 'global_culture',
-      catLabel: 'Global Ties, UNESCO & Culture',
-      page: 'p. 16',
-      badge: null,
-      text: 'Which of the following statements from p. 16 (Raisina Dialogue, India–EU FTA, Justice Mission-2025, ASHA Van, Kavach 4.0, 3D AWS, Sagar Kavach) is INCORRECT?',
+      text: 'What are the names of the official male and female mascots unveiled by Amit Shah (5 Mar 2026) for Census 2027 (India\'s first fully digital census), and until when was Jal Jeevan Mission 2.0 extended?',
       options: [
-        'At the 11th Raisina Dialogue (5–7 Mar 2026, New Delhi; theme "Sanskar – Assertion, Harmony, Advancement"), Finland\'s President Dr. Alexander Stubb was Chief Guest.',
-        'The India–EU FTA ("Mother of All Deals", concluded 27 Jan 2026 after talks since 2007) connects ~2 billion people and ~25% of global GDP.',
-        '"Justice Mission-2025" was a major PLA joint military drill around Taiwan; "Sagar Kavach" is India\'s biennial joint coastal security exercise.',
-        '"ASHA Van" (10-cancer mobile screening) was launched in Maharashtra, while 3D-printed AWS was developed by IMD New Delhi.'
+        '"Pragati" (female) and "Vikas" (male); JJM 2.0 extended to December 2028 (₹8.69 lakh cr total, Centre ₹3.59 lakh cr)',
+        '"Shakti" and "Gati"; JJM 2.0 extended to March 2030',
+        '"Pragati" and "Vikas"; JJM 2.0 extended to March 2027',
+        '"Asha" and "Vikas"; JJM 2.0 extended to December 2028'
       ],
-      answer: 3,
-      explanation: '"ASHA Van" was launched in January 2026 by Gujarat CM Bhupendra Patel in Gandhinagar (not Maharashtra). 3D-printed Automated Weather Stations (AWS) were developed by IITM Pune under the ₹2,000 crore Mission Mausam. Also note Kavach 4.0 was commissioned on Bajwa (Vadodara)–Ahmedabad (2,200+ km total).',
-      hook: 'Raisina 11th = Finland Pres Alexander Stubb; India–EU FTA = 27 Jan 2026 (25% GDP); ASHA Van = Gujarat; 3D AWS = IITM Pune; Kavach 4.0 = Vadodara–Ahmedabad.'
+      answer: 0,
+      explanation: 'Census 2027 mascots = Pragati (female) & Vikas (male); JJM 2.0 extended to Dec 2028 (₹8.69L cr). Also on p. 16: PM Modi launched Nationwide HPV Vaccination (28 Feb 2026, Ajmer, 14-yr girls, single-dose Gardasil-4) & Micron ATMP plant (Sanand, ₹22,516 cr); 11th Raisina Dialogue Chief Guest = Finland Pres. Dr. Alexander Stubb; India–EU FTA ("Mother of All Deals", 27 Jan 2026, 25% global GDP); Gujarat "ASHA Van" (10 cancers); Kavach 4.0 (Vadodara–Ahmedabad); IITM Pune 3D-printed AWS.',
+      hook: 'Census 2027 mascots = Pragati & Vikas; JJM 2.0 → Dec 2028 (₹8.69L cr); HPV = Ajmer (Gardasil-4); Micron = Sanand; Raisina 11th = Alexander Stubb.'
     },
     {
-      id: 'c1b_q11',
+      id: 'c1b_q08',
       cat: 'sci_ai_def',
       catLabel: 'Sci-Tech, AI & Defence',
       page: 'p. 17',
-      badge: 'BPSC Trap',
-      text: 'Match the following January–February 2026 defence, tech, and governance milestones on p. 17:\n1. SWaDeS — Portable seawater desalination system developed by DRDO Defence Lab, Jodhpur (manual + engine modes)\n2. Pax Silica — US-led Dec 2025 global silicon stack security initiative; India officially joined on 20 Feb 2026 at India AI Impact Summit\n3. NIDMS (9 Jan 2026, Amit Shah) — National IED Data Management System developed by National Security Guard (NSG)\n4. Digital India BHASHINI Division (DIBD) — Supports 36 Indian text, 23 voice & 35 international languages (launched Jul 2022, Gandhinagar; "Bhashini Rajyam" in Goa & Rajasthan)\n5. UGC Equity Regulations 2026 — Notified Jan 2026 (replacing 2012 anti-discrimination rules), later stayed by Supreme Court under Article 142\nHow many pairs are correctly matched?',
-      options: ['Only three', 'Only four', 'All five', 'Only two'],
-      answer: 2,
-      explanation: 'All five statements are exact Edu Teria p. 17 facts. Note the exact constitutional article used by the Supreme Court to stay UGC Equity Regulations 2026: Article 142.',
-      hook: 'SWaDeS = DRDO Jodhpur; Pax Silica = India joined 20 Feb 2026; NIDMS = NSG; BHASHINI = 36 text / 23 voice / 35 intl; UGC Equity 2026 stayed under Art. 142.'
+      badge: 'High Yield',
+      text: 'Which agency developed the National IED Data Management System (NIDMS, launched 9 Jan 2026), and under which Constitutional Article did the Supreme Court stay UGC Equity Regulations 2026?',
+      options: [
+        'National Security Guard (NSG); Article 142',
+        'NIA; Article 32',
+        'DRDO; Article 142',
+        'NSG; Article 136'
+      ],
+      answer: 0,
+      explanation: 'NSG developed NIDMS, and the SC stayed UGC Equity Regulations 2026 using Article 142! Also on p. 17: SWaDeS seawater desalination (DRDO Jodhpur); India joined US-led "Pax Silica" (20 Feb 2026); Granth Kutir (Rashtrapati Bhavan, 11 classical languages); Wings India 2026 (Hyderabad); Somnath Swabhiman Parv (1,000 yrs since Jan 1026); Piprahwa Buddha Relics repatriated from Hong Kong auction (discovered 1898 by William Claxton Peppé in Siddharthnagar, UP).',
+      hook: 'NIDMS = NSG; UGC Equity 2026 stayed under Art. 142; Pax Silica = 20 Feb 2026; Granth Kutir = 11 classical langs; Piprahwa Relics = Peppé 1898.'
     },
     {
-      id: 'c1b_q12',
-      cat: 'global_culture',
-      catLabel: 'Global Ties, UNESCO & Culture',
-      page: 'p. 17',
-      badge: null,
-      text: 'Consider the following cultural and aviation events on p. 17:\n1. "Granth Kutir" (inaugurated 23 Jan 2026 by President Murmu at Rashtrapati Bhavan) houses ~2,300 books and 50 manuscripts across India\'s 11 classical languages.\n2. Wings India 2026 (28–31 Jan 2026, Asia\'s largest civil aviation event) was held at Begumpet Airport, Hyderabad (MoCA + AAI).\n3. Somnath Swabhiman Parv (8–11 Jan 2026) marked 1,000 years since Mahmud of Ghazni\'s January 1026 attack on Somnath Temple (Prabhas Patan, Veraval — 1st of 12 Jyotirlingas).\n4. PM Modi inaugurated "The Light & the Lotus: Relics of the Awakened One" (3 Jan 2026, Rai Pithora, New Delhi) showcasing Piprahwa Buddha relics (discovered 1898 in Siddharthnagar, UP by William Claxton Peppé, repatriated from a 2025 Hong Kong auction).\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four statements are exact Edu Teria p. 17 facts. The 11 classical languages in Granth Kutir are Tamil, Sanskrit, Kannada, Telugu, Malayalam, Odia, Marathi, Pali, Prakrit, Assamese, and Bengali.',
-      hook: 'Granth Kutir = 11 classical langs (Rashtrapati Bhavan); Wings India = Hyderabad; Somnath = 1,000 yrs (1026); Piprahwa Relics = Peppé 1898 (Siddharthnagar), back from Hong Kong.'
-    },
-    {
-      id: 'c1b_q13',
+      id: 'c1b_q09',
       cat: 'env_agri',
       catLabel: 'Environment, Energy & Agri',
       page: 'p. 18',
       badge: null,
-      text: 'Which of the following September–October 2025 milestones on p. 18 is INCORRECT?',
+      text: 'Under India\'s FIRST National Geothermal Energy Policy (Sep 2025, MNRE), what geothermal potential did GSI estimate for India, and which 51.38 km railway line connected Aizawl (Mizoram) to India\'s rail network (13 Sep 2025)?',
       options: [
-        'India\'s first National Geothermal Energy Policy (Sep 2025, MNRE) targets Net-Zero 2070; GSI estimates 10,600 MW (10.6 GW) potential across 381 hot springs and 10 geothermal provinces (42 priority sites).',
-        'APEDA\'s BHARATI initiative supports 100 agri-food startups toward a $50 billion agri-export target by 2030.',
-        'The 51.38 km Bairabi–Sairang broad-gauge railway line (₹8,071 crore, inaugurated 13 Sep 2025) connects Aizawl (Mizoram) to India\'s rail network.',
-        'At World Food India 2025 (25–28 Sep 2025, Bharat Mandapam), Japan and UAE were Partner Countries while New Zealand was a Focus Country.'
+        '10,600 MW (10.6 GW across 381 hot springs & 10 provinces); Bairabi–Sairang railway line (₹8,071 cr)',
+        '5,000 MW; Dimapur–Kohima line',
+        '10,600 MW; Jiribam–Imphal line',
+        '15,000 MW; Bairabi–Sairang line'
       ],
-      answer: 3,
-      explanation: 'At World Food India 2025, New Zealand and Saudi Arabia were the Partner Countries, while Japan, UAE, Vietnam, and Russia were the Focus Countries.',
-      hook: 'Geothermal Policy = 10.6 GW / 381 springs / 10 provinces; BHARATI = APEDA $50B by 2030; Bairabi–Sairang = 51.38 km Mizoram; WFI 2025 Partner = NZ + Saudi Arabia.'
+      answer: 0,
+      explanation: 'GSI estimates 10,600 MW (10.6 GW) across 381 hot springs & 10 provinces (42 priority sites). Bairabi–Sairang (51.38 km, ₹8,071 cr) connects Aizawl/Sairang! Also on p. 18: APEDA BHARATI ($50B export by 2030); World Food India 2025 Partners = New Zealand & Saudi Arabia; DPM 2025 (effective 1 Nov 2025, ₹1L cr); Adi Sanskriti renamed "TribeX / TribalEX"; INS Udaygiri (MDL, 100th WDB ship) & INS Himgiri (GRSE); dhaRti BioNEST (IIT Dharwad).',
+      hook: 'Geothermal Policy = 10.6 GW / 381 springs; Bairabi–Sairang = 51.38 km Mizoram; Adi Sanskriti → TribeX; Udaygiri = 100th WDB ship.'
+    },
+    {
+      id: 'c1b_q10',
+      cat: 'infra_econ',
+      catLabel: 'Economy, Infra & Indices',
+      page: 'p. 19',
+      badge: 'Bihar Special',
+      text: 'In NCW\'s National Annual Report & Index on Women\'s Safety (NARI 2025), the national score was 65% (safest: Kohima, Visakhapatnam, Bhubaneswar). What was PATNA\'s score and category?',
+      options: [
+        '59.0 — ranked among the least safe cities (alongside Jaipur 59.1, Faridabad, Delhi, Kolkata, Srinagar & Ranchi)',
+        '68.5 — ranked among the safest cities',
+        '65.0 — equal to the national average',
+        '52.0 — lowest in India'
+      ],
+      answer: 0,
+      explanation: 'In NCW\'s NARI 2025, Patna scored 59.0 (among the least safe cities alongside Jaipur 59.1, Faridabad, Delhi, Kolkata, Srinagar & Ranchi).',
+      hook: 'NARI 2025 (NCW): National 65% | Safest: Kohima, Vizag, BBSR | Least safe: Jaipur (59.1), PATNA (59.0), Faridabad, Delhi, Kolkata, Srinagar, Ranchi.'
+    },
+    {
+      id: 'c1b_q11',
+      cat: 'env_agri',
+      catLabel: 'Environment, Energy & Agri',
+      page: 'p. 19',
+      badge: 'High Yield',
+      text: 'What are the exact outlays of PM Dhan-Dhaanya Krishi Yojana (PMDDKY — 100 districts) and the National Pulses Mission (both launched 11 Oct 2025), and where is India\'s 4th Antarctic station "Maitri-II" (₹2,000 cr, by 2032) being built?',
+      options: [
+        'PMDDKY: ₹24,000 cr/yr × 6 yrs | Pulses Mission: ₹11,440 cr × 6 yrs (350L tonnes by 2030–31) | Maitri-II: Schirmacher Oasis, East Antarctica',
+        'PMDDKY: ₹11,440 cr | Pulses Mission: ₹24,000 cr | Maitri-II: Larsemann Hills',
+        'PMDDKY: ₹24,000 cr total | Pulses Mission: ₹11,440 cr/yr | Maitri-II: Schirmacher Oasis',
+        'PMDDKY: ₹50,000 cr | Pulses Mission: ₹10,000 cr | Maitri-II: West Antarctica'
+      ],
+      answer: 0,
+      explanation: 'Exact p. 19 figures: PMDDKY = ₹24,000 cr/yr for 6 yrs (36 schemes/11 ministries); Pulses Mission = ₹11,440 cr (100% NAFED/NCCF procurement of tur/urad/masoor for 4 yrs); Maitri-II = Schirmacher Oasis (4th Indian Antarctic station). Also on p. 19: Indian Ports Act 2025 replaces 1908 Act (MSDC + DRC); Seeds Bill 2025 replaces 1966 Act (SATHI portal); LEAPS 2025 (DPIIT); Co-Op Kumbh 2025 (NAFCUB).',
+      hook: 'PMDDKY = ₹24,000 cr/yr × 6y; Pulses = ₹11,440 cr (350L T); Maitri-II = 4th Antarctic station (₹2,000 cr, 2032); Ports Act 2025 replaces 1908 Act.'
+    },
+    {
+      id: 'c1b_q12',
+      cat: 'sci_ai_def',
+      catLabel: 'Sci-Tech, AI & Defence',
+      page: 'p. 20',
+      badge: 'High Yield',
+      text: 'At the "India AI Impact Summit 2026" (Bharat Mandapam; New Delhi Declaration backed by 92 countries/orgs), PM Modi unveiled the "MANAV Vision" for ethical AI. What does "V" in MANAV stand for?',
+      options: [
+        'Valid and Legitimate (M: Moral & Ethical, A: Accountable Governance, N: National Sovereignty, A: Accessible & Inclusive)',
+        'Verified Algorithms',
+        'Value-Driven Innovation',
+        'Virtual Sovereignty'
+      ],
+      answer: 0,
+      explanation: 'MANAV = Moral & Ethical Systems, Accountable Governance, National Sovereignty, Accessible & Inclusive, Valid & Legitimate (3 Sutras: People, Planet, Progress; theme "Sarvajana Hitaya, Sarvajana Sukhaya"). Also on p. 20: 16th FC (Arvind Panagariya submitted report 17 Nov 2025; members Annie Mathew, Manoj Panda, T. Rabi Sankar, Soumya Kanti Ghosh; Sec Ritvik Pandey); 44th IITF 2025 Partner States = Bihar, MH, RJ, UP; UNFCCC COP-30 (Belém, Brazil — triple climate finance); UMMEED Portal (Waqf geo-tagging); 11th IISF 2025 (Panchkula, Haryana); 1st GELS 2025 (Puri); Cohort Connect 2025 (Bhubaneswar); EARTH Summit 2025 (Gandhinagar).',
+      hook: 'MANAV AI = Moral, Accountable, National Sovereignty, Accessible, Valid; UMMEED = Waqf portal; 11th IISF = Panchkula; COP-30 = Belém.'
+    },
+    {
+      id: 'c1b_q13',
+      cat: 'infra_econ',
+      catLabel: 'Economy, Infra & Indices',
+      page: 'p. 21',
+      badge: 'High Yield',
+      text: 'What was India\'s rank in the Network Readiness Index (NRI) 2025 (Portulans Institute), and which three states topped NITI Aayog\'s Fiscal Health Index (FHI) 2026 (2nd edition)?',
+      options: [
+        'NRI 2025: 45th (+4 spots, score 54.43) | FHI 2026: #1 Odisha (73.1), #2 Goa (54.7), #3 Jharkhand (50.5)',
+        'NRI 2025: 49th | FHI 2026: #1 Maharashtra, #2 Gujarat, #3 Odisha',
+        'NRI 2025: 45th | FHI 2026: #1 Chhattisgarh, #2 Goa, #3 Odisha',
+        'NRI 2025: 39th | FHI 2026: #1 Odisha, #2 Jharkhand, #3 Bihar'
+      ],
+      answer: 0,
+      explanation: 'NRI 2025 = India 45th (score 54.43); FHI 2026 = #1 Odisha (73.1), #2 Goa (54.7), #3 Jharkhand (50.5). Also on p. 21: UIDAI Mascot "Udai" (designed by Arun Gokul); Bharat-VISTAAR (AI DPI for farmers); SHE-Mart (700 marts + 1,000 DFCs under DAY-NRLM); 9th IONS (Visakhapatnam — India Chair 2026–28 from Thailand); 53rd NDWBF (Guest: Qatar, Focus: Spain); Anvesha 2026 (NIFTEM-Kundli, Sonipat).',
+      hook: 'NRI 2025 = 45th (54.43); FHI 2026 = #1 Odisha, #2 Goa, #3 Jharkhand; UIDAI Mascot = Udai; 53rd NDWBF = Qatar (Guest) & Spain (Focus).'
     },
     {
       id: 'c1b_q14',
-      cat: 'sci_ai_def',
-      catLabel: 'Sci-Tech, AI & Defence',
-      page: 'p. 18',
-      badge: 'BPSC Trap',
-      text: 'Match the remaining p. 18 defence, culture, and innovation milestones:\n1. Defence Procurement Manual (DPM 2025) — Released 23 Oct 2025, effective 1 Nov 2025 (~₹1 lakh crore revenue procurement)\n2. INS Udaygiri (MDL Mumbai — 100th ship designed by Warship Design Bureau) & INS Himgiri (GRSE Kolkata) — Project 17A frigates commissioned 26 Aug 2025 at Visakhapatnam (BrahMos + Barak-8)\n3. "Adi Sanskriti" (beta 10 Sep 2025, MoTA) — World\'s 1st digital tribal university/learning platform, renamed "TribeX / TribalEX"\n4. SAMHITA Conference (4 Sep 2025, S. Jaishankar) — South Asian Manuscript Histories and Textual Archive\n5. Seva Parv 2025 (17 Sep–2 Oct, Culture Min), "Samudra se Samriddhi" (Bhavnagar, ₹34,200 cr+), & dhaRti BioNEST (14 Oct 2025, IIT Dharwad, Nirmala Sitharaman)\nHow many of these 5 items are completely accurate?',
-      options: ['Only three', 'Only four', 'All five', 'Only two'],
-      answer: 2,
-      explanation: 'All five are exact Edu Teria p. 18 facts. Remember INS Udaygiri is the 100th ship designed by the Navy\'s Warship Design Bureau and Adi Sanskriti was renamed TribeX/TribalEX.',
-      hook: 'DPM 2025 = 1 Nov 2025 (₹1L cr); Udaygiri = MDL (100th WDB ship) & Himgiri = GRSE; Adi Sanskriti → TribeX; SAMHITA = manuscripts; dhaRti BioNEST = IIT Dharwad.'
+      cat: 'governance',
+      catLabel: 'Governance, Law & Schemes',
+      page: 'p. 22',
+      badge: 'High Yield',
+      text: 'On 1 October 2026, UPSC completed 100 years (est. 1 Oct 1926; PM Modi released a centenary coin & "100 Historic Decisions"). Meanwhile, what is the outlay of the BHAVYA Scheme (100 plug-and-play industrial parks) and where is India\'s 1st Mega Greenfield Shipyard being built?',
+      options: [
+        'BHAVYA: ₹33,660 crore (6 yrs: 2026–32); 1st Mega Greenfield Shipyard: Thoothukudi (Tuticorin, TN — with South Korea\'s HD KSOE)',
+        'BHAVYA: ₹25,000 crore; Shipyard: Paradip (Odisha)',
+        'BHAVYA: ₹33,660 crore; Shipyard: Kochi (Kerala)',
+        'BHAVYA: ₹50,000 crore; Shipyard: Kandla (Gujarat)'
+      ],
+      answer: 0,
+      explanation: 'BHAVYA = ₹33,660 cr for 100 industrial parks; 1st Mega Greenfield Shipyard = Thoothukudi (HD KSOE + NSHIP-TN + SMFCL).',
+      hook: 'UPSC@100 = 1 Oct 2026; BHAVYA = ₹33,660 cr (100 parks); 1st Mega Shipyard = Thoothukudi (HD KSOE).'
     },
     {
       id: 'c1b_q15',
       cat: 'infra_econ',
       catLabel: 'Economy, Infra & Indices',
-      page: 'p. 19',
-      badge: 'Bihar Special',
-      text: 'In the National Commission for Women\'s (NCW) National Annual Report & Index on Women\'s Safety (NARI 2025), what was the national safety score and where did Patna rank?',
+      page: 'p. 13',
+      badge: null,
+      text: 'What economic targets did NITI Aayog\'s "DPI@2047" report set for India, and what enrolment milestone did Atal Pension Yojana (APY) cross on 21 April 2026?',
       options: [
-        'National score 65%; Patna (59.0) was among the least safe cities alongside Jaipur (59.1), Faridabad, Delhi, Kolkata, Srinagar, and Ranchi',
-        'National score 72%; Patna (68.5) was among the safest cities alongside Kohima and Mumbai',
-        'National score 65%; Patna (64.0) was ranked in the middle tier with Lucknow and Bhopal',
-        'National score 58%; Patna (51.0) was ranked lowest in India'
+        '$30 trillion economy & $18,000 per capita income; APY crossed 9 crore enrolments',
+        '$25 trillion economy & $15,000 per capita; APY crossed 7 crore enrolments',
+        '$30 trillion economy & $12,000 per capita; APY crossed 10 crore enrolments',
+        '$35 trillion economy & $18,000 per capita; APY crossed 8 crore enrolments'
       ],
       answer: 0,
-      explanation: 'In NCW\'s NARI 2025, the national women\'s safety score was 65%. Safest cities: Kohima, Visakhapatnam, Bhubaneswar, Aizawl, Gangtok, Itanagar, and Mumbai. Least safe: Jaipur (59.1), Patna (59.0), Faridabad, Delhi, Kolkata, Srinagar, and Ranchi.',
-      hook: 'NARI 2025 (NCW): National 65% | Safest: Kohima, Vizag, BBSR, Aizawl, Gangtok, Itanagar, Mumbai | Least safe: Jaipur (59.1), PATNA (59.0), Faridabad, Delhi, Kolkata, Srinagar, Ranchi.'
+      explanation: 'NITI Aayog\'s DPI@2047 envisions a $30T economy & $18,000 per capita income by 2047; APY crossed 9 crore enrolments on 21 Apr 2026. Also on p. 13: Nari Shakti Yuva Sansad held in 17 cities including Patna.',
+      hook: 'DPI@2047 = $30T / $18,000 per capita; APY = 9 cr (21 Apr 2026); Nari Shakti Yuva Sansad = 17 cities incl. Patna.'
     },
     {
       id: 'c1b_q16',
-      cat: 'env_agri',
-      catLabel: 'Environment, Energy & Agri',
-      page: 'p. 19',
+      cat: 'sci_ai_def',
+      catLabel: 'Sci-Tech, AI & Defence',
+      page: 'p. 13',
       badge: 'High Yield',
-      text: 'Compare PM Dhan-Dhaanya Krishi Yojana (PMDDKY) and the National Pulses Mission (both formally launched 11 October 2025): which statement is CORRECT?',
+      text: 'What are "Mission MITRA" (ISRO + IAM, Leh), "Nyaya Setu" (mascot "Dishika"), and "Bhavasagar" (CMLRE, Kochi) on p. 13?',
       options: [
-        'PMDDKY targets 100 low-performing agri districts with ₹24,000 cr/yr for 6 years (converging 36 schemes of 11 ministries); National Pulses Mission has ₹11,440 cr for 6 years (2025–26 to 2030–31) targeting 350 lakh tonnes across 310 lakh ha with 100% NAFED/NCCF procurement of tur, urad, masoor for 4 years.',
-        'PMDDKY targets 200 districts with ₹11,440 cr total, while National Pulses Mission has ₹24,000 cr/yr for 5 years.',
-        'Both schemes run for 10 years until 2035 and cover wheat and rice procurement via FCI.',
-        'PMDDKY was approved on 1 October 2025 and National Pulses Mission on 16 July 2025.'
+        'Mission MITRA = analog space mission in Leh | Nyaya Setu = 22-language AI legal platform | Bhavasagar = National Deep-Sea Biodiversity Repository',
+        'Mission MITRA = lunar rover | Nyaya Setu = e-court portal | Bhavasagar = coastal radar',
+        'Mission MITRA = Gaganyaan parachute | Nyaya Setu = AI legal platform | Bhavasagar = tsunami buoy',
+        'Mission MITRA = analog space mission | Nyaya Setu = police app | Bhavasagar = port authority'
       ],
       answer: 0,
-      explanation: 'Exact Edu Teria p. 19 data: PMDDKY (Cabinet approved 16 Jul 2025, launched 11 Oct 2025) = 100 districts, ₹24,000 cr/yr × 6 yrs, 36 schemes/11 ministries. National Pulses Mission (approved 1 Oct, launched 11 Oct 2025) = ₹11,440 cr for 6 yrs, 350L tonnes / 310L ha by 2030–31, 100% NAFED/NCCF procurement of tur, urad, masoor for 4 yrs under PM-AASHA.',
-      hook: 'PMDDKY = 100 dist, ₹24,000 cr/yr × 6 yrs (36 schemes); Pulses Mission = ₹11,440 cr, 350L T / 310L ha, 100% tur/urad/masoor.'
+      explanation: 'All three are exact p. 13 launches! Also on p. 13: Kalai-II Hydroelectric Project (1,200 MW) is on the Lohit River in Arunachal Pradesh.',
+      hook: 'Mission MITRA = Leh analog space; Nyaya Setu = 22-lang AI legal (Dishika); Bhavasagar = Deep-Sea Repository (Kochi); Kalai-II = 1,200 MW Lohit.'
     },
     {
       id: 'c1b_q17',
       cat: 'governance',
       catLabel: 'Governance, Law & Schemes',
-      page: 'p. 19',
+      page: 'p. 14',
       badge: null,
-      text: 'Match the remaining p. 19 milestones (Maitri-II, Zoho, LEAPS, Indian Ports Act, IAC-2025, Seeds Bill, Co-Op Kumbh):\n1. Maitri-II (Dec 2025) — India\'s 4th Antarctic research station at Schirmacher Oasis (East Antarctica, near 1989 Maitri-I), ₹2,000 cr, operational by 2032\n2. Zoho Platform (HQ Chennai, est. 1996) & LEAPS 2025 (DPIIT/Piyush Goyal, 4 yrs of PM GatiShakti; Logistics Excellence, Advancement & Performance Shield)\n3. Indian Ports Act 2025 — Replaces 117-year-old 1908 Act; creates Maritime State Development Council (MSDC), Dispute Resolution Committee (DRC) & Maritime Single Window\n4. 6th Intl Agronomy Congress (24–26 Nov 2025, NPL Pusa, New Delhi), Seeds Bill 2025 (replaces Seeds Act 1966 & Control Order 1983, linked to SATHI portal), & Co-Op Kumbh 2025 (10–11 Nov 2025, New Delhi, NAFCUB for UCBs)\nHow many of these 4 groups are completely accurate?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four groups are 100% exact Edu Teria p. 19 facts. Note Maitri-II is India\'s 4th Antarctic station (after Dakshin Gangotri, Maitri-I, Bharati) and will run as a green solar+wind station.',
-      hook: 'Maitri-II = 4th Antarctic station (₹2,000 cr, 2032); Ports Act 2025 replaces 1908 Act (MSDC+DRC); Seeds Bill replaces 1966 Act (SATHI); Co-Op Kumbh = UCBs (NAFCUB).'
+      text: 'Under the National Sports Governance Board Rules 2026, what is the composition of the Board, and which Minister launched the PM-AJAY Portal & Mobile App for SC welfare?',
+      options: [
+        '1 Chairperson + 2 Members; Dr. Virendra Kumar (Ministry of Social Justice & Empowerment)',
+        '1 Chairperson + 4 Members; Mansukh Mandaviya',
+        '1 Chairperson + 2 Members; Jual Oram (Tribal Affairs)',
+        '1 Chairperson + 6 Members; Dr. Virendra Kumar'
+      ],
+      answer: 0,
+      explanation: 'National Sports Governance Board = 1 Chair + 2 members (with National Sports Tribunal Rules 2026). Dr. Virendra Kumar launched PM-AJAY Portal & App (SC welfare). Also on p. 14: Sadhana Saptah 2026 marked 5 years of Mission Karmayogi.',
+      hook: 'Sports Governance Board = 1+2; PM-AJAY Portal = Dr. Virendra Kumar (SC); Sadhana Saptah = 5 yrs Mission Karmayogi.'
     },
     {
       id: 'c1b_q18',
-      cat: 'governance',
-      catLabel: 'Governance, Law & Schemes',
-      page: 'p. 20',
-      badge: 'Bihar Special',
-      text: 'Consider the following statements about the 16th Finance Commission and 44th IITF 2025:\n1. The 16th Finance Commission chaired by Dr. Arvind Panagariya submitted its report to the President on 17 November 2025 for the award period 1 April 2026 to 31 March 2031.\n2. Its other members were Annie George Mathew, Dr. Manoj Panda, T. Rabi Sankar, and Dr. Soumya Kanti Ghosh, with Ritvik Pandey as Secretary.\n3. At the 44th India International Trade Fair (IITF 2025; 14–27 Nov 2025, Bharat Mandapam; theme "Ek Bharat, Shreshtha Bharat"), Bihar, Maharashtra, Rajasthan, and Uttar Pradesh were the Partner States.\nWhich statements are correct?',
-      options: ['1 and 2 only', '2 and 3 only', '1 and 3 only', '1, 2 and 3'],
-      answer: 3,
-      explanation: 'All three are exact Edu Teria p. 20 facts. Notice Bihar was a Partner State at 44th IITF 2025 alongside Maharashtra, Rajasthan, and UP, and memorise all 16th FC members + Secretary Ritvik Pandey.',
-      hook: '16th FC (17 Nov 2025, 2026–31): Arvind Panagariya + Annie Mathew, Manoj Panda, T. Rabi Sankar, Soumya Kanti Ghosh (Sec: Ritvik Pandey); 44th IITF Partner = BIHAR, MH, RJ, UP.'
+      cat: 'sci_ai_def',
+      catLabel: 'Sci-Tech, AI & Defence',
+      page: 'p. 14',
+      badge: null,
+      text: 'Which two Indian startups jointly developed the "Pathfinder" orbital AI satellite, and which 400 MW dam project on the Cauvery–Arkavathi confluence did the Tamil Nadu Assembly formally oppose?',
+      options: [
+        'Pixxel and Sarvam AI (Pathfinder); Mekedatu Dam (Karnataka)',
+        'Skyroot and Krutrim; Mullaperiyar Dam',
+        'Pixxel and Sarvam AI; Polavaram Dam',
+        'Agnikul and Sarvam AI; Mekedatu Dam'
+      ],
+      answer: 0,
+      explanation: 'Pixxel + Sarvam AI built the Pathfinder orbital AI satellite. TN Assembly opposed Karnataka\'s 400 MW Mekedatu dam. Also on p. 14: 23rd Shangri-La Dialogue (Singapore); Kalam & Kavach 3.0 ("Taking JAI Forward with AI"); 4th ISGF set ₹80,000 cr sports exports target.',
+      hook: 'Pathfinder = Pixxel + Sarvam AI; Mekedatu = 400 MW (Cauvery–Arkavathi); 4th ISGF = ₹80,000 cr sports exports.'
     },
     {
       id: 'c1b_q19',
-      cat: 'sci_ai_def',
-      catLabel: 'Sci-Tech, AI & Defence',
-      page: 'p. 20',
+      cat: 'governance',
+      catLabel: 'Governance, Law & Schemes',
+      page: 'p. 15',
       badge: 'High Yield',
-      text: 'At the "India AI Impact Summit 2026" (Bharat Mandapam, New Delhi; attended by PM Modi, Pres. Macron & UN SG Guterres; New Delhi Declaration backed by 92 countries/orgs), PM Modi unveiled India\'s "MANAV Vision" for ethical AI. What does MANAV stand for?',
+      text: 'What is the outlay and target of the Modified UDAN Scheme (launched 4 July 2026 in Jodhpur), and what is the Indian Navy\'s "Operation Urja Suraksha"?',
       options: [
-        'Moral and Ethical Systems, Accountable Governance, National Sovereignty, Accessible and Inclusive, Valid and Legitimate',
-        'Machine Automation, National Algorithms, Verified Data, Autonomous Systems, Value Creation',
-        'Modern AI, Accessible Networks, Agile Governance, Verified Ethics, Virtual Economy',
-        'Multilingual AI, Accountable Tech, National Security, Algorithmic Fairness, Value-Based Innovation'
+        '₹28,840 crore (100 airports + 200 heliports); Naval escort of Indian oil tankers in the Strait of Hormuz',
+        '₹15,000 crore (50 airports); Coastal patrolling in Bay of Bengal',
+        '₹28,840 crore (100 airports + 200 heliports); Anti-piracy mission off Somalia',
+        '₹40,000 crore (150 airports); Naval escort in Red Sea'
       ],
       answer: 0,
-      explanation: 'MANAV = Moral & Ethical Systems, Accountable Governance, National Sovereignty, Accessible & Inclusive, Valid & Legitimate. The summit rested on 3 Sutras (People, Planet, Progress), 7 Chakras, and theme "Sarvajana Hitaya, Sarvajana Sukhaya".',
-      hook: 'India AI Impact Summit 2026: 3 Sutras (People-Planet-Progress), 92-nation New Delhi Declaration, MANAV = Moral, Accountable, National Sovereignty, Accessible, Valid.'
+      explanation: 'Modified UDAN (₹28,840 cr, Jodhpur) targets 100 airports + 200 heliports; Operation Urja Suraksha escorts Indian energy vessels in the Strait of Hormuz. Also on p. 15: PRARAMBH 2026 (Income Tax Act 2025 effective 1 Apr 2026); IVFRT extended to 31 Mar 2031; FAO 2026 = Intl Year of Woman Farmer (Krishi Sakhi); RISA tribal brand (Tripura).',
+      hook: 'Modified UDAN = ₹28,840 cr (Jodhpur, 100 airports + 200 heliports); Op Urja Suraksha = Hormuz escort; FAO 2026 = Woman Farmer; RISA = Tripura.'
     },
     {
       id: 'c1b_q20',
-      cat: 'global_culture',
-      catLabel: 'Global Ties, UNESCO & Culture',
-      page: 'p. 20',
-      badge: null,
-      text: 'Match the remaining Oct–Dec 2025 summits & portals on p. 20:\n1. UNFCCC COP-30 (10–21 Nov 2025, Belém, Brazil; Bhupender Yadav) — Belém Political Package agreeing to triple climate finance for developing countries\n2. Watershed Mahotsav 2025 (11 Nov 2025, Guntur, AP; WDC-PMKSY 2.0) & 7th IPRD-2025 (28–30 Oct 2025, New Delhi, Indian Navy + NMF)\n3. Cohort Connect 2025 (CSIR-IMMT, Bhubaneswar) & 1st Global Energy Leaders Summit GELS 2025 (5–7 Dec 2025, Puri, Odisha)\n4. 2nd WHO Global Summit on Traditional Medicine (17–19 Dec 2025, Bharat Mandapam, AYUSH+WHO) & UMMEED Central Portal (Minority Affairs — Unified Waqf Management, Empowerment, Efficiency & Development)\n5. 11th IISF 2025 (6–9 Dec 2025, Panchkula, Haryana — "Vigyan se Samriddhi: Atmanirbhar Bharat ke Liye") & EARTH Summit 2025 (5 Dec 2025, Gandhinagar — NABARD+IAMAI "Sahakar Sarathi")\nHow many of these 5 groups are accurately matched?',
-      options: ['Only three', 'Only four', 'All five', 'Only two'],
-      answer: 2,
-      explanation: 'All five groups are exact Edu Teria p. 20 facts. Watch UMMEED\'s full form (Waqf real-time geo-tagging portal) and 11th IISF venue (Panchkula, Haryana).',
-      hook: 'COP-30 = Belém (3x finance); Watershed = Guntur; Cohort Connect = Bhubaneswar; GELS = Puri; UMMEED = Waqf portal; 11th IISF = Panchkula; EARTH = Gandhinagar.'
+      cat: 'governance',
+      catLabel: 'Governance, Law & Schemes',
+      page: 'p. 16',
+      badge: 'High Yield',
+      text: 'From which city did PM Modi launch India\'s Nationwide HPV Vaccination drive (28 Feb 2026, single-dose Gardasil-4 for 14-yr girls), and where was Micron\'s ₹22,516 crore ATMP semiconductor plant inaugurated?',
+      options: [
+        'Ajmer (Rajasthan); Sanand (Gujarat)',
+        'Jaipur (Rajasthan); Dholera (Gujarat)',
+        'Ajmer (Rajasthan); Morigaon (Assam)',
+        'Varanasi (UP); Sanand (Gujarat)'
+      ],
+      answer: 0,
+      explanation: 'Nationwide HPV Vaccination (single-dose Gardasil-4 for 14-yr girls) launched from Ajmer (28 Feb 2026), and Micron\'s ₹22,516 cr ATMP facility is at Sanand (Gujarat)!',
+      hook: 'HPV Vaccination (Gardasil-4, 14-yr girls) = Ajmer (28 Feb 2026); Micron ATMP = Sanand (₹22,516 cr).'
     },
     {
       id: 'c1b_q21',
-      cat: 'infra_econ',
-      catLabel: 'Economy, Infra & Indices',
-      page: 'p. 21',
-      badge: 'BPSC Trap',
-      text: 'Consider the following two 2025–26 indices on p. 21:\n1. In the Network Readiness Index (NRI) 2025 (Portulans Institute, Washington D.C.), India jumped 4 spots to 45th rank with its score improving from 53.63 (2024) to 54.43.\n2. In NITI Aayog\'s Fiscal Health Index (FHI) 2026 (2nd edition, 18 major states across 5 pillars), Odisha ranked 1st (73.1), Goa 2nd (54.7), and Jharkhand 3rd (50.5).\nWhich of the above statements is/are correct?',
-      options: ['1 only', '2 only', 'Both 1 and 2', 'Neither 1 nor 2'],
-      answer: 2,
-      explanation: 'Both statements are exact Edu Teria p. 21 data. FHI evaluates states on 5 pillars: Revenue Mobilisation, Expenditure Quality, Fiscal Sustainability, Debt Index, and Fiscal Prudence.',
-      hook: 'NRI 2025 = India 45th (score 54.43, +4 spots); FHI 2026 (NITI Aayog) = #1 Odisha (73.1), #2 Goa (54.7), #3 Jharkhand (50.5).'
+      cat: 'global_culture',
+      catLabel: 'Global Summits & Culture',
+      page: 'p. 16',
+      badge: 'High Yield',
+      text: 'Who was the Chief Guest at the 11th Raisina Dialogue (2026), and on what date did India and the European Union sign their landmark FTA ("Mother of All Deals", 25% of global GDP)?',
+      options: [
+        'Finland President Dr. Alexander Stubb; 27 January 2026',
+        'France President Emmanuel Macron; 15 February 2026',
+        'Finland President Dr. Alexander Stubb; 1 March 2026',
+        'Italy PM Giorgia Meloni; 27 January 2026'
+      ],
+      answer: 0,
+      explanation: 'Finland President Dr. Alexander Stubb was Chief Guest at the 11th Raisina Dialogue, and the India–EU FTA was signed on 27 January 2026! Also on p. 16: Gujarat "ASHA Van" (screens 10 cancers); Kavach 4.0 (Vadodara–Ahmedabad); IITM Pune 3D-printed AWS.',
+      hook: '11th Raisina Chief Guest = Alexander Stubb (Finland); India–EU FTA = 27 Jan 2026 (25% global GDP); Gujarat ASHA Van = 10 cancers.'
     },
     {
       id: 'c1b_q22',
-      cat: 'governance',
-      catLabel: 'Governance, Law & Schemes',
-      page: 'p. 21',
-      badge: 'New 2026',
-      text: 'Which of the following January–March 2026 initiatives on p. 21 is INCORRECTLY matched?',
+      cat: 'global_culture',
+      catLabel: 'Global Summits & Culture',
+      page: 'p. 17',
+      badge: 'High Yield',
+      text: 'Which US-led critical minerals & semiconductor initiative did India join on 20 February 2026, and how many classical languages are featured in Rashtrapati Bhavan\'s "Granth Kutir"?',
       options: [
-        'UIDAI Mascot "Udai" (launched 8 Jan 2026) — Designed by Arun Gokul to simplify Aadhaar services',
-        'Bharat-VISTAAR (Feb 2026, Shivraj Singh Chouhan) — Multilingual AI DPI for farmers giving weather, mandi rates & 10 major schemes via voice/chat',
-        'SHE-Mart (MoRD, Budget 2026–27) — Extension of DAY-NRLM Lakhpati Didi proposing 700 SHE-Marts and 1,000 District Fulfilment Centres',
-        '9th IONS Chiefs Conclave (20 Feb 2026, Kochi) — India handed over the 2026–28 IONS Chairmanship to Australia'
+        '"Pax Silica" (20 Feb 2026); 11 classical languages',
+        '"Minerals Security Partnership"; 6 classical languages',
+        '"Pax Silica"; 8 classical languages',
+        '"Chip 4 Alliance"; 11 classical languages'
       ],
-      answer: 3,
-      explanation: 'The 9th Indian Ocean Naval Symposium (IONS) Chiefs Conclave was held on 20 Feb 2026 in Visakhapatnam (not Kochi), where India ASSUMED the 2026–2028 IONS Chairmanship from the Royal Thai Navy.',
-      hook: 'UIDAI Mascot = Udai (Arun Gokul); Bharat-VISTAAR = AI DPI for farmers; SHE-Mart = 700 marts + 1,000 DFCs; 9th IONS = Visakhapatnam (India Chair 2026–28 from Thailand).'
+      answer: 0,
+      explanation: 'India joined US-led "Pax Silica" on 20 Feb 2026, and Rashtrapati Bhavan\'s "Granth Kutir" preserves manuscripts across India\'s 11 classical languages! Also on p. 17: SWaDeS seawater desalination (DRDO Jodhpur); Wings India 2026 (Hyderabad).',
+      hook: 'Pax Silica = 20 Feb 2026; Granth Kutir = 11 classical languages; SWaDeS = DRDO Jodhpur; Wings India 2026 = Hyderabad.'
     },
     {
       id: 'c1b_q23',
       cat: 'global_culture',
-      catLabel: 'Global Ties, UNESCO & Culture',
-      page: 'p. 21',
-      badge: null,
-      text: 'Match the remaining 2026 fairs, dialogues, and programmes on p. 21:\n1. 53rd New Delhi World Book Fair (10–18 Jan 2026, Bharat Mandapam) — Guest Country: Qatar, Focus Country: Spain; theme "Indian Military History: Valour and Wisdom @75"\n2. PM Vishwakarma Haat 2026 (18–31 Jan, Dilli Haat INA), Viksit Bharat Young Leaders Dialogue (9–12 Jan, Bharat Mandapam), & Bharat Janjati Utsav 2026 (18 Mar–5 Apr, Sunder Nursery)\n3. 1st Bharat Vidyut Shikhar Sammelan 2026 (19–22 Mar, Yashobhoomi), Anvesha 2026 (26–28 Feb, NIFTEM-Kundli, Sonipat, Haryana), & Bharat Tex 2026 (14–17 Jul, Bharat Mandapam)\n4. Adopt a Heritage 2.0 (ASI + Culture Min CSR) & YUVIKA (ISRO Yuva Vigyani Karyakram for school students)\nHow many of these 4 groups are accurately matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four groups are exact Edu Teria p. 21 facts. Remember Qatar (Guest) and Spain (Focus) at the 53rd New Delhi World Book Fair and NIFTEM-Kundli (Sonipat) for Anvesha 2026.',
-      hook: '53rd NDWBF = Qatar (Guest), Spain (Focus), "Military History @75"; Anvesha = NIFTEM-Kundli (Sonipat); Bharat Vidyut = Yashobhoomi; Bharat Tex = Bharat Mandapam.'
+      catLabel: 'Global Summits & Culture',
+      page: 'p. 17',
+      badge: 'BPSC Trap',
+      text: 'Who originally discovered the sacred Piprahwa Buddha Relics in Siddharthnagar (UP) in 1898 — recently repatriated to India from a Hong Kong auction — and what milestone did Somnath Swabhiman Parv mark?',
+      options: [
+        'William Claxton Peppé (1898); 1,000 years since the January 1026 attack on Somnath Temple',
+        'Alexander Cunningham (1861); 75 years since Somnath reconstruction (1951)',
+        'William Claxton Peppé (1898); 500 years of Somnath Temple',
+        'John Marshall (1905); 1,000 years since January 1026'
+      ],
+      answer: 0,
+      explanation: 'William Claxton Peppé discovered the Piprahwa Relics in 1898 (Siddharthnagar, UP), now repatriated from Hong Kong. Somnath Swabhiman Parv marked 1,000 years since Jan 1026.',
+      hook: 'Piprahwa Relics = William Claxton Peppé (1898, Siddharthnagar UP, back from HK); Somnath Swabhiman Parv = 1,000 yrs (1026–2026).'
     },
     {
       id: 'c1b_q24',
+      cat: 'sci_ai_def',
+      catLabel: 'Sci-Tech, AI & Defence',
+      page: 'p. 18',
+      badge: null,
+      text: 'Which agency launched the "BHARATI" initiative ($50B agri-food export target by 2030), what was "Adi Sanskriti" renamed to, and which ship became the Warship Design Bureau\'s 100th warship?',
+      options: [
+        'APEDA (BHARATI); "TribeX / TribalEX"; INS Udaygiri (built by MDL)',
+        'NABARD (BHARATI); "Van Dhan"; INS Himgiri (GRSE)',
+        'APEDA (BHARATI); "TribeX / TribalEX"; INS Nilgiri',
+        'FSSAI (BHARATI); "TribeX"; INS Udaygiri'
+      ],
+      answer: 0,
+      explanation: 'APEDA launched BHARATI ($50B export by 2030); Adi Sanskriti was renamed TribeX/TribalEX; INS Udaygiri (MDL) is WDB\'s 100th warship (commissioned alongside GRSE\'s INS Himgiri). Also on p. 18: World Food India 2025 Partners = New Zealand & Saudi Arabia; DPM 2025 (effective 1 Nov 2025, ₹1L cr); dhaRti BioNEST = IIT Dharwad.',
+      hook: 'APEDA BHARATI = $50B by 2030; Adi Sanskriti → TribeX; INS Udaygiri = 100th WDB ship; World Food India = NZ & Saudi Arabia.'
+    },
+    {
+      id: 'c1b_q25',
+      cat: 'governance',
+      catLabel: 'Governance, Law & Schemes',
+      page: 'p. 19',
+      badge: 'High Yield',
+      text: 'Which colonial-era laws were replaced by the Indian Ports Act 2025 (creating MSDC & DRC) and the Seeds Bill 2025 (introducing SATHI seed traceability portal)?',
+      options: [
+        'Indian Ports Act 1908 and Seeds Act 1966',
+        'Indian Ports Act 1923 and Seeds Act 1972',
+        'Major Port Trusts Act 1963 and Seeds Act 1966',
+        'Indian Ports Act 1908 and Essential Commodities Act 1955'
+      ],
+      answer: 0,
+      explanation: 'Indian Ports Act 2025 replaces the 1908 Act (establishing Maritime State Development Council & Dispute Resolution Committee); Seeds Bill 2025 replaces the 1966 Act (SATHI portal). Also on p. 19: LEAPS 2025 (DPIIT logistics); Co-Op Kumbh 2025 (NAFCUB).',
+      hook: 'Indian Ports Act 2025 replaces 1908 Act; Seeds Bill 2025 replaces 1966 Act (SATHI); LEAPS = DPIIT.'
+    },
+    {
+      id: 'c1b_q26',
+      cat: 'governance',
+      catLabel: 'Governance, Law & Schemes',
+      page: 'p. 20',
+      badge: 'Bihar Special',
+      text: 'Who chaired the 16th Finance Commission (submitted report on 17 Nov 2025), and which FOUR states were Partner States at the 44th India International Trade Fair (IITF 2025)?',
+      options: [
+        'Dr. Arvind Panagariya (Sec: Ritvik Pandey); Bihar, Maharashtra, Rajasthan & Uttar Pradesh',
+        'N.K. Singh; Bihar, Jharkhand, Odisha & UP',
+        'Dr. Arvind Panagariya; Bihar, Gujarat, Rajasthan & MP',
+        'Dr. Manoj Panda; Bihar, Maharashtra, Rajasthan & Uttar Pradesh'
+      ],
+      answer: 0,
+      explanation: '16th FC Chair = Dr. Arvind Panagariya (Members: Annie George Mathew, Manoj Panda, T. Rabi Sankar, Soumya Kanti Ghosh; Sec: Ritvik Pandey). 44th IITF 2025 Partner States = BIHAR, Maharashtra, Rajasthan & UP!',
+      hook: '16th FC = Arvind Panagariya (report 17 Nov 2025); 44th IITF Partner States = BIHAR, MH, RJ, UP.'
+    },
+    {
+      id: 'c1b_q27',
+      cat: 'env_agri',
+      catLabel: 'Environment, Energy & Agri',
+      page: 'p. 20',
+      badge: null,
+      text: 'Where were UNFCCC COP-30 (Nov 2025), the 11th India International Science Festival (IISF 2025), and the 1st Global Energy Leaders Summit (GELS 2025) held?',
+      options: [
+        'COP-30: Belém (Brazil); 11th IISF: Panchkula (Haryana); 1st GELS: Puri (Odisha)',
+        'COP-30: Baku (Azerbaijan); 11th IISF: Guwahati; 1st GELS: Gandhinagar',
+        'COP-30: Belém (Brazil); 11th IISF: Faridabad; 1st GELS: Bhubaneswar',
+        'COP-30: Rio de Janeiro; 11th IISF: Panchkula; 1st GELS: Puri'
+      ],
+      answer: 0,
+      explanation: 'COP-30 = Belém (Brazil, triple climate finance); 11th IISF = Panchkula (Haryana); 1st GELS = Puri (Odisha). Also on p. 20: UMMEED Portal (Waqf property geo-tagging); Cohort Connect 2025 (Bhubaneswar); EARTH Summit 2025 (Gandhinagar).',
+      hook: 'COP-30 = Belém; 11th IISF = Panchkula; 1st GELS = Puri; UMMEED = Waqf portal; EARTH Summit = Gandhinagar.'
+    },
+    {
+      id: 'c1b_q28',
+      cat: 'governance',
+      catLabel: 'Governance, Law & Schemes',
+      page: 'p. 21',
+      badge: 'High Yield',
+      text: 'What is the name of UIDAI\'s new official Aadhaar mascot (designed by Arun Gokul), and what are "Bharat-VISTAAR" and "SHE-Mart" (DAY-NRLM) launched on p. 21?',
+      options: [
+        '"Udai"; Bharat-VISTAAR = AI-based DPI for farmers | SHE-Mart = 700 women-run retail marts & 1,000 DFCs',
+        '"Aadhaar Mitra"; Bharat-VISTAAR = rural telecom | SHE-Mart = e-commerce portal',
+        '"Udai"; Bharat-VISTAAR = satellite mapping | SHE-Mart = 500 SHG banks',
+        '"Sankhyiki"; Bharat-VISTAAR = AI DPI for farmers | SHE-Mart = 700 women marts'
+      ],
+      answer: 0,
+      explanation: 'UIDAI\'s official mascot is "Udai" (designed by Arun Gokul). Bharat-VISTAAR is an AI-based DPI for farmers, and SHE-Mart establishes 700 marts + 1,000 District Facilitation Centres under DAY-NRLM.',
+      hook: 'UIDAI Mascot = Udai (Arun Gokul); Bharat-VISTAAR = Farmer AI DPI; SHE-Mart = 700 marts (DAY-NRLM).'
+    },
+    {
+      id: 'c1b_q29',
+      cat: 'global_culture',
+      catLabel: 'Global Summits & Culture',
+      page: 'p. 21',
+      badge: null,
+      text: 'At the 9th Indian Ocean Naval Symposium (IONS) in Visakhapatnam, India assumed Chairmanship (2026–28) from which country, and who were Guest of Honour & Focus Country at the 53rd New Delhi World Book Fair?',
+      options: [
+        'Thailand (IONS Chair 2026–28); 53rd NDWBF: Qatar (Guest of Honour) & Spain (Focus Country)',
+        'France (IONS Chair); 53rd NDWBF: France (Guest) & Russia (Focus)',
+        'Thailand (IONS Chair); 53rd NDWBF: Saudi Arabia (Guest) & Germany (Focus)',
+        'Australia (IONS Chair); 53rd NDWBF: Qatar (Guest) & Spain (Focus)'
+      ],
+      answer: 0,
+      explanation: 'India took IONS Chairmanship (2026–28) from Thailand at the 9th IONS in Visakhapatnam. At the 53rd NDWBF, Qatar was Guest of Honour and Spain was Focus Country. Also on p. 21: Anvesha 2026 (NIFTEM-Kundli, Sonipat).',
+      hook: '9th IONS (Vizag) = India Chair 2026–28 (from Thailand); 53rd NDWBF = Qatar (Guest) & Spain (Focus).'
+    },
+    {
+      id: 'c1b_q30',
       cat: 'governance',
       catLabel: 'Governance, Law & Schemes',
       page: 'p. 22',
       badge: 'High Yield',
-      text: 'Consider the following 2026 regulations, infrastructure, and institutional milestones on p. 22:\n1. MeitY\'s Promotion & Regulation of Online Gaming Rules 2026 took effect on 1 May 2026, promoting e-sports while strictly banning real-money gaming (betting).\n2. Union Cabinet approved the BHAVYA Scheme (₹33,660 crore for 6 years: 2026–27 to 2031–32) to build 100 plug-and-play industrial parks.\n3. India\'s first Mega Greenfield Shipyard is being developed at Thoothukudi (Tuticorin), Tamil Nadu via a tripartite MoU between South Korea\'s HD KSOE, NSHIP-TN, and Sagarmala Finance Corp (SMFCL).\n4. UPSC completed 100 years on 1 October 2026 (established 1 Oct 1926 as Public Service Commission; constitutional body in 1950); PM Modi released a centenary coin and the booklet "100 Historic Decisions".\nWhich statements are correct?',
-      options: ['1, 2 and 3 only', '2, 3 and 4 only', '1 and 4 only', '1, 2, 3 and 4'],
-      answer: 3,
-      explanation: 'All four are exact Edu Teria p. 22 facts. UPSC\'s centenary (1 Oct 1926 – 1 Oct 2026) and BHAVYA (₹33,660 cr, 100 parks) are prime 72nd BPSC Prelims questions.',
-      hook: 'Online Gaming Rules = 1 May 2026 (no real-money); BHAVYA = ₹33,660 cr (100 parks); 1st Mega Shipyard = Thoothukudi (HD KSOE); UPSC@100 = 1 Oct 2026 ("100 Historic Decisions").'
+      text: 'What is "Samadhan Didi" (launched by DARPG + BHASHINI), and what do MeitY\'s Online Gaming Rules 2026 (effective 1 May 2026) mandate?',
+      options: [
+        'CPGRAMS AI voice chatbot for citizen grievances; Promotes e-sports & social gaming while banning real-money gaming',
+        'Women helpline chatbot; Taxes real-money gaming at 28%',
+        'CPGRAMS AI voice chatbot; Regulates only fantasy cricket',
+        'DigiLocker voice assistant; Bans all online games for under-18s'
+      ],
+      answer: 0,
+      explanation: 'Samadhan Didi is CPGRAMS\'s AI voice chatbot (DARPG + BHASHINI). MeitY Online Gaming Rules 2026 (effective 1 May 2026) promote e-sports & social games while banning real-money gaming.',
+      hook: 'Samadhan Didi = CPGRAMS AI voice bot (DARPG+BHASHINI); Online Gaming Rules 2026 (1 May 2026) = bans real-money gaming.'
     },
     {
-      id: 'c1b_q25',
-      cat: 'sci_ai_def',
-      catLabel: 'Sci-Tech, AI & Defence',
+      id: 'c1b_q31',
+      cat: 'env_agri',
+      catLabel: 'Environment, Energy & Agri',
       page: 'p. 22',
       badge: null,
-      text: 'Match the following p. 22 tech, defence, and education initiatives:\n1. INSPIRE Scheme (DST) — Innovation in Science Pursuit for Inspired Research\n2. Innovate2Educate Challenge (Create in India Challenge Season 1, I&B Min + IDGS) — Handheld learning devices competition\n3. "Samadhan Didi" — AI-based voice chatbot for CPGRAMS developed by DARPG with BHASHINI\n4. North Tech Symposium 2026 (4–6 May 2026, Prayagraj, UP) — Theme: "Raksha Triveni Sangam"\nHow many pairs are correctly matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four are exact Edu Teria p. 22 facts. Note "Samadhan Didi" is for CPGRAMS public grievance filing (DARPG + BHASHINI).',
-      hook: 'INSPIRE = DST; Innovate2Educate = I&B+IDGS; Samadhan Didi = CPGRAMS (DARPG+BHASHINI); North Tech = Prayagraj ("Raksha Triveni Sangam").'
+      text: 'Which state\'s golden Muga silk is being promoted globally as a luxury brand under the "Senehjor Mission", and where were Phase 1 & Phase 2 of "Khet Bachao Abhiyan" launched?',
+      options: [
+        'Assam (Senehjor Mission); Phase 1: Raisen (MP) & Phase 2: Karnal (Haryana)',
+        'Karnataka (Senehjor Mission); Phase 1: Vidisha (MP) & Phase 2: Ludhiana (Punjab)',
+        'Assam (Senehjor Mission); Phase 1: Indore (MP) & Phase 2: Hisar (Haryana)',
+        'Manipur (Senehjor Mission); Phase 1: Raisen (MP) & Phase 2: Karnal (Haryana)'
+      ],
+      answer: 0,
+      explanation: 'Senehjor Mission promotes Assam\'s Muga silk globally; Khet Bachao Abhiyan launched Phase 1 in Raisen (MP) and Phase 2 in Karnal (Haryana).',
+      hook: 'Senehjor Mission = Assam Muga silk; Khet Bachao = Raisen (MP) + Karnal (HR).'
     },
     {
-      id: 'c1b_q26',
+      id: 'c1b_q32',
       cat: 'global_culture',
-      catLabel: 'Global Ties, UNESCO & Culture',
+      catLabel: 'Global Summits & Culture',
       page: 'p. 22',
-      badge: 'BPSC Trap',
-      text: 'Which of the following remaining p. 22 initiatives (3rd India–Nordic Summit, Senehjor Mission, Vishwa Sutra, Bharat Buildcon, Khet Bachao Abhiyan) is INCORRECTLY stated?',
+      badge: null,
+      text: 'Where were the 3rd India–Nordic Summit 2026 and the North Tech Symposium 2026 held?',
       options: [
-        'The 3rd India–Nordic Summit was held on 19 May 2026 in Oslo, Norway (India + Norway, Sweden, Finland, Denmark, Iceland).',
-        'Senehjor Mission (launched 2 Jun 2026 by Jyotiraditya Scindia & Assam CM) aims to position Assam\'s Muga silk as a global luxury brand.',
-        '"Vishwa Sutra – India\'s Weave for the World" (Ministry of Textiles) debuted a designer collection at the 61st Femina Miss India in Bhubaneswar; Bharat Buildcon 2026 (18–21 Jun, Yashobhoomi) had theme "One Nation, One Expo".',
-        'Khet Bachao Abhiyan (Shivraj Singh Chouhan) held Phase 1 in Patna (Bihar) and Phase 2 in Ludhiana (Punjab).'
+        'Oslo (Norway) and Prayagraj (Uttar Pradesh)',
+        'Copenhagen (Denmark) and Udhampur (J&K)',
+        'Stockholm (Sweden) and Prayagraj (UP)',
+        'Oslo (Norway) and Lucknow (UP)'
       ],
-      answer: 3,
-      explanation: 'Khet Bachao Abhiyan (soil health & natural/organic farming) held Phase 1 in Ramasia village, Raisen district (Madhya Pradesh) from 1–30 June 2026, and Phase 2 in Karnal (Haryana) from 22 Oct–30 Nov 2026.',
-      hook: '3rd India–Nordic = Oslo; Senehjor = Assam Muga silk; Vishwa Sutra = Textiles (Bhubaneswar); Bharat Buildcon = Yashobhoomi; Khet Bachao = Phase 1 Raisen (MP), Phase 2 Karnal (HR).'
+      answer: 0,
+      explanation: '3rd India–Nordic Summit 2026 was held in Oslo (Norway) and North Tech Symposium 2026 was held in Prayagraj (UP).',
+      hook: '3rd India–Nordic Summit = Oslo (Norway); North Tech Symposium 2026 = Prayagraj.'
     }
   ]
 });

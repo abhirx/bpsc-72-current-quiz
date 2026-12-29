@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bpsc72-quiz-hub-v16';
+const CACHE_NAME = 'bpsc72-quiz-hub-v17';
 const ASSETS = [
   './',
   './index.html',
