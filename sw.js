@@ -1,8 +1,12 @@
-const CACHE_NAME = 'bpsc72-quiz-hub-v5';
+const CACHE_NAME = 'bpsc72-quiz-hub-v6';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
+  './data/ch02_04_places_names_festivals.js',
+  './data/ch05_08_appointments_women.js',
+  './data/ch09_12_leaders_obits_visits.js',
+  './data/ch13_15_mous_gi_cyclones.js',
   './data/ch16_volcanoes.js',
   './data/ch17_nfhs6.js',
   './data/ch18_union_budget.js',
