@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bpsc72-quiz-hub-v11';
+const CACHE_NAME = 'bpsc72-quiz-hub-v12';
 const ASSETS = [
   './',
   './index.html',
@@ -28,7 +28,8 @@ const ASSETS = [
   './data/ch42_43_portals_apps.js',
   './data/ch44_45_initiatives_campaigns.js',
   './data/ch46_books_authors.js',
-  './data/ch47_48_scitech_space.js'
+  './data/ch47_48_scitech_space.js',
+  './data/ch51_economic_events.js'
 ];
 
 self.addEventListener('install', (e) => {
