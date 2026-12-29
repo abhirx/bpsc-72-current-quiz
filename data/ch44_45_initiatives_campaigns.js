@@ -3,8 +3,8 @@ window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
 window.BPSC_CHAPTERS.push({
   id: 'ch44_45_initiatives_campaigns',
   chapterNumber: 44,
-  title: 'Major Initiatives & Campaigns (2025–26)',
-  subtitle: 'Ch. 44–45: River Sanjeevani (Bihar), Wayanad 1st E-Waste Free, All Initiatives & Campaigns',
+  title: 'Major Initiatives & Campaigns (2025–26 · Standalone)',
+  subtitle: '20 crisp standalone BPSC MCQs covering Ch. 44–45: River Sanjeevani (Bihar), Wayanad 1st E-Waste Free, All Initiatives & Campaigns (pp. 112–114)',
   source: 'Edu Teria डेढ़ वार्षिकी 2026 · pp. 112–114',
   categories: [
     { id: 'initiatives_1', label: 'Initiatives (p. 112)' },
@@ -13,98 +13,124 @@ window.BPSC_CHAPTERS.push({
   ],
   questions: [
     {
-      id: 'ch44_q1', cat: 'initiatives_1', catLabel: 'Initiatives (p. 112)', page: 'p. 112', badge: 'BPSC Trap',
-      text: 'MUST-KNOW FOR BIHAR! Who jointly launched the "River Sanjeevani Initiative" (रिवर संजीवनी पहल), and what is its objective?',
+      id: 'ch44_q1', cat: 'initiatives_1', catLabel: 'Initiatives (p. 112)', page: 'p. 112', badge: 'Bihar Special',
+      text: 'Who jointly launched the "River Sanjeevani Initiative" (रिवर संजीवनी पहल), and what is its dual objective?',
       options: [
-        'Bihar Government & Ministry of Road Transport & Highways (MoRTH) — increase river water-holding capacity, cut flood risk, and use dredged silt for road & highway construction',
+        'Bihar Government & MoRTH — desilt rivers to reduce flood risk and use dredged silt for road & highway construction',
         'Bihar Government & Jal Shakti Ministry — Ganga dolphin census',
         'UP Government & MoRTH — Yamuna cleaning',
         'NITI Aayog & Bihar — river interlinking'
       ],
       answer: 0,
-      explanation: 'HUGE BIHAR FACT: River Sanjeevani Initiative (Bihar Govt + MoRTH) desilts rivers to boost water-holding capacity & reduce floods, using the dredged silt for highway construction!',
+      explanation: 'River Sanjeevani (Bihar Govt + MoRTH) desilts rivers to increase water-holding capacity & cut floods, using dredged silt for highway construction!',
       hook: 'River Sanjeevani = Bihar Govt + MoRTH → desilt rivers + use silt for highways!'
     },
     {
-      id: 'ch44_q2', cat: 'initiatives_1', catLabel: 'Initiatives (p. 112)', page: 'p. 112', badge: 'Core Fact',
-      text: 'Under the Agriculture Ministry\'s "Pragati Initiative" (p. 112 — training 20,000 rural youth as agri-entrepreneurs to benefit 20 lakh small farmers), is BIHAR one of the 8 participating states?',
+      id: 'ch44_q2', cat: 'initiatives_1', catLabel: 'Initiatives (p. 112)', page: 'p. 112', badge: 'Bihar Special',
+      text: 'Under the Agriculture Ministry\'s "Pragati Initiative" (training 20,000 rural youth for 20 lakh small farmers), is BIHAR one of the 8 participating states?',
       options: [
-        'Yes — the 8 states are MP, UP, Bihar, Maharashtra, Rajasthan, West Bengal, Assam, and Jharkhand',
+        'Yes — MP, UP, Bihar, Maharashtra, Rajasthan, West Bengal, Assam, and Jharkhand',
         'No — only southern states are included',
         'Yes — only Bihar and UP are included',
-        'No — it is limited to Northeast states'
+        'No — limited to Northeast states'
       ],
       answer: 0,
-      explanation: 'Pragati Initiative (Ministry of Agriculture) covers 8 states including Bihar: MP, UP, Bihar, Maharashtra, Rajasthan, WB, Assam, and Jharkhand.',
+      explanation: 'Pragati Initiative covers 8 states including Bihar & Jharkhand: MP, UP, Bihar, MH, RJ, WB, Assam, and Jharkhand.',
       hook: 'Pragati (Agri) = 20k youth / 20L farmers across 8 states (incl. Bihar & Jharkhand).'
     },
     {
-      id: 'ch44_q3', cat: 'initiatives_1', catLabel: 'Initiatives (p. 112)', page: 'p. 112', badge: 'Core Fact',
-      text: 'Match these joint / institutional initiatives on p. 112:\n• Para-Elan (inclusive education via para-sports & French language)\n• We Rise (making women-led MSMEs export-ready)\n• Water Forward (safe water to 1 billion people by 2030)\n• Him-Connect (linking Himalayan tech/research with startups & investors)',
+      id: 'ch44_q3', cat: 'initiatives_1', catLabel: 'Initiatives (p. 112)', page: 'p. 112', badge: 'High Yield',
+      text: 'Who launched "Para-Elan" (para-sports + French language), "We Rise" (women-led MSME exports), "Water Forward" (safe water for 1B by 2030), and "Him-Connect"?',
       options: [
-        'Para-Elan: India & France | We Rise: NITI Aayog WEP & DP World | Water Forward: World Bank | Him-Connect: MoEFCC',
-        'Para-Elan: India & Japan | We Rise: SIDBI | Water Forward: UNICEF | Him-Connect: ISRO',
-        'Para-Elan: India & UK | We Rise: NITI Aayog & Amazon | Water Forward: ADB | Him-Connect: DST',
-        'Para-Elan: India & France | We Rise: MoMSME | Water Forward: World Bank | Him-Connect: Jal Shakti'
+        'India & France (Para-Elan), NITI Aayog WEP & DP World (We Rise), World Bank (Water Forward), and MoEFCC (Him-Connect)',
+        'India & Japan, SIDBI, UNICEF, and ISRO',
+        'India & UK, NITI & Amazon, ADB, and DST',
+        'India & France, MoMSME, World Bank, and Jal Shakti'
       ],
       answer: 0,
-      explanation: 'All four exact p. 112 initiatives verified! Also on p. 112: Arogya Van (NHAI — medicinal trees along highways), Vishwa Sutra (Textiles Ministry — global handloom design), eSARAS (Rural Dev — SHG products market), PARAKH Benchmark (NCERT — uniform school board assessment), RISA–Timeless Tribal (Tribal Affairs — tribal textiles), Jalaj (Jal Shakti — Ganga conservation + livelihoods).',
-      hook: 'Para-Elan (India–France) · We Rise (NITI + DP World) · Water Forward (World Bank, 1B by 2030) · Him-Connect (MoEFCC).'
+      explanation: 'Exact p. 112 launches: Para-Elan (India–France), We Rise (NITI WEP + DP World), Water Forward (World Bank, 1B by 2030), Him-Connect (MoEFCC).',
+      hook: 'Para-Elan (India–France) · We Rise (NITI + DP World) · Water Forward (World Bank, 1B) · Him-Connect (MoEFCC).'
     },
     {
       id: 'ch44_q4', cat: 'initiatives_1', catLabel: 'Initiatives (p. 112)', page: 'p. 112', badge: 'Numerical',
-      text: 'Match these quantitative Central initiatives on p. 112:\n• Lakhpati Didi Initiative (Rural Development)\n• e-SafeHER Initiative (MeitY)\n• Yuva AI for All (MeitY)\n• Daanveer Initiative (Panchayati Raj)',
+      text: 'What are the exact numerical targets of "Lakhpati Didi", "e-SafeHER" (MeitY), "Yuva AI for All" (MeitY), and "Daanveer" (Panchayati Raj) on p. 112?',
       options: [
-        'Lakhpati Didi: Target 6 crore women by 2029 | e-SafeHER: Train 10 lakh Cyber Sakhis | Yuva AI for All: Free basic AI skills for 1 crore citizens | Daanveer: Donate computers to Gram Panchayats via "Meri Panchayat" app',
-        'Lakhpati Didi: 3 cr by 2027 | e-SafeHER: 1 lakh Cyber Sakhis | Yuva AI: 50 lakh citizens | Daanveer: Cash donations',
-        'Lakhpati Didi: 5 cr by 2030 | e-SafeHER: 5 lakh | Yuva AI: 2 cr | Daanveer: Land donation',
+        'Lakhpati Didi: 6 cr women by 2029 | e-SafeHER: 10 lakh Cyber Sakhis | Yuva AI: 1 cr citizens | Daanveer: Donate computers via "Meri Panchayat" app',
+        'Lakhpati Didi: 3 cr by 2027 | e-SafeHER: 1 lakh | Yuva AI: 50 lakh | Daanveer: Cash',
+        'Lakhpati Didi: 5 cr by 2030 | e-SafeHER: 5 lakh | Yuva AI: 2 cr | Daanveer: Land',
         'Lakhpati Didi: 6 cr by 2029 | e-SafeHER: 10 lakh | Yuva AI: 10 lakh | Daanveer: Solar panels'
       ],
       answer: 0,
-      explanation: 'All four exact p. 112 targets! Watch the updated Lakhpati Didi target: 6 crore women by 2029!',
-      hook: 'p. 112 Targets: Lakhpati Didi = 6 cr by 2029 · e-SafeHER = 10L Cyber Sakhis · Yuva AI = 1 cr citizens · Daanveer = Computers via Meri Panchayat.'
+      explanation: 'Watch the updated Lakhpati Didi target: 6 crore women by 2029! e-SafeHER = 10L Cyber Sakhis; Yuva AI = 1 cr citizens; Daanveer = computer donations via Meri Panchayat.',
+      hook: 'Lakhpati Didi = 6 cr by 2029 · e-SafeHER = 10L Cyber Sakhis · Yuva AI = 1 cr · Daanveer = Computers via Meri Panchayat.'
     },
     {
-      id: 'ch44_q5', cat: 'initiatives_1', catLabel: 'Initiatives (p. 112)', page: 'p. 112', badge: 'BPSC Trap',
-      text: 'Match these STATE initiatives from p. 112:\n• Green to Gold (legalising & regulating industrial hemp) & Padhai with AI\n• Project Hanuman (reducing human–wildlife conflict & rescuing injured animals)\n• GO-EAST (attracting industrial investment to East/NE India)\n• Digital Square (Class 1–7 digital literacy) & AI-based Good Governance',
+      id: 'ch44_q5', cat: 'initiatives_1', catLabel: 'Initiatives (p. 112)', page: 'p. 112', badge: null,
+      text: 'Which Ministries/agencies launched "Arogya Van" (medicinal highway trees), "Vishwa Sutra" (handloom), "PARAKH Benchmark", and "Jalaj" (Ganga conservation + livelihoods)?',
       options: [
-        'Green to Gold & Padhai with AI: Himachal Pradesh | Project Hanuman: Andhra Pradesh | GO-EAST: Odisha | Digital Square & AI Governance: Kerala',
-        'Green to Gold: Uttarakhand | Project Hanuman: Karnataka | GO-EAST: Assam | Digital Square: Tamil Nadu',
-        'Green to Gold: HP | Project Hanuman: MP | GO-EAST: Bihar | Digital Square: Kerala',
-        'Green to Gold: Punjab | Project Hanuman: AP | GO-EAST: Odisha | Digital Square: Delhi'
+        'NHAI (Arogya Van), Textiles Ministry (Vishwa Sutra), NCERT (PARAKH), and Jal Shakti Ministry (Jalaj)',
+        'MoEFCC, Commerce, CBSE, and NITI Aayog',
+        'NHAI, Tribal Affairs, UGC, and Jal Shakti',
+        'MoRTH, Textiles, NCERT, and MoEFCC'
       ],
       answer: 0,
-      explanation: 'All four exact p. 112 state initiatives! Also on p. 112: One-Click Pension Transfer = Uttarakhand.',
-      hook: 'p. 112 States: HP (Green to Gold hemp + Padhai with AI) · AP (Project Hanuman) · Odisha (GO-EAST) · Kerala (Digital Square) · UK (1-Click Pension).'
+      explanation: 'Arogya Van = NHAI; Vishwa Sutra = Textiles; PARAKH Benchmark = NCERT; Jalaj = Jal Shakti! Also on p. 112: eSARAS (Rural Dev — SHG products); RISA–Timeless Tribal (Tribal Affairs).',
+      hook: 'Arogya Van = NHAI · Vishwa Sutra = Textiles · PARAKH = NCERT · Jalaj = Jal Shakti · eSARAS = Rural Dev.'
     },
     {
-      id: 'ch44_q6', cat: 'initiatives_2', catLabel: 'Initiatives (p. 113)', page: 'p. 113', badge: 'Core Fact',
-      text: 'Match these STATE initiatives from p. 113:\n• Nirbhaya Nisha (safe night travel for women)\n• Ningol Van (afforestation via women "Ningol")\n• Women Wellness on Wheels (mobile breast & cervical cancer screening)\n• Nari Adalat (informal women-led justice)',
+      id: 'ch44_q6', cat: 'initiatives_1', catLabel: 'Initiatives (p. 112)', page: 'p. 112', badge: 'BPSC Trap',
+      text: 'Which states launched "Green to Gold" (legalising industrial hemp) & "Padhai with AI", "Project Hanuman" (wildlife conflict), "GO-EAST", and "Digital Square"?',
       options: [
-        'Nirbhaya Nisha: Kerala Police | Ningol Van: Manipur | Women Wellness on Wheels: Tamil Nadu | Nari Adalat: Sikkim',
-        'Nirbhaya Nisha: Delhi Police | Ningol Van: Assam | Women Wellness: Kerala | Nari Adalat: Bihar',
-        'Nirbhaya Nisha: Kerala Police | Ningol Van: Nagaland | Women Wellness: Maharashtra | Nari Adalat: Odisha',
-        'Nirbhaya Nisha: UP Police | Ningol Van: Manipur | Women Wellness: Tamil Nadu | Nari Adalat: Assam'
+        'Himachal Pradesh (Green to Gold & Padhai with AI), Andhra Pradesh (Project Hanuman), Odisha (GO-EAST), and Kerala (Digital Square)',
+        'Uttarakhand, Karnataka, Assam, and Tamil Nadu',
+        'Himachal Pradesh, MP, Bihar, and Kerala',
+        'Punjab, AP, Odisha, and Delhi'
       ],
       answer: 0,
-      explanation: 'All four verified on p. 113! Also on p. 113: Nai Disha (Delhi Police — bringing out-of-school kids back to school), Sahyog (Odisha — urban poor welfare), Hamari Parampara Hamari Virasat (Jharkhand + Panchayati Raj — tribal heritage).',
-      hook: 'p. 113 States: Nirbhaya Nisha (Kerala Police) · Ningol Van (Manipur) · Wellness on Wheels (TN) · Nari Adalat (Sikkim) · Nai Disha (Delhi Police).'
+      explanation: 'HP = Green to Gold (hemp) & Padhai with AI; AP = Project Hanuman; Odisha = GO-EAST; Kerala = Digital Square & AI Good Governance; Uttarakhand = One-Click Pension Transfer.',
+      hook: 'HP (Green to Gold hemp) · AP (Project Hanuman) · Odisha (GO-EAST) · Kerala (Digital Square) · UK (1-Click Pension).'
     },
     {
-      id: 'ch44_q7', cat: 'initiatives_2', catLabel: 'Initiatives (p. 113)', page: 'p. 113', badge: 'Core Fact',
-      text: 'Match these Central & Institutional initiatives on p. 113:\n• Wave X (I&B Ministry) & Aapki Poonji, Aapka Adhikar (Finance Ministry)\n• Apna Ghar (MoPNG) & e-Zero FIR (MHA under I4C)\n• HEALD (ILBS, New Delhi) & Tere Mere Sapne (NCW, 9 states)\n• Kitab Ek, Padhe Anek (NCERT, 65th Foundation Day, 1 Sep 2025)',
+      id: 'ch44_q7', cat: 'initiatives_2', catLabel: 'Initiatives (p. 113)', page: 'p. 113', badge: 'High Yield',
+      text: 'Which states/police forces launched "Nirbhaya Nisha" (safe night travel), "Ningol Van" (women afforestation), "Women Wellness on Wheels", and "Nari Adalat"?',
       options: [
-        'Wave X: Media/entertainment startups; Aapki Poonji: Recover unclaimed financial assets | Apna Ghar: Clean rest stops for truck drivers; e-Zero FIR: Cybercrime | HEALD: Liver disease awareness; Tere Mere Sapne: Pre-marital youth counselling | Kitab Ek: Inclusive textbooks + Bal Vatika TV & DIKSHA 2.0',
-        'Wave X: Ocean energy | Apna Ghar: Rural housing | HEALD: Heart health | Tere Mere Sapne: Startup funding',
-        'Wave X: Telecom | Apna Ghar: Urban shelters | HEALD: Mental health | Kitab Ek: Free tablets',
-        'Wave X: Media startups | Apna Ghar: Highway tolling | HEALD: Liver disease | Tere Mere Sapne: Skill loans'
+        'Kerala Police (Nirbhaya Nisha), Manipur (Ningol Van), Tamil Nadu (Wellness on Wheels), and Sikkim (Nari Adalat)',
+        'Delhi Police, Assam, Kerala, and Bihar',
+        'Kerala Police, Nagaland, Maharashtra, and Odisha',
+        'UP Police, Manipur, Tamil Nadu, and Assam'
       ],
       answer: 0,
-      explanation: 'All exact p. 113 initiatives verified! Also on p. 113 (Panchayati Raj): Adarsh Mahila-Hitaishi Gram Panchayat (1 model women-friendly GP per district) & Viksit Panchayat Karmyogi (launched on Atal Bihari Vajpayee\'s 100th birth anniversary).',
-      hook: 'p. 113 Central: Wave X (Media startups) · Aapki Poonji (unclaimed assets) · Apna Ghar (truckers, MoPNG) · e-Zero FIR (I4C) · HEALD (ILBS liver) · Tere Mere Sapne (NCW).'
+      explanation: 'Nirbhaya Nisha = Kerala Police; Ningol Van = Manipur; Women Wellness on Wheels = Tamil Nadu; Nari Adalat = Sikkim! Also on p. 113: Nai Disha (Delhi Police — out-of-school kids); Sahyog (Odisha); Hamari Parampara Hamari Virasat (Jharkhand — tribal heritage).',
+      hook: 'Nirbhaya Nisha (Kerala Police) · Ningol Van (Manipur) · Wellness on Wheels (TN) · Nari Adalat (Sikkim) · Nai Disha (Delhi Police).'
     },
     {
-      id: 'ch44_q8', cat: 'campaigns', catLabel: 'Campaigns (pp. 113–114)', page: 'p. 113', badge: 'BPSC Trap',
+      id: 'ch44_q8', cat: 'initiatives_2', catLabel: 'Initiatives (p. 113)', page: 'p. 113', badge: null,
+      text: 'What are "Wave X" (I&B Ministry), "Aapki Poonji, Aapka Adhikar" (Finance Ministry), "Apna Ghar" (MoPNG), and "e-Zero FIR" (MHA/I4C) on p. 113?',
+      options: [
+        'Wave X: Media startups | Aapki Poonji: Recover unclaimed financial assets | Apna Ghar: Trucker rest stops | e-Zero FIR: Cybercrime reporting',
+        'Wave X: Ocean energy | Apna Ghar: Rural housing | e-Zero FIR: Traffic fines',
+        'Wave X: Telecom | Aapki Poonji: Tax refunds | Apna Ghar: Urban shelters',
+        'Wave X: Media startups | Apna Ghar: Highway tolling | e-Zero FIR: Passport verification'
+      ],
+      answer: 0,
+      explanation: 'Exact p. 113 Central initiatives: Wave X = I&B media startups; Aapki Poonji = unclaimed financial assets; Apna Ghar = MoPNG clean rest stops for truckers; e-Zero FIR = MHA I4C cybercrime.',
+      hook: 'Wave X (Media) · Aapki Poonji (unclaimed assets) · Apna Ghar (truckers, MoPNG) · e-Zero FIR (I4C).'
+    },
+    {
+      id: 'ch44_q9', cat: 'initiatives_2', catLabel: 'Initiatives (p. 113)', page: 'p. 113', badge: null,
+      text: 'Who launched "HEALD" (liver disease awareness), "Tere Mere Sapne" (pre-marital counselling in 9 states), and "Kitab Ek, Padhe Anek" (65th Foundation Day, 1 Sep 2025)?',
+      options: [
+        'ILBS New Delhi (HEALD), NCW (Tere Mere Sapne), and NCERT (Kitab Ek, Padhe Anek + Bal Vatika TV & DIKSHA 2.0)',
+        'AIIMS Delhi, WCD Ministry, and CBSE',
+        'ICMR, NCW, and UGC',
+        'ILBS New Delhi, Youth Affairs, and NCERT'
+      ],
+      answer: 0,
+      explanation: 'HEALD = ILBS New Delhi; Tere Mere Sapne = NCW; Kitab Ek, Padhe Anek = NCERT (1 Sep 2025). Also: Panchayati Raj launched Adarsh Mahila-Hitaishi Gram Panchayat & Viksit Panchayat Karmyogi (Atal Bihari Vajpayee\'s 100th birth anniversary).',
+      hook: 'HEALD = ILBS (liver) · Tere Mere Sapne = NCW · Kitab Ek Padhe Anek = NCERT.'
+    },
+    {
+      id: 'ch44_q10', cat: 'campaigns', catLabel: 'Campaigns (pp. 113–114)', page: 'p. 113', badge: 'BPSC Trap',
       text: 'Which district became INDIA\'S FIRST E-Waste Free District under the E-Waste Free District Campaign (p. 113)?',
       options: ['Wayanad (Kerala)', 'Indore (Madhya Pradesh)', 'Ernakulam (Kerala)', 'Surat (Gujarat)'],
       answer: 0,
@@ -112,43 +138,119 @@ window.BPSC_CHAPTERS.push({
       hook: 'India\'s 1st E-Waste Free District = Wayanad (Kerala)!'
     },
     {
-      id: 'ch44_q9', cat: 'campaigns', catLabel: 'Campaigns (pp. 113–114)', page: 'p. 113', badge: 'Core Fact',
-      text: 'Match these 2025–26 Campaigns on p. 113:\n• National HPV Vaccination Campaign (MoHFW)\n• JOSH Campaign (MoHFW)\n• Prarambh 2026 (Income Tax Dept)\n• Samaras Vidya Setu (Gujarat — zero dropout by 2030) & Jan Bhagidari Sampark (ISRO)',
+      id: 'ch44_q11', cat: 'campaigns', catLabel: 'Campaigns (pp. 113–114)', page: 'p. 113', badge: 'High Yield',
+      text: 'What are the objectives of MoHFW\'s "JOSH Campaign", Income Tax Dept\'s "Prarambh 2026", and Gujarat\'s "Samaras Vidya Setu" (zero dropout by 2030)?',
       options: [
-        'HPV: Cervical cancer prevention | JOSH: Accelerate TB elimination | Prarambh 2026: Easier navigation on IT portal | Samaras Vidya Setu: Re-enrol 80,000+ out-of-school kids in Gujarat; Jan Bhagidari: Youth interest in Space/STEM',
-        'HPV: Hepatitis prevention | JOSH: Youth sports | Prarambh 2026: GST filing | Samaras: Bihar',
-        'HPV: Cervical cancer | JOSH: Polio eradication | Prarambh 2026: New IT Act | Jan Bhagidari: Railways',
-        'HPV: Breast cancer | JOSH: TB elimination | Prarambh 2026: Banking | Samaras: MP'
+        'JOSH: Accelerate TB elimination | Prarambh 2026: Easier IT portal navigation | Samaras Vidya Setu: Re-enrol 80,000+ out-of-school kids in Gujarat',
+        'JOSH: Youth sports | Prarambh 2026: GST filing | Samaras: Bihar',
+        'JOSH: Polio eradication | Prarambh 2026: Banking | Samaras: MP',
+        'JOSH: TB elimination | Prarambh 2026: Customs | Samaras: Rajasthan'
       ],
       answer: 0,
-      explanation: 'All verified on p. 113! Also on p. 113: Har Ghar Tiranga 2026 (Culture Ministry — dedicated to 150 yrs of Vande Mataram, featured global relay "Suryapath Tiranga" across embassies); Swachhata Hi Seva (MoHUA/Jal Shakti — "Ek Din, Ek Ghanta, Ek Saath" on 1 Oct).',
-      hook: 'p. 113 Campaigns: Wayanad (1st e-waste free) · JOSH (TB) · Prarambh 2026 (IT portal) · Samaras Vidya Setu (Gujarat).'
+      explanation: 'JOSH = TB elimination; Prarambh 2026 = IT Dept portal navigation; Samaras Vidya Setu = Gujarat (80,000+ out-of-school kids). Also: Jan Bhagidari Sampark (ISRO — STEM/Space); Har Ghar Tiranga 2026 (150 yrs Vande Mataram + Suryapath Tiranga); Swachhata Hi Seva ("Ek Din, Ek Ghanta, Ek Saath", 1 Oct).',
+      hook: 'JOSH = TB · Prarambh 2026 = IT portal · Samaras Vidya Setu = Gujarat (80k+ kids) · Jan Bhagidari Sampark = ISRO.'
     },
     {
-      id: 'ch44_q10', cat: 'campaigns', catLabel: 'Campaigns (pp. 113–114)', page: 'p. 114', badge: 'BPSC Trap',
-      text: 'Match these major Central Campaigns on p. 114:\n• Sampoornata Abhiyan 2.0 (NITI Aayog)\n• Adi Karmayogi Abhiyan (Tribal Affairs, launched 19 Aug 2025)\n• Say No to Proxy Sarpanch (Panchayati Raj)\n• Angikaar 2025 (MoHUA)',
+      id: 'ch44_q12', cat: 'campaigns', catLabel: 'Campaigns (pp. 113–114)', page: 'p. 114', badge: 'High Yield',
+      text: 'What are the exact targets of NITI Aayog\'s "Sampoornata Abhiyan 2.0" and Tribal Affairs Ministry\'s "Adi Karmayogi Abhiyan" (launched 19 Aug 2025)?',
       options: [
-        'Sampoornata 2.0: 3-month saturation drive in 112 Aspirational Districts & 513 Blocks | Adi Karmayogi: Mobilise 20 lakh tribal leaders across 1 lakh tribal villages | Proxy Sarpanch: End "Sarpanch Pati" practice | Angikaar 2025: Accelerate PMAY-Urban 2.0',
-        'Sampoornata 2.0: 500 districts | Adi Karmayogi: 5 lakh leaders | Angikaar 2025: Swachh Bharat',
-        'Sampoornata 2.0: 100 cities | Adi Karmayogi: 10 lakh teachers | Angikaar 2025: PMAY-Gramin',
-        'Sampoornata 2.0: 112 districts & 513 blocks | Adi Karmayogi: 20 lakh leaders | Angikaar 2025: Smart Cities'
+        'Sampoornata 2.0: 3-month saturation drive in 112 Aspirational Districts & 513 Blocks | Adi Karmayogi: Mobilise 20 lakh tribal leaders across 1 lakh tribal villages',
+        'Sampoornata 2.0: 500 districts | Adi Karmayogi: 5 lakh leaders',
+        'Sampoornata 2.0: 100 cities | Adi Karmayogi: 10 lakh teachers',
+        'Sampoornata 2.0: 112 districts only | Adi Karmayogi: 50,000 villages'
       ],
       answer: 0,
-      explanation: 'All four verified verbatim on p. 114!',
-      hook: 'Sampoornata 2.0 = 112 districts / 513 blocks (NITI) · Adi Karmayogi = 1L tribal villages / 20L leaders · Angikaar 2025 = PMAY-U 2.0.'
+      explanation: 'Sampoornata Abhiyan 2.0 = 112 Aspirational Districts & 513 Blocks (NITI Aayog); Adi Karmayogi Abhiyan (19 Aug 2025) = 20L tribal leaders across 1L tribal villages!',
+      hook: 'Sampoornata 2.0 = 112 districts / 513 blocks (NITI) · Adi Karmayogi = 1L tribal villages / 20L leaders.'
     },
     {
-      id: 'ch44_q11', cat: 'campaigns', catLabel: 'Campaigns (pp. 113–114)', page: 'p. 114', badge: 'Core Fact',
-      text: 'Match the remaining key Campaigns on p. 114:\n• Ek Ped Maa Ke Naam 2.0 (Education Minister Dharmendra Pradhan)\n• 100-Day Intensive Awareness Campaign (WCD, 27 Nov 2025 – 8 Mar 2026)\n• Karuna Abhiyan (Gujarat) & Majhi Vasundhara 6.0 (Maharashtra)\n• Vande Ganga Jal Sanrakshan (Rajasthan) & Jal Ganga Samvardhan (MP)',
+      id: 'ch44_q13', cat: 'campaigns', catLabel: 'Campaigns (pp. 113–114)', page: 'p. 114', badge: 'BPSC Trap',
+      text: 'Which Ministry launched "Say No to Proxy Sarpanch" (ending the "Sarpanch Pati" practice), and which scheme does MoHUA\'s "Angikaar 2025" campaign accelerate?',
       options: [
-        'Ek Ped 2.0: 10 crore saplings across educational institutions | 100-Day: Child-Marriage Free India | Karuna: Save birds injured by kite strings on Makar Sankranti; Majhi Vasundhara: Eco-friendly lifestyle | Vande Ganga (RJ) & Jal Ganga (MP): Water conservation',
-        'Ek Ped 2.0: 1 crore saplings | 100-Day: TB elimination | Karuna: Stray dogs | Vande Ganga: UP',
-        'Ek Ped 2.0: 50 crore saplings | 100-Day: Literacy | Karuna: Flood rescue | Jal Ganga: Bihar',
-        'Ek Ped 2.0: 10 crore saplings | 100-Day: Nutrition | Karuna: Kite-injured birds | Majhi Vasundhara: Goa'
+        'Ministry of Panchayati Raj (Proxy Sarpanch); PMAY-Urban 2.0 (Angikaar 2025)',
+        'WCD Ministry; Swachh Bharat Mission',
+        'Ministry of Rural Development; PMAY-Gramin',
+        'Ministry of Panchayati Raj; Smart Cities Mission'
       ],
       answer: 0,
-      explanation: 'All exact p. 114 campaigns! Also note: Yatri Seva (AAI), Seva Sankalp (MY Bharat — PM Modi\'s 25 yrs public service), National Entrepreneurship Campaign-II (Rural Dev — 50k CRPs & 50L SHG women), Nasha Mukt (MHA — 2029 roadmap), Tobacco Free Youth 3.0, Swasth Nari Sashakt Parivar (17 Sep–2 Oct 2025), National Agri Conf–Rabi 2025 ("One Nation–One Agriculture–One Team"), Viksit Krishi Sankalp, School Chale Hum (MP), Mera Bharat Mera Yogdan (Delhi).',
-      hook: 'Ek Ped 2.0 = 10 cr trees (schools) · Karuna (Gujarat, kite-injured birds) · Vande Ganga (RJ) vs Jal Ganga (MP) · Majhi Vasundhara 6.0 (MH).'
+      explanation: 'Ministry of Panchayati Raj launched "Say No to Proxy Sarpanch", and MoHUA\'s "Angikaar 2025" accelerates PMAY-Urban 2.0!',
+      hook: 'Say No to Proxy Sarpanch = Panchayati Raj · Angikaar 2025 = PMAY-Urban 2.0 (MoHUA).'
+    },
+    {
+      id: 'ch44_q14', cat: 'campaigns', catLabel: 'Campaigns (pp. 113–114)', page: 'p. 114', badge: 'Numerical',
+      text: 'What is the tree-planting target of "Ek Ped Maa Ke Naam 2.0" (launched by Education Minister Dharmendra Pradhan), and what was WCD\'s 100-Day Intensive Awareness Campaign (Nov 2025–Mar 2026) focused on?',
+      options: [
+        '10 crore saplings across educational institutions; Child-Marriage Free India',
+        '1 crore saplings; TB elimination',
+        '50 crore saplings; Literacy',
+        '10 crore saplings; Anaemia Mukt Bharat'
+      ],
+      answer: 0,
+      explanation: 'Ek Ped Maa Ke Naam 2.0 targets 10 crore saplings across schools/colleges; WCD\'s 100-Day Campaign (27 Nov 2025 – 8 Mar 2026) targets Child-Marriage Free India.',
+      hook: 'Ek Ped 2.0 = 10 cr saplings (schools) · WCD 100-Day Campaign = Child-Marriage Free India.'
+    },
+    {
+      id: 'ch44_q15', cat: 'campaigns', catLabel: 'Campaigns (pp. 113–114)', page: 'p. 114', badge: 'High Yield',
+      text: 'Which state runs "Karuna Abhiyan" (saving birds injured by kite strings on Makar Sankranti), and which state runs "Majhi Vasundhara 6.0" (eco-friendly lifestyle)?',
+      options: ['Gujarat (Karuna Abhiyan) and Maharashtra (Majhi Vasundhara 6.0)', 'Rajasthan and Maharashtra', 'Gujarat and Goa', 'Madhya Pradesh and Maharashtra'],
+      answer: 0,
+      explanation: 'Gujarat runs Karuna Abhiyan (saving kite-injured birds on Makar Sankranti), and Maharashtra runs Majhi Vasundhara 6.0!',
+      hook: 'Karuna Abhiyan = Gujarat (kite-injured birds) · Majhi Vasundhara 6.0 = Maharashtra.'
+    },
+    {
+      id: 'ch44_q16', cat: 'campaigns', catLabel: 'Campaigns (pp. 113–114)', page: 'p. 114', badge: 'BPSC Trap',
+      text: 'Do NOT mix up these two water conservation campaigns on p. 114: Which state launched "Vande Ganga Jal Sanrakshan" vs. "Jal Ganga Samvardhan"?',
+      options: [
+        'Rajasthan (Vande Ganga Jal Sanrakshan) and Madhya Pradesh (Jal Ganga Samvardhan)',
+        'Uttar Pradesh and Bihar',
+        'Madhya Pradesh and Rajasthan',
+        'Uttarakhand and Madhya Pradesh'
+      ],
+      answer: 0,
+      explanation: 'Classic BPSC pair trap: Vande Ganga Jal Sanrakshan = RAJASTHAN; Jal Ganga Samvardhan = MADHYA PRADESH!',
+      hook: 'Vande Ganga = RAJASTHAN · Jal Ganga Samvardhan = MADHYA PRADESH!'
+    },
+    {
+      id: 'ch44_q17', cat: 'campaigns', catLabel: 'Campaigns (pp. 113–114)', page: 'p. 114', badge: null,
+      text: 'What are the targets of Rural Development Ministry\'s "National Entrepreneurship Campaign-II" and MY Bharat\'s "Seva Sankalp" campaign (p. 114)?',
+      options: [
+        'NEC-II: 50,000 CRPs & 50 lakh SHG women | Seva Sankalp: Marking PM Modi\'s 25 years of public service',
+        'NEC-II: 10,000 startups | Seva Sankalp: Swachh Bharat',
+        'NEC-II: 50,000 CRPs & 10 lakh women | Seva Sankalp: Youth sports',
+        'NEC-II: 1 lakh youth | Seva Sankalp: 25 years of public service'
+      ],
+      answer: 0,
+      explanation: 'National Entrepreneurship Campaign-II (Rural Dev) targets 50,000 CRPs & 50 lakh SHG women; Seva Sankalp (MY Bharat) marks PM Modi\'s 25 yrs of public service. Also: Yatri Seva (AAI).',
+      hook: 'NEC-II = 50k CRPs & 50L SHG women · Seva Sankalp (MY Bharat) = PM Modi 25 yrs public service.'
+    },
+    {
+      id: 'ch44_q18', cat: 'campaigns', catLabel: 'Campaigns (pp. 113–114)', page: 'p. 114', badge: null,
+      text: 'What was the slogan of the National Agriculture Conference–Rabi 2025, and which state/UT launched "School Chale Hum" vs. "Mera Bharat Mera Yogdan"?',
+      options: [
+        '"One Nation–One Agriculture–One Team"; Madhya Pradesh (School Chale Hum) & Delhi (Mera Bharat Mera Yogdan)',
+        '"Jai Jawan Jai Kisan"; Bihar & UP',
+        '"One Nation–One Agriculture–One Team"; Rajasthan & Haryana',
+        '"Viksit Krishi 2047"; MP & Delhi'
+      ],
+      answer: 0,
+      explanation: 'National Agri Conf–Rabi 2025 slogan = "One Nation–One Agriculture–One Team"; School Chale Hum = MP; Mera Bharat Mera Yogdan = Delhi. Also: Viksit Krishi Sankalp, Swasth Nari Sashakt Parivar (17 Sep–2 Oct 2025), Tobacco Free Youth 3.0.',
+      hook: 'Rabi Conf 2025 = "One Nation–One Agriculture–One Team" · School Chale Hum = MP · Mera Bharat Mera Yogdan = Delhi.'
+    },
+    {
+      id: 'ch44_q19', cat: 'initiatives_2', catLabel: 'Initiatives (p. 113)', page: 'p. 113', badge: null,
+      text: 'Which state partnered with the Ministry of Panchayati Raj on "Hamari Parampara Hamari Virasat" (tribal heritage), and which police force launched "Nai Disha" to bring out-of-school children back to school?',
+      options: ['Jharkhand (Hamari Parampara) and Delhi Police (Nai Disha)', 'Bihar and Mumbai Police', 'Chhattisgarh and Delhi Police', 'Jharkhand and UP Police'],
+      answer: 0,
+      explanation: 'Hamari Parampara Hamari Virasat = Jharkhand + Panchayati Raj; Nai Disha = Delhi Police!',
+      hook: 'Hamari Parampara Hamari Virasat = Jharkhand · Nai Disha = Delhi Police.'
+    },
+    {
+      id: 'ch44_q20', cat: 'campaigns', catLabel: 'Campaigns (pp. 113–114)', page: 'p. 113', badge: null,
+      text: 'What historic 150-year milestone was "Har Ghar Tiranga 2026" (Culture Ministry — featuring the global embassy relay "Suryapath Tiranga") dedicated to?',
+      options: ['150 years of "Vande Mataram"', '150 years of the Indian National Congress', '150 years of Arya Samaj', '150 years of the National Flag'],
+      answer: 0,
+      explanation: 'Har Ghar Tiranga 2026 (Culture Ministry) was dedicated to 150 years of "Vande Mataram" and featured the global relay "Suryapath Tiranga" across Indian embassies.',
+      hook: 'Har Ghar Tiranga 2026 = 150 yrs of Vande Mataram + global relay "Suryapath Tiranga".'
     }
   ]
 });

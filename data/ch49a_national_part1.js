@@ -3,7 +3,7 @@ window.BPSC_CHAPTERS.push({
   id: 'ch49a_national_part1',
   chapterNumber: '49A',
   title: 'National Events Part 1: May–Dec 2026 (Expanded Standalone)',
-  subtitle: '38 focused, zero-repetition BPSC MCQs covering every net-new fact on pp. 129–146 (Dec–May 2026)',
+  subtitle: '45 focused, zero-repetition BPSC MCQs covering every net-new fact on pp. 129–146 (Dec–May 2026)',
   source: 'Edu Teria Ch. 49 (pp. 129–146)',
   categories: [
     { id: 'bihar_special', label: 'Bihar National Milestones' },
@@ -117,12 +117,34 @@ window.BPSC_CHAPTERS.push({
       cat: 'infra_econ_sci',
       catLabel: 'Infra, Tech, Energy & Space',
       page: 'p. 131',
+      badge: 'High Yield',
+      text: 'What is MeitY\'s indigenous AI model suite (LLM + TTS) launched on p. 131, and where was the 1st Commonwealth Women Parliamentarians (CWP) India Region Conference held?',
+      options: [
+        'Chariot-1 Foundation Model; Vidhana Soudha, Bengaluru (inaugurated by Om Birla)',
+        'BharatGPT-2; New Delhi',
+        'Chariot-1 Foundation Model; Jaipur',
+        'Sarvam-V3; Bengaluru'
+      ],
+      answer: 0,
+      explanation: 'MeitY launched the Chariot-1 Foundation Model (LLM + TTS), and Om Birla inaugurated the 1st CWP India Region Conference at Vidhana Soudha, Bengaluru. Also on p. 131: 25th IORA COM in New Delhi; MoSPI State Dashboard on e-Sankhyiki; 6 brownfield urea projects under NIPU-2026.',
+      hook: 'Chariot-1 = MeitY LLM+TTS · 1st CWP India = Vidhana Soudha, Bengaluru · 25th IORA COM = New Delhi.'
+    },
+    {
+      id: 'c49a_q39',
+      cat: 'polity_jud_bills',
+      catLabel: 'Polity, Judiciary & Bills',
+      page: 'p. 131',
       badge: null,
-      text: 'Match these December 2026 tech, sports & judicial highlights on p. 131:\n1. MeitY\'s indigenous AI model suite (LLM + TTS) — Chariot-1 Foundation Model\n2. 1st Commonwealth Women Parliamentarians (CWP) India Region Conference — Vidhana Soudha, Bengaluru (inaugurated by Om Birla)\n3. BIMSTEC U-23 Athletics Meet (Kalinga Stadium, Bhubaneswar) — India #1 with 47 medals (22G, 18S, 7B)\n4. Supreme Court Karthigai Deepam ruling (28 Nov 2026) — Ordered lighting Mahadeepam on ancient "Deepathoon" pillar at Thiruparankundram Hill (TN) under CRPF security\nHow many pairs are correctly matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four are exact Edu Teria p. 131 facts! Also note: 25th IORA COM hosted in New Delhi; MoSPI launched State Dashboard on e-Sankhyiki; MoD signed ₹767 cr Self-Propelled Mine Buriers deal; Cabinet approved 6 brownfield urea projects under NIPU-2026.',
-      hook: 'Chariot-1 = MeitY LLM+TTS; 1st CWP India = Bengaluru; BIMSTEC U-23 = Bhubaneswar (India 47); Deepathoon pillar = Thiruparankundram (SC order).'
+      text: 'Where did India top the BIMSTEC U-23 Athletics Meet with 47 medals (22G-18S-7B), and at which Tamil Nadu hill did the Supreme Court order lighting Mahadeepam on the ancient "Deepathoon" pillar (28 Nov 2026)?',
+      options: [
+        'Kalinga Stadium, Bhubaneswar (Odisha); Thiruparankundram Hill (under CRPF security)',
+        'JLN Stadium, New Delhi; Arunachala Hill (Tiruvannamalai)',
+        'Kalinga Stadium, Bhubaneswar; Palani Hill',
+        'Patliputra Complex, Patna; Thiruparankundram Hill'
+      ],
+      answer: 0,
+      explanation: 'India topped the BIMSTEC U-23 Athletics Meet at Kalinga Stadium, Bhubaneswar (47 medals: 22G-18S-7B), and the SC ordered lighting Mahadeepam on the "Deepathoon" pillar at Thiruparankundram Hill (TN) under CRPF security.',
+      hook: 'BIMSTEC U-23 = Bhubaneswar (India 47: 22G) · SC Deepathoon pillar order = Thiruparankundram Hill (TN).'
     },
     {
       id: 'c49a_q09',
@@ -301,12 +323,51 @@ window.BPSC_CHAPTERS.push({
       cat: 'states_firsts',
       catLabel: 'State Firsts & Governance',
       page: 'pp. 136–137',
+      badge: 'High Yield',
+      text: 'Where were India\'s FIRST 3D-printed rural housing pilot and FIRST high-altitude health research centre (ICMR-CHAMP) launched (pp. 136–137)?',
+      options: [
+        'Guntur (Andhra Pradesh) and Keylong, Lahaul-Spiti (Himachal Pradesh)',
+        'Bengaluru (Karnataka) and Leh (Ladakh)',
+        'Guntur (AP) and Gangtok (Sikkim)',
+        'Indore (MP) and Keylong (HP)'
+      ],
+      answer: 0,
+      explanation: 'India\'s 1st 3D-printed rural housing pilot = Guntur (AP); 1st high-altitude health research centre (ICMR-CHAMP) = Keylong, Lahaul-Spiti (HP). Also: RBI Greenfield Data Centre at Jatni (Bhubaneswar); 32 of 111 National Waterways operational.',
+      hook: '1st 3D-printed rural housing = Guntur (AP) · ICMR-CHAMP = Keylong (HP) · RBI Data Centre = Jatni (Odisha).'
+    },
+    {
+      id: 'c49a_q40',
+      cat: 'polity_jud_bills',
+      catLabel: 'Polity, Judiciary & Bills',
+      page: 'pp. 136–137',
+      badge: 'High Yield',
+      text: 'What was NSAP renamed to (₹53,428 cr for 5 yrs), who chairs the High-Level Committee on Demographic Change (HLCDC), and what milestone did e-Sanjeevani cross?',
+      options: [
+        '"Pradhan Mantri Samajik Sahayata Yojana"; Justice Prakash Prabhakar Naolekar; 50 crore teleconsultations (National e-Gov Gold 2026)',
+        '"PM Garib Kalyan Pension"; Justice Ranjan Gogoi; 25 crore teleconsultations',
+        '"Pradhan Mantri Samajik Sahayata Yojana"; Justice A.M. Khanwilkar; 50 crore teleconsultations',
+        '"PM Samajik Suraksha Yojana"; Justice P.P. Naolekar; 40 crore teleconsultations'
+      ],
+      answer: 0,
+      explanation: 'NSAP → Pradhan Mantri Samajik Sahayata Yojana (₹53,428 cr / 5 yrs); HLCDC Chair = Justice Prakash Prabhakar Naolekar; e-Sanjeevani crossed 50 cr teleconsultations! Also: CAPF (General Administration) Act 2026 enforced 8 Oct 2026.',
+      hook: 'NSAP → PM Samajik Sahayata Yojana (₹53,428 cr) · HLCDC = Justice P.P. Naolekar · e-Sanjeevani = 50 cr+.'
+    },
+    {
+      id: 'c49a_q41',
+      cat: 'states_firsts',
+      catLabel: 'State Firsts & Governance',
+      page: 'pp. 136–137',
       badge: null,
-      text: 'Match these October 2026 national & state milestones (pp. 136–137):\n1. India\'s 1st 3D-printed rural housing pilot — Guntur (Andhra Pradesh) | India\'s 1st high-altitude health research centre (ICMR-CHAMP) — Keylong, Lahaul-Spiti (HP)\n2. e-Sanjeevani — Crossed 50 crore teleconsultations (National e-Gov Gold 2026) | NSAP renamed — "Pradhan Mantri Samajik Sahayata Yojana" (₹53,428 cr for 5 yrs)\n3. High-Level Committee on Demographic Change (HLCDC) Chair — Justice Prakash Prabhakar Naolekar | CAPF (General Administration) Act 2026 — Enforced 8 Oct 2026\n4. World\'s 1st AATAL air pollution lab — New Delhi | Jaipur — Named in National Geographic\'s "Best of the World 2027" | Abe Memorial Corridor — Varanasi (UP)\nHow many of these 4 groups are accurately matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four groups are exact Edu Teria pp. 136–137 facts! Also note: 14th International Tourism Mart in Tawang (Arunachal); NE\'s 1st Visa Centre in Guwahati; Kerala Police "Speak Up" (IG Ajita Begum) & Keralam Senior Citizens Bill; VOC Port TICT = 100% electrified Green Terminal; TN rainwater mascot "Thuli"; Ayodhya Ram Mandir got FSSAI Eat Right Place of Worship; RBI Greenfield Data Centre at Jatni (Bhubaneswar); 32 of 111 National Waterways operational.',
-      hook: 'ICMR-CHAMP = Keylong (HP); e-Sanjeevani = 50 cr+; HLCDC = Justice P.P. Naolekar; NatGeo 2027 = Jaipur; Abe Corridor = Varanasi.'
+      text: 'Which Indian city entered National Geographic\'s "Best of the World 2027", where is the "Abe Memorial Corridor" being built, and where was the 14th International Tourism Mart held?',
+      options: [
+        'Jaipur (NatGeo 2027), Varanasi (Abe Memorial Corridor), and Tawang, Arunachal Pradesh (14th Intl Tourism Mart)',
+        'Udaipur, Ahmedabad, and Gangtok',
+        'Jaipur, New Delhi, and Guwahati',
+        'Varanasi, Ayodhya, and Tawang'
+      ],
+      answer: 0,
+      explanation: 'Jaipur = NatGeo Best of the World 2027; Abe Memorial Corridor = Varanasi (UP); 14th Intl Tourism Mart = Tawang (Arunachal). Also: NE\'s 1st Visa Centre = Guwahati; TN rainwater mascot = "Thuli"; Ayodhya Ram Mandir = FSSAI Eat Right Place of Worship.',
+      hook: 'NatGeo 2027 = Jaipur · Abe Corridor = Varanasi · 14th Tourism Mart = Tawang · NE 1st Visa Centre = Guwahati.'
     },
     {
       id: 'c49a_q21',
@@ -442,11 +503,50 @@ window.BPSC_CHAPTERS.push({
       catLabel: 'State Firsts & Governance',
       page: 'p. 142',
       badge: 'BPSC Trap',
-      text: 'Match these July–August 2026 national & state firsts on p. 142:\n1. 1st state to grant 365-day maternity leave for 3rd child — Tamil Nadu | 1st state with Agniveer Employment Cell — Uttarakhand | 1st state with Pedestrian Safety Policy — Andhra Pradesh\n2. India\'s 1st commercial Matcha tea estate — Chota Tingrai Tea Estate (Tinsukia, Assam) | World\'s highest cricket stadium (11,800 ft) — Thiksey–Ranbirpur (Leh, Ladakh)\n3. Anaemia Mukt Bharat upgraded strategy (Jun 2026) — 6×6×6 upgraded to 7×7×7 (T4 model, adding 0–6 month low-birth-weight infants)\n4. PM Family Care Tracker (PM-FCT) & Health Passport piloted — Gandhinagar (Gujarat) | Time Out World\'s Happiest Cities 2026 — Jaipur ranked 6th (#1 Bath, UK)\nHow many of these 4 groups are completely accurate?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four groups cover every major bullet on p. 142! Also note: NSG launched 1st Women Commando Conversion Course (Manesar); Murshidabad = 1st WB district with 100% border-fencing land handover; UP\'s 1st govt Snake Venom Centre at Kukrail (Lucknow); Manipal Academy of Higher Education ranked #1 globally in THE SDG-5 Gender Equality 2026; OED added 13 South Asian words (alpana, nihari, kadhai, chapkan, PCO, out of station); Thorium-bearing monazite found in Gundlupet (Chamarajanagar, KA).',
-      hook: '1st Matcha tea = Chota Tingrai (Assam); World\'s highest cricket stadium = Leh (11,800 ft); Anaemia Mukt = 7×7×7; Happiest Cities = Jaipur 6th (#1 Bath).'
+      text: 'Which states became India\'s FIRST to grant 365-day maternity leave for a 3rd child, set up an Agniveer Employment Cell, and adopt a Pedestrian Safety Policy (p. 142)?',
+      options: [
+        'Tamil Nadu (365-day leave), Uttarakhand (Agniveer Cell), and Andhra Pradesh (Pedestrian Safety)',
+        'Kerala, Haryana, and Karnataka',
+        'Tamil Nadu, Uttar Pradesh, and Telangana',
+        'Andhra Pradesh, Uttarakhand, and Tamil Nadu'
+      ],
+      answer: 0,
+      explanation: 'Tamil Nadu = 1st 365-day maternity leave for 3rd child; Uttarakhand = 1st Agniveer Employment Cell; Andhra Pradesh = 1st Pedestrian Safety Policy!',
+      hook: '365-day 3rd-child leave = TN · Agniveer Cell = Uttarakhand · Pedestrian Safety Policy = AP.'
+    },
+    {
+      id: 'c49a_q42',
+      cat: 'states_firsts',
+      catLabel: 'State Firsts & Governance',
+      page: 'p. 142',
+      badge: 'High Yield',
+      text: 'Where are India\'s FIRST commercial Matcha tea estate and the world\'s highest cricket stadium (11,800 ft) located (p. 142)?',
+      options: [
+        'Chota Tingrai Tea Estate, Tinsukia (Assam) and Thiksey–Ranbirpur, Leh (Ladakh)',
+        'Darjeeling (WB) and Dharamshala (HP)',
+        'Munnar (Kerala) and Chail (HP)',
+        'Tinsukia (Assam) and Spiti Valley (HP)'
+      ],
+      answer: 0,
+      explanation: '1st commercial Matcha tea estate = Chota Tingrai (Tinsukia, Assam); World\'s highest cricket stadium (11,800 ft) = Thiksey–Ranbirpur (Leh, Ladakh). Also on p. 142: Thorium-bearing monazite found in Gundlupet (Chamarajanagar, KA); UP\'s 1st govt Snake Venom Centre at Kukrail (Lucknow).',
+      hook: '1st Matcha tea = Chota Tingrai (Assam) · World\'s highest cricket stadium = Leh (11,800 ft) · Monazite = Gundlupet (KA).'
+    },
+    {
+      id: 'c49a_q43',
+      cat: 'states_firsts',
+      catLabel: 'State Firsts & Governance',
+      page: 'p. 142',
+      badge: null,
+      text: 'In June 2026, Anaemia Mukt Bharat upgraded its 6×6×6 strategy to what model, where was PM Family Care Tracker piloted, and what rank did Jaipur achieve in Time Out\'s World\'s Happiest Cities 2026?',
+      options: [
+        '7×7×7 (T4 model, adding 0–6 month low-birth-weight infants); Gandhinagar (Gujarat); 6th (#1 Bath, UK)',
+        '8×8×8 model; Varanasi (UP); 10th',
+        '7×7×7 model; Indore (MP); 3rd',
+        '5×5×5 model; Gandhinagar (Gujarat); 6th'
+      ],
+      answer: 0,
+      explanation: 'Anaemia Mukt Bharat upgraded 6×6×6 → 7×7×7 (T4 model); PM-FCT & Health Passport piloted in Gandhinagar; Jaipur ranked 6th in Time Out World\'s Happiest Cities 2026 (#1 Bath, UK). Also: MAHE ranked #1 globally in THE SDG-5 Gender Equality 2026; NSG 1st Women Commando Conversion Course (Manesar).',
+      hook: 'Anaemia Mukt = 7×7×7 (T4) · PM-FCT = Gandhinagar · Happiest Cities = Jaipur 6th (#1 Bath) · MAHE = #1 THE SDG-5.'
     },
     {
       id: 'c49a_q31',
@@ -558,11 +658,50 @@ window.BPSC_CHAPTERS.push({
       catLabel: 'Infra, Tech, Energy & Space',
       page: 'p. 146',
       badge: 'High Yield',
-      text: 'Match these May 2026 Indian Firsts on p. 146:\n1. India\'s 1st Space-Tech Unicorn — Skyroot Aerospace (Hyderabad)\n2. India\'s 1st PM MITRA Park (₹1,695.54 cr, 5F vision) — Warangal (Telangana) | India\'s 1st Rare Earth & Titanium Theme Park (IREL) & 1st Microalgae "Liquid Tree" — Bhopal (MP)\n3. India\'s 1st Hydrogen Shuttle Bus — DMRC Central Vista (New Delhi) | India\'s 1st private Medical Museum — Thiruvananthapuram | India\'s 1st CCUS Field Lab — IIT Bombay\n4. Underwater largest Tricolour Guinness record (60×40m = 2,400 sq m) — Radhanagar Beach, Swaraj Dweep (A&N) | SEBI AIF green-channel — "GARUDA" | India\'s 2nd largest cricket stadium (80,000) — Bengaluru\nHow many of these 4 groups are accurately matched?',
-      options: ['Only two', 'Only three', 'All four', 'Only one'],
-      answer: 2,
-      explanation: 'All four groups cover every remaining May 2026 fact on p. 146! Also note: IIM Bangalore 64th (only Indian in QS MBA Top 100); Bengaluru fastest-growing global city to 2035 (Savills); Mumbai CSMIA Zero Waste Platinum; OIL gas find at Dandewala (Jaisalmer); Karnataka 1st digital gig-worker grievance system & Alcohol-in-Beverage excise; Haryana 1st Nakshatra Vatika (Saraswati WLS).',
-      hook: '1st Space Unicorn = Skyroot; 1st PM MITRA = Warangal; 1st Rare Earth Park & Liquid Tree = Bhopal; 1st H2 Shuttle = DMRC; SEBI AIF = GARUDA.'
+      text: 'Which Hyderabad startup became India\'s FIRST Space-Tech Unicorn, where was India\'s FIRST PM MITRA Park (₹1,695.54 cr) launched, and where are India\'s 1st Rare Earth Theme Park & "Liquid Tree"?',
+      options: [
+        'Skyroot Aerospace (1st Space Unicorn); Warangal, Telangana (1st PM MITRA Park); Bhopal, MP (Rare Earth Park & Liquid Tree)',
+        'Agnikul Cosmos; Surat (Gujarat); Indore (MP)',
+        'Skyroot Aerospace; Dhar (MP); Bhubaneswar (Odisha)',
+        'Pixxel; Warangal (Telangana); Bhopal (MP)'
+      ],
+      answer: 0,
+      explanation: 'Skyroot Aerospace = India\'s 1st Space-Tech Unicorn; Warangal (Telangana) = 1st PM MITRA Park (5F vision); Bhopal (MP) = 1st Rare Earth & Titanium Theme Park (IREL) & 1st Microalgae "Liquid Tree"!',
+      hook: '1st Space Unicorn = Skyroot · 1st PM MITRA = Warangal · 1st Rare Earth Park & Liquid Tree = Bhopal.'
+    },
+    {
+      id: 'c49a_q44',
+      cat: 'infra_econ_sci',
+      catLabel: 'Infra, Tech, Energy & Space',
+      page: 'p. 146',
+      badge: null,
+      text: 'Where did India launch its FIRST Hydrogen Shuttle Bus, FIRST private Medical Museum, and FIRST CCUS (Carbon Capture) Field Lab (p. 146)?',
+      options: [
+        'DMRC Central Vista (New Delhi), Thiruvananthapuram (Kerala), and IIT Bombay',
+        'Pune Metro, Bengaluru, and IIT Madras',
+        'DMRC Central Vista (Delhi), Kochi (Kerala), and IIT Delhi',
+        'Mumbai, Thiruvananthapuram, and IIT Bombay'
+      ],
+      answer: 0,
+      explanation: '1st Hydrogen Shuttle Bus = DMRC Central Vista (New Delhi); 1st private Medical Museum = Thiruvananthapuram; 1st CCUS Field Lab = IIT Bombay! Also on p. 146: OIL gas discovery at Dandewala (Jaisalmer); Mumbai CSMIA Zero Waste Platinum.',
+      hook: '1st H2 Shuttle = DMRC · 1st private Medical Museum = Thiruvananthapuram · 1st CCUS Lab = IIT Bombay.'
+    },
+    {
+      id: 'c49a_q45',
+      cat: 'infra_econ_sci',
+      catLabel: 'Infra, Tech, Energy & Space',
+      page: 'p. 146',
+      badge: null,
+      text: 'At which Andaman beach was the world\'s largest underwater Tricolour (2,400 sq m) unfurled, what is SEBI\'s green-channel for AIFs called, and which city is building India\'s 2nd largest cricket stadium (80,000)?',
+      options: [
+        'Radhanagar Beach, Swaraj Dweep (A&N); "GARUDA" (SEBI AIF); Bengaluru (also Savills fastest-growing city to 2035)',
+        'Corbyn\'s Cove (A&N); "MITRA"; Jaipur',
+        'Radhanagar Beach (A&N); "SAARTHI"; Mumbai',
+        'Neil Island (A&N); "GARUDA"; Bengaluru'
+      ],
+      answer: 0,
+      explanation: 'Underwater largest Tricolour (60×40 m) = Radhanagar Beach, Swaraj Dweep (A&N); SEBI AIF green-channel = "GARUDA"; India\'s 2nd largest cricket stadium (80,000) = Bengaluru (IIM Bangalore 64th = only Indian in QS MBA Top 100). Also: Karnataka 1st digital gig-worker grievance system; Haryana 1st Nakshatra Vatika (Saraswati WLS).',
+      hook: 'Underwater Tricolour = Radhanagar Beach (A&N) · SEBI AIF = GARUDA · 80k Stadium & Savills #1 city = Bengaluru · IIM-B = 64th QS MBA.'
     }
   ]
 });

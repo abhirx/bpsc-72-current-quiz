@@ -3,8 +3,8 @@ window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
 window.BPSC_CHAPTERS.push({
   id: 'ch13_15_mous_gi_cyclones',
   chapterNumber: 13,
-  title: 'MoUs, GI Tags (Bihar 3!) & Cyclones (2025–26)',
-  subtitle: 'Ch. 13–15: Nalanda–Mongolia MoU, All 2025–26 GI Tags (Bihar/Jharkhand/States) & All 14 Cyclones',
+  title: 'MoUs, GI Tags (Bihar 3!) & Cyclones (Standalone)',
+  subtitle: '18 crisp standalone BPSC MCQs covering Ch. 13–15: Nalanda–Mongolia MoU, All 2025–26 GI Tags & All 14 Cyclones (pp. 36–37)',
   source: 'Edu Teria डेढ़ वार्षिकी 2026 · pp. 36–37',
   categories: [
     { id: 'mous', label: 'Major MoUs (p. 36)' },
@@ -13,42 +13,53 @@ window.BPSC_CHAPTERS.push({
   ],
   questions: [
     {
-      id: 'ch13_q1', cat: 'mous', catLabel: 'Major MoUs (p. 36)', page: 'p. 36', badge: 'BPSC Trap',
-      text: 'BIHAR-LINKED MoU! In June 2026, Nalanda University (Bihar) signed a bilateral institutional MoU with which country?',
+      id: 'ch13_q1', cat: 'mous', catLabel: 'Major MoUs (p. 36)', page: 'p. 36', badge: 'Bihar Special',
+      text: 'In June 2026, BIHAR\'s Nalanda University signed a bilateral institutional MoU with which country?',
       options: ['Mongolia', 'Japan', 'Thailand', 'Sri Lanka'],
       answer: 0,
-      explanation: 'In June 2026, an MoU was signed between Nalanda University (Bihar) and Mongolian institutions (India & Mongolia)!',
+      explanation: 'In June 2026, Nalanda University (Bihar) signed an institutional MoU with Mongolia!',
       hook: 'June 2026 Bihar MoU = Nalanda University (Bihar) ↔ Mongolia.'
     },
     {
-      id: 'ch13_q2', cat: 'mous', catLabel: 'Major MoUs (p. 36)', page: 'p. 36', badge: 'Core Fact',
-      text: 'Match these high-profile Space, Defence & Infra MoUs from Ch. 13 (p. 36):\n• ISRO\'s upcoming Venus (Shukra) mission study\n• Manufacturing HAMMER missiles (BEL + Safran)\n• Building India\'s FIRST Net-Zero City\n• First cross-border railway link',
-      options: [
-        'Venus Mission: India & Sweden (May 2026) | HAMMER Missiles: India (BEL) & France (Safran, Feb 2026) | 1st Net-Zero City: Telangana & UAE (Jan 2026) | Cross-border Rail: India & Bhutan (Sep 2025)',
-        'Venus: India & Japan | HAMMER: India & USA | Net-Zero City: Gujarat & UAE | Rail: India & Nepal',
-        'Venus: India & Russia | HAMMER: India & Israel | Net-Zero City: Maharashtra & Saudi | Rail: India & Bangladesh',
-        'Venus: India & Sweden | HAMMER: India & UK | Net-Zero City: Telangana & Japan | Rail: India & Bhutan'
-      ],
+      id: 'ch13_q2', cat: 'mous', catLabel: 'Major MoUs (p. 36)', page: 'p. 36', badge: 'High Yield',
+      text: 'With which countries did India sign MoUs for ISRO\'s upcoming Venus (Shukra) mission study (May 2026) and manufacturing HAMMER missiles (BEL + Safran, Feb 2026)?',
+      options: ['Sweden (Venus mission) and France (HAMMER missiles)', 'Japan and USA', 'Russia and Israel', 'Sweden and UK'],
       answer: 0,
-      explanation: 'All four exact p. 36 MoUs verified!',
-      hook: 'p. 36 MoUs: Venus (Sweden) · HAMMER (BEL–Safran France) · 1st Net-Zero City (Telangana–UAE) · Cross-border Rail (Bhutan).'
+      explanation: 'India signed the Venus (Shukra) mission study MoU with Sweden (May 2026) and BEL–Safran HAMMER missile manufacturing with France (Feb 2026)!',
+      hook: 'Venus Mission MoU = Sweden · HAMMER Missiles = BEL + Safran (France).'
     },
     {
-      id: 'ch13_q3', cat: 'mous', catLabel: 'Major MoUs (p. 36)', page: 'p. 36', badge: 'Core Fact',
-      text: 'Match these strategic 2025–26 bilateral MoUs on p. 36:\n• Technical cooperation on Gujarat\'s Kalpasar Project & Adani Ports (APSEZ) 100% stake in Evos BV\n• Renewable energy, Uranium supply & critical minerals (Mar 2026)\n• AI & Quantum tech + Mutual submarine search & rescue\n• AI-driven smart cities, maritime security & joint credit mechanism',
-      options: [
-        'Kalpasar & Evos BV: Netherlands | Uranium/Minerals: Canada | AI/Quantum & Sub Rescue: Vietnam | AI Smart Cities/Maritime: Japan',
-        'Kalpasar: Denmark | Uranium: Australia | Sub Rescue: Singapore | AI Smart Cities: South Korea',
-        'Kalpasar: Netherlands | Uranium: Kazakhstan | Sub Rescue: Indonesia | AI Smart Cities: USA',
-        'Kalpasar: Germany | Uranium: Canada | Sub Rescue: Vietnam | AI Smart Cities: France'
-      ],
+      id: 'ch13_q3', cat: 'mous', catLabel: 'Major MoUs (p. 36)', page: 'p. 36', badge: 'High Yield',
+      text: 'Which state partnered with UAE (Jan 2026) to build India\'s FIRST Net-Zero City, and with which neighbour did India sign its first cross-border railway link MoU (Sep 2025)?',
+      options: ['Telangana (with UAE) and Bhutan (cross-border rail)', 'Gujarat (with UAE) and Nepal', 'Maharashtra (with Saudi) and Bangladesh', 'Telangana (with Japan) and Bhutan'],
       answer: 0,
-      explanation: 'All four verified on p. 36! Also on p. 36: Pituffik Space Base (USA–Greenland–Denmark, Nov 2026); Shipping Group of Friends & Pharma standards (Liberia); Joint R&D (Ghana); Migration & Mobility (Switzerland); Telecom/ICT (Brazil); 11 MoUs incl. Ayurveda (Uzbekistan); 18 MoUs incl. civil nuclear (Australia); LPG & strategic oil reserve (UAE); MSME (South Korea); Environment (Finland); Forests/Wildlife (Nepal); Postal/Logistics (Germany); Culture (Saudi Arabia); Satellite tracking centre (Mauritius); Defence (Morocco); Investment protection (Israel); Trade/Digital payments (Namibia).',
-      hook: 'MoUs: Kalpasar (Netherlands) · Uranium (Canada) · Sub Rescue & Quantum (Vietnam) · AI Smart Cities (Japan) · Satellite Tracking (Mauritius).'
+      explanation: 'Telangana + UAE signed the MoU for India\'s 1st Net-Zero City (Jan 2026), and India + Bhutan signed the first cross-border railway link MoU (Sep 2025)!',
+      hook: '1st Net-Zero City = Telangana–UAE · Cross-border Rail = India–Bhutan.'
     },
     {
-      id: 'ch13_q4', cat: 'gi_tags', catLabel: 'GI Tags 2025–26 (p. 37)', page: 'p. 37', badge: 'BPSC Trap',
-      text: 'SUPER HIGH-YIELD FOR BIHAR! Which THREE products from BIHAR received GI Tags in June 2026 (Ch. 14, p. 37)?',
+      id: 'ch13_q4', cat: 'mous', catLabel: 'Major MoUs (p. 36)', page: 'p. 36', badge: null,
+      text: 'With which countries did India sign MoUs for Gujarat\'s Kalpasar Project (plus APSEZ 100% stake in Evos BV) and for Uranium supply & critical minerals (Mar 2026)?',
+      options: ['Netherlands (Kalpasar & Evos BV) and Canada (Uranium & critical minerals)', 'Denmark and Australia', 'Netherlands and Kazakhstan', 'Germany and Canada'],
+      answer: 0,
+      explanation: 'Netherlands partnered on Gujarat\'s Kalpasar Project (& APSEZ acquired Evos BV), and Canada signed the March 2026 Uranium supply & critical minerals MoU.',
+      hook: 'Kalpasar & Evos BV = Netherlands · Uranium & Critical Minerals (Mar 2026) = Canada.'
+    },
+    {
+      id: 'ch13_q5', cat: 'mous', catLabel: 'Major MoUs (p. 36)', page: 'p. 36', badge: null,
+      text: 'With which countries did India sign MoUs for AI/Quantum & mutual submarine search-and-rescue, AI-driven smart cities, and a satellite tracking centre?',
+      options: [
+        'Vietnam (Submarine rescue & Quantum), Japan (AI Smart Cities), and Mauritius (Satellite tracking centre)',
+        'Singapore, South Korea, and Maldives',
+        'Indonesia, USA, and Seychelles',
+        'Vietnam, France, and Mauritius'
+      ],
+      answer: 0,
+      explanation: 'Vietnam = AI/Quantum & submarine rescue; Japan = AI smart cities & maritime security; Mauritius = satellite tracking centre. Also on p. 36: Pituffik Space Base (USA–Greenland–Denmark); 18 MoUs incl. civil nuclear (Australia); 11 MoUs incl. Ayurveda (Uzbekistan); LPG/strategic oil reserve (UAE); Defence (Morocco); Investment protection (Israel).',
+      hook: 'Sub Rescue/Quantum = Vietnam · AI Smart Cities = Japan · Satellite Tracking = Mauritius.'
+    },
+    {
+      id: 'ch13_q6', cat: 'gi_tags', catLabel: 'GI Tags 2025–26 (p. 37)', page: 'p. 37', badge: 'Bihar Special',
+      text: 'Which THREE products from BIHAR received GI Tags in June 2026 (Ch. 14, p. 37)?',
       options: [
         'Nalanda\'s Bawan Buti Saree & Fabric, Gaya\'s Pattharkatti Stone Craft, and Bhojpur\'s Pidhiya Painting',
         'Mithila Makhana, Bhagalpuri Silk, and Shahi Litchi',
@@ -56,81 +67,114 @@ window.BPSC_CHAPTERS.push({
         'Nalanda Bawan Buti, Gaya Tilkut, and Bhojpur Litti'
       ],
       answer: 0,
-      explanation: 'MUST-MEMORISE FOR 72nd BPSC (p. 37): 3 new Bihar GI Tags in June 2026 — (1) Nalanda\'s Bawan Buti Saree & Fabric, (2) Gaya\'s Pattharkatti Stone Craft, and (3) Bhojpur\'s Pidhiya Painting!',
+      explanation: 'MUST-MEMORISE FOR 72nd BPSC (p. 37): Nalanda\'s Bawan Buti Saree & Fabric, Gaya\'s Pattharkatti Stone Craft, and Bhojpur\'s Pidhiya Painting!',
       hook: 'Bihar 3 New GI Tags (Jun 2026): Nalanda (Bawan Buti) · Gaya (Pattharkatti Stone) · Bhojpur (Pidhiya Painting)!'
     },
     {
-      id: 'ch13_q5', cat: 'gi_tags', catLabel: 'GI Tags 2025–26 (p. 37)', page: 'p. 37', badge: 'BPSC Trap',
-      text: 'Which state received GI Tags in 2026 for Mandar (folk drum, Sep 2026), Jadopatiya Painting, Paitkar Painting (Amadubi, East Singhbhum), Dokra Craft, Godda\'s Bhagaiya Tasar Silk, Santhal Panchi Saree, Munda Jewellery, and Koderma\'s Kesaria Kalakand?',
+      id: 'ch13_q7', cat: 'gi_tags', catLabel: 'GI Tags 2025–26 (p. 37)', page: 'p. 37', badge: 'BPSC Trap',
+      text: 'Which neighbouring state received 8 GI Tags in 2026 including Mandar drum, Jadopatiya & Paitkar Painting (Amadubi), Godda Bhagaiya Tasar Silk, and Koderma Kesaria Kalakand?',
       options: ['Bihar', 'Jharkhand', 'Odisha', 'Chhattisgarh'],
       answer: 1,
-      explanation: 'All 8 GI Tags belong to JHARKHAND (June & September 2026)!',
-      hook: 'Jharkhand 8 GI Tags: Mandar · Jadopatiya · Paitkar (Amadubi) · Dokra · Godda Bhagaiya Silk · Panchi Saree · Munda Jewellery · Koderma Kesaria Kalakand.'
+      explanation: 'All 8 belong to JHARKHAND (Jun & Sep 2026): Mandar, Jadopatiya, Paitkar (East Singhbhum), Dokra, Godda Bhagaiya Tasar Silk, Santhal Panchi Saree, Munda Jewellery, and Koderma Kesaria Kalakand!',
+      hook: 'Jharkhand 8 GI Tags: Mandar · Jadopatiya · Paitkar · Dokra · Godda Bhagaiya Silk · Panchi Saree · Munda Jewellery · Koderma Kesaria Kalakand.'
     },
     {
-      id: 'ch13_q6', cat: 'gi_tags', catLabel: 'GI Tags 2025–26 (p. 37)', page: 'p. 37', badge: 'Core Fact',
-      text: 'Match these Northern & Western State GI Tags (2025–26, p. 37):\n• Sirsa Kinnow\n• Chamba Metal Craft, Sirmauri Lohiya, Kinnauri Cap/Jewellery/Apple, Mandi Sepu Badi, Salooni White Maize, Sea Buckthorn (Chharma)\n• Jodhpur Mojari & Nagauri Ashwagandha\n• Ambaji Mohanthal Prasad, Ambaji Marble, Unjha Jeera/Saunf, Pithora Painting',
-      options: [
-        'Haryana | Himachal Pradesh | Rajasthan | Gujarat',
-        'Punjab | Uttarakhand | Gujarat | Rajasthan',
-        'Haryana | Jammu & Kashmir | Rajasthan | Maharashtra',
-        'Punjab | Himachal Pradesh | Rajasthan | Gujarat'
-      ],
+      id: 'ch13_q8', cat: 'gi_tags', catLabel: 'GI Tags 2025–26 (p. 37)', page: 'p. 37', badge: null,
+      text: 'Which states received GI Tags for Sirsa Kinnow, and for Chamba Metal Craft, Mandi Sepu Badi, Salooni White Maize & Sea Buckthorn (Chharma)?',
+      options: ['Haryana (Sirsa Kinnow) and Himachal Pradesh (Chamba/Mandi/Chharma)', 'Punjab and Uttarakhand', 'Haryana and Jammu & Kashmir', 'Punjab and Himachal Pradesh'],
       answer: 0,
-      explanation: 'All four states\' GI Tags verified verbatim on p. 37!',
-      hook: 'Sirsa Kinnow (Haryana) · Chamba/Kinnauri/Mandi Sepu Badi/Chharma (HP) · Jodhpur Mojari/Nagauri Ashwagandha (RJ) · Ambaji/Unjha/Pithora (Gujarat).'
+      explanation: 'Sirsa Kinnow = Haryana; Chamba Metal Craft, Sirmauri Lohiya, Kinnauri Cap/Jewellery/Apple, Mandi Sepu Badi, Salooni White Maize & Sea Buckthorn (Chharma) = Himachal Pradesh!',
+      hook: 'Sirsa Kinnow = Haryana · Chamba/Kinnauri/Mandi Sepu Badi/Chharma = Himachal Pradesh.'
     },
     {
-      id: 'ch13_q7', cat: 'gi_tags', catLabel: 'GI Tags 2025–26 (p. 37)', page: 'p. 37', badge: 'Core Fact',
-      text: 'Match these Central & Eastern State GI Tags (2025–26, p. 37):\n• Nagdaman Kutki, Sitahi Kutki, Baigani Arhar, Chhataria Paddy, Indori Malvi Potato, Mandu Khurasani Imli, Ratlam Balam Kakdi & Ratlami Garadu\n• Shantiniketan Batik & Ektara, Bankura Mecha Sandesh, Banglar Nolen Gur, Kanakchur Murmura, Krishnanagar Clay Dolls, Cooch Behar Shitalpati, Jolbhora Sandesh, Balagarh Wooden Boat, Darjeeling Mandarin Orange',
-      options: [
-        'Madhya Pradesh | West Bengal',
-        'Chhattisgarh | Odisha',
-        'Madhya Pradesh | Assam',
-        'Uttar Pradesh | West Bengal'
-      ],
+      id: 'ch13_q9', cat: 'gi_tags', catLabel: 'GI Tags 2025–26 (p. 37)', page: 'p. 37', badge: null,
+      text: 'Which states received GI Tags for Jodhpur Mojari & Nagauri Ashwagandha, and for Ambaji Mohanthal Prasad, Ambaji Marble, Unjha Jeera/Saunf & Pithora Painting?',
+      options: ['Rajasthan and Gujarat', 'Gujarat and Rajasthan', 'Rajasthan and Madhya Pradesh', 'Maharashtra and Gujarat'],
       answer: 0,
-      explanation: 'Exact p. 37 GI Tags for Madhya Pradesh (8 items) & West Bengal (10 items)!',
-      hook: 'MP = Kutki/Baigani Arhar/Mandu Imli/Ratlami Garadu · WB = Shantiniketan Batik/Nolen Gur/Jolbhora Sandesh/Balagarh Boat.'
+      explanation: 'Jodhpur Mojari & Nagauri Ashwagandha = Rajasthan; Ambaji Mohanthal Prasad, Ambaji Marble, Unjha Jeera/Saunf & Pithora Painting = Gujarat.',
+      hook: 'RJ = Jodhpur Mojari / Nagauri Ashwagandha · Gujarat = Ambaji Mohanthal/Marble, Unjha Jeera, Pithora.'
     },
     {
-      id: 'ch13_q8', cat: 'gi_tags', catLabel: 'GI Tags 2025–26 (p. 37)', page: 'p. 37', badge: 'Core Fact',
-      text: 'Match these Southern & Northeast GI Tags (2025–26, p. 37):\n• Woraiyur Cotton Saree, Kavindapadi Nattu Sakkarai, Namakkal Soapstone Cookware, Ambasamudram Choppu Saman, Thooyamalli Rice\n• Ponduru Khadi\n• Tungbuk & Pumtong Pulit (traditional Lepcha instruments) | Dao (Blade)\n• Karbi Anglong Handloom, Bihu Pepa, Assam Bamboo | Sarinda instrument',
-      options: [
-        'Tamil Nadu | Andhra Pradesh | Sikkim (Lepcha) & Arunachal (Dao) | Assam & Tripura (Sarinda)',
-        'Kerala | Telangana | Nagaland & Mizoram | Assam & Manipur',
-        'Tamil Nadu | Karnataka | Sikkim & Nagaland | Meghalaya & Tripura',
-        'Andhra Pradesh | Tamil Nadu | Sikkim & Arunachal | Assam & Tripura'
-      ],
+      id: 'ch13_q10', cat: 'gi_tags', catLabel: 'GI Tags 2025–26 (p. 37)', page: 'p. 37', badge: null,
+      text: 'Which state received GI Tags for Nagdaman & Sitahi Kutki, Baigani Arhar, Indori Malvi Potato, Mandu Khurasani Imli, Ratlam Balam Kakdi & Ratlami Garadu?',
+      options: ['Madhya Pradesh', 'Chhattisgarh', 'Uttar Pradesh', 'Maharashtra'],
       answer: 0,
-      explanation: 'All Southern & NE GI Tags on p. 37 verified verbatim!',
-      hook: 'TN (Woraiyur/Namakkal/Thooyamalli) · AP (Ponduru Khadi) · Sikkim (Lepcha Tungbuk) · Arunachal (Dao) · Assam (Bihu Pepa) · Tripura (Sarinda).'
+      explanation: 'All 8 agri/food GI Tags (including Chhataria Paddy) belong to Madhya Pradesh!',
+      hook: 'MP GI Tags = Kutki · Baigani Arhar · Indori Malvi Potato · Mandu Khurasani Imli · Ratlami Garadu.'
     },
     {
-      id: 'ch13_q9', cat: 'cyclones', catLabel: 'Cyclones & Storms (p. 37)', page: 'p. 37', badge: 'BPSC Trap',
-      text: 'Match the FOUR major Bay of Bengal / Arabian Sea cyclones affecting India in 2025–26 with the countries that NAMED them (Ch. 15, p. 37):\n• Akvan (Nov 2026 — AP, Odisha)\n• Murasu (Oct–Nov 2026 — AP, TN, Telangana — meaning "War Drum")\n• Arnab (Oct 2026 — AP, Odisha, Puducherry, CG)\n• Shakhti (Oct 2025 — Arabian Sea, MH, Gujarat)',
-      options: [
-        'Akvan: Iran | Murasu: India | Arnab: Bangladesh | Shakhti: Sri Lanka',
-        'Akvan: Oman | Murasu: Sri Lanka | Arnab: India | Shakhti: Thailand',
-        'Akvan: Yemen | Murasu: India | Arnab: Maldives | Shakhti: Bangladesh',
-        'Akvan: Iran | Murasu: Myanmar | Arnab: Bangladesh | Shakhti: India'
-      ],
+      id: 'ch13_q11', cat: 'gi_tags', catLabel: 'GI Tags 2025–26 (p. 37)', page: 'p. 37', badge: null,
+      text: 'Which state received GI Tags for Shantiniketan Batik & Ektara, Banglar Nolen Gur, Jolbhora Sandesh, Balagarh Wooden Boat, Krishnanagar Clay Dolls & Darjeeling Mandarin Orange?',
+      options: ['West Bengal', 'Odisha', 'Assam', 'Tripura'],
       answer: 0,
-      explanation: 'Exact Indian Ocean cyclone names (p. 37): Akvan = Iran; Murasu ("War Drum") = INDIA; Arnab = Bangladesh; Shakhti = Sri Lanka! Also: Montha (Oct 2025, AP/Odisha/TN) = Thailand; Ditwah (Nov 2025, Sri Lanka & India) = Yemen.',
-      hook: 'India-hitting Cyclones: Akvan (Iran) · Murasu (INDIA, "War Drum") · Arnab (Bangladesh) · Montha (Thailand) · Shakhti (Sri Lanka) · Ditwah (Yemen).'
+      explanation: 'All 10 GI Tags (also Bankura Mecha Sandesh, Kanakchur Murmura, Cooch Behar Shitalpati) belong to West Bengal!',
+      hook: 'WB GI Tags = Shantiniketan Batik/Ektara · Nolen Gur · Jolbhora Sandesh · Balagarh Boat · Darjeeling Mandarin.'
     },
     {
-      id: 'ch13_q10', cat: 'cyclones', catLabel: 'Cyclones & Storms (p. 37)', page: 'p. 37', badge: 'Core Fact',
-      text: 'Match the remaining global Typhoons/Cyclones of 2025–26 (p. 37) with their naming countries:\n• Dujuan (Sep 2026, Japan) & Dolphin (Jul–Aug 2026, Japan/China)\n• Bavi (Jun–Jul 2026) & Halong (Oct 2025)\n• Gezani (Feb 2026 — Madagascar/Mozambique) & Narelle (Mar 2026 — W. Australia)\n• Ragasa (Sep 2025) & Typhoon Sinlaku (Apr 2026)',
+      id: 'ch13_q12', cat: 'gi_tags', catLabel: 'GI Tags 2025–26 (p. 37)', page: 'p. 37', badge: null,
+      text: 'Which states received GI Tags for Woraiyur Cotton Saree, Namakkal Soapstone Cookware & Thooyamalli Rice, and for Ponduru Khadi?',
+      options: ['Tamil Nadu and Andhra Pradesh', 'Kerala and Telangana', 'Tamil Nadu and Karnataka', 'Andhra Pradesh and Tamil Nadu'],
+      answer: 0,
+      explanation: 'Tamil Nadu = Woraiyur Cotton Saree, Kavindapadi Nattu Sakkarai, Namakkal Soapstone Cookware, Ambasamudram Choppu Saman & Thooyamalli Rice; Andhra Pradesh = Ponduru Khadi!',
+      hook: 'TN = Woraiyur Saree / Namakkal Soapstone / Thooyamalli Rice · AP = Ponduru Khadi.'
+    },
+    {
+      id: 'ch13_q13', cat: 'gi_tags', catLabel: 'GI Tags 2025–26 (p. 37)', page: 'p. 37', badge: null,
+      text: 'Which Northeast states received GI Tags for Lepcha instruments Tungbuk & Pumtong Pulit, Dao (Blade), Bihu Pepa & Karbi Anglong Handloom, and Sarinda instrument?',
       options: [
-        'Dujuan: China; Dolphin: Hong Kong | Bavi & Halong: Vietnam | Gezani: South Africa; Narelle: Australia | Ragasa: Philippines; Sinlaku: Micronesia',
-        'Dujuan: Japan; Dolphin: China | Bavi: Philippines | Gezani: Madagascar | Ragasa: Taiwan',
-        'Dujuan: China; Dolphin: Japan | Bavi: Thailand | Gezani: South Africa | Sinlaku: USA',
-        'Dujuan: South Korea; Dolphin: Hong Kong | Bavi & Halong: Vietnam | Gezani: Kenya | Ragasa: Philippines'
+        'Sikkim (Tungbuk), Arunachal Pradesh (Dao), Assam (Bihu Pepa/Karbi Anglong), and Tripura (Sarinda)',
+        'Nagaland, Mizoram, Assam, and Manipur',
+        'Sikkim, Nagaland, Meghalaya, and Tripura',
+        'Arunachal Pradesh, Sikkim, Assam, and Tripura'
       ],
       answer: 0,
-      explanation: 'All 14 cyclones/storms on p. 37 are now 100% covered!',
-      hook: 'Pacific/Global Storms: Dujuan (China) · Dolphin (HK) · Bavi & Halong (Vietnam) · Sinlaku (Micronesia) · Narelle (Aus) · Gezani (SA) · Ragasa (Philippines).'
+      explanation: 'Exact NE GI Tags on p. 37: Sikkim = Tungbuk & Pumtong Pulit; Arunachal = Dao; Assam = Karbi Anglong Handloom, Bihu Pepa & Assam Bamboo; Tripura = Sarinda!',
+      hook: 'Sikkim (Tungbuk) · Arunachal (Dao) · Assam (Bihu Pepa) · Tripura (Sarinda).'
+    },
+    {
+      id: 'ch13_q14', cat: 'cyclones', catLabel: 'Cyclones & Storms (p. 37)', page: 'p. 37', badge: 'BPSC Trap',
+      text: 'Which country named Cyclone "Murasu" (Oct–Nov 2026, hitting AP, TN & Telangana — meaning "War Drum"), and which country named Cyclone "Akvan" (Nov 2026, AP & Odisha)?',
+      options: ['India (Murasu) and Iran (Akvan)', 'Sri Lanka (Murasu) and Oman (Akvan)', 'India (Murasu) and Yemen (Akvan)', 'Bangladesh (Murasu) and Iran (Akvan)'],
+      answer: 0,
+      explanation: 'Murasu ("War Drum") was named by INDIA, and Akvan was named by IRAN!',
+      hook: 'Murasu ("War Drum") = named by INDIA · Akvan = named by IRAN.'
+    },
+    {
+      id: 'ch13_q15', cat: 'cyclones', catLabel: 'Cyclones & Storms (p. 37)', page: 'p. 37', badge: 'High Yield',
+      text: 'Which countries named Bay of Bengal / Arabian Sea cyclones "Arnab" (Oct 2026), "Shakhti" (Oct 2025, MH/Gujarat), "Montha" (Oct 2025), and "Ditwah" (Nov 2025)?',
+      options: [
+        'Bangladesh (Arnab), Sri Lanka (Shakhti), Thailand (Montha), and Yemen (Ditwah)',
+        'India (Arnab), Maldives (Shakhti), Myanmar (Montha), and Oman (Ditwah)',
+        'Bangladesh (Arnab), India (Shakhti), Thailand (Montha), and Iran (Ditwah)',
+        'Pakistan (Arnab), Sri Lanka (Shakhti), Thailand (Montha), and Yemen (Ditwah)'
+      ],
+      answer: 0,
+      explanation: 'Exact Indian Ocean cyclone namers (p. 37): Arnab = Bangladesh; Shakhti = Sri Lanka; Montha = Thailand; Ditwah = Yemen!',
+      hook: 'Arnab (Bangladesh) · Shakhti (Sri Lanka) · Montha (Thailand) · Ditwah (Yemen).'
+    },
+    {
+      id: 'ch13_q16', cat: 'cyclones', catLabel: 'Cyclones & Storms (p. 37)', page: 'p. 37', badge: null,
+      text: 'Which countries named Pacific Typhoons "Dujuan" (Sep 2026, Japan), "Dolphin" (Jul–Aug 2026), and "Bavi" & "Halong"?',
+      options: ['China (Dujuan), Hong Kong (Dolphin), and Vietnam (Bavi & Halong)', 'Japan, China, and Philippines', 'South Korea, Hong Kong, and Thailand', 'China, Taiwan, and Vietnam'],
+      answer: 0,
+      explanation: 'Dujuan = China; Dolphin = Hong Kong; Bavi & Halong = Vietnam!',
+      hook: 'Dujuan (China) · Dolphin (Hong Kong) · Bavi & Halong (Vietnam).'
+    },
+    {
+      id: 'ch13_q17', cat: 'cyclones', catLabel: 'Cyclones & Storms (p. 37)', page: 'p. 37', badge: null,
+      text: 'Which countries named Cyclones "Gezani" (Feb 2026, Madagascar/Mozambique) and "Narelle" (Mar 2026, Western Australia)?',
+      options: ['South Africa (Gezani) and Australia (Narelle)', 'Madagascar and New Zealand', 'Kenya and Australia', 'South Africa and Indonesia'],
+      answer: 0,
+      explanation: 'Gezani (Madagascar/Mozambique) was named by South Africa, and Narelle (W. Australia) was named by Australia.',
+      hook: 'Gezani = South Africa · Narelle = Australia.'
+    },
+    {
+      id: 'ch13_q18', cat: 'cyclones', catLabel: 'Cyclones & Storms (p. 37)', page: 'p. 37', badge: null,
+      text: 'Which countries named Typhoons "Ragasa" (Sep 2025) and "Sinlaku" (Apr 2026) listed in Ch. 15 (p. 37)?',
+      options: ['Philippines (Ragasa) and Micronesia (Sinlaku)', 'Taiwan and Japan', 'Philippines and USA', 'Vietnam and Micronesia'],
+      answer: 0,
+      explanation: 'Ragasa = Philippines; Sinlaku = Micronesia — completing all 14 cyclones/storms on p. 37!',
+      hook: 'Ragasa = Philippines · Sinlaku = Micronesia.'
     }
   ]
 });
