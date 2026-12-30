@@ -694,7 +694,7 @@
       ch.questions.map(q => ({ ...q, chapterId: ch.id, chapterTitle: ch.title, chapterNum: ch.chapterNumber, source: ch.source }))
     );
 
-    const STORAGE_KEY = 'bpsc72_hub_state_v2';
+    const STORAGE_KEY = 'bpsc72_hub_state_v3';
     const SRS_INTERVALS_DAYS = [0, 1, 3, 7, 14]; // Box 0 (missed/guess) -> 1d -> 3d -> 7d -> 14d
 
     let store = {
@@ -742,21 +742,36 @@
     };
 
     function loadStore() {
+      let migratedFromV2 = false;
       try {
-        const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('bpsc72_hub_state_v1');
+        const rawV3 = localStorage.getItem(STORAGE_KEY);
+        const rawOld = !rawV3 ? (localStorage.getItem('bpsc72_hub_state_v2') || localStorage.getItem('bpsc72_hub_state_v1')) : null;
+        const raw = rawV3 || rawOld;
         if (!raw) return;
         const p = JSON.parse(raw);
-        if (p.answers && typeof p.answers === 'object') store.answers = p.answers;
-        if (p.confidence && typeof p.confidence === 'object') store.confidence = p.confidence;
-        if (p.qTime && typeof p.qTime === 'object') store.qTime = p.qTime;
-        if (p.srs && typeof p.srs === 'object') store.srs = p.srs;
+        if (rawV3) {
+          if (p.answers && typeof p.answers === 'object') store.answers = p.answers;
+          if (p.confidence && typeof p.confidence === 'object') store.confidence = p.confidence;
+          if (p.qTime && typeof p.qTime === 'object') store.qTime = p.qTime;
+          if (p.srs && typeof p.srs === 'object') store.srs = p.srs;
+        } else {
+          // Options were permanently rebalanced A/B/C/D in v3: preserve sprint progress & flags, reset stale letter indices
+          migratedFromV2 = true;
+          if (p.answers && typeof p.answers === 'object') {
+            Object.keys(p.answers).forEach(id => { store.firstAttempted[id] = todayKey(); });
+          }
+        }
         if (Array.isArray(p.flagged)) store.flagged = p.flagged;
-        if (p.firstAttempted && typeof p.firstAttempted === 'object') store.firstAttempted = p.firstAttempted;
+        if (p.firstAttempted && typeof p.firstAttempted === 'object') store.firstAttempted = { ...store.firstAttempted, ...p.firstAttempted };
         if (typeof p.sprintStart === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(p.sprintStart)) store.sprintStart = p.sprintStart;
         if (typeof p.sprintDays === 'number' && p.sprintDays >= 1) store.sprintDays = p.sprintDays;
         if (typeof p.negativeMarking === 'boolean') store.negativeMarking = p.negativeMarking;
         if (typeof p.darkMode === 'boolean') store.darkMode = p.darkMode;
       } catch (e) {}
+      if (migratedFromV2) {
+        saveStore();
+        setTimeout(() => showToast('Options balanced A/B/C/D — Sprint & Flags preserved!'), 400);
+      }
       // Backfill firstAttempted for any answers recorded before tracker existed
       let backfilled = false;
       Object.keys(store.answers).forEach(id => {
