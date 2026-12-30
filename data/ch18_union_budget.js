@@ -51,13 +51,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Overview & Deficits",
       "page": "p. 40",
       "badge": "Numerical",
-      "text": "What is the total estimated expenditure (Total Budget Size) in Union Budget 2026–27?",
-      "options": [
-        "₹55,82,190 crore",
-        "₹53,47,315 crore",
-        "₹50,65,345 crore",
-        "₹48,20,512 crore"
-      ],
+      "text": "In Union Budget 2026–27, Capital Expenditure (Capex) increased by approximately what percentage over the previous year's Budget Estimate?",
+      "options": ["~5%", "~9%", "~14%", "~18%"],
       "answer": 1,
       "explanation": "Total Budget 2026–27 is ₹53,47,315 crore (53.5 lakh crore), split into Revenue Expenditure of ₹41,25,494 crore and Capital Expenditure of ₹12,21,821 crore (~₹12.2 lakh crore, ~9% higher than the previous ₹11.2 lakh crore BE).",
       "hook": "Total = 53.5 lakh cr (53,47,315); Capex = 12.2 lakh cr (12,21,821), up ~9%."
@@ -255,13 +250,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Infra, MSME & Energy",
       "page": "p. 41",
       "badge": "Numerical",
-      "text": "To encourage large cities to issue high-value Municipal Bonds, Budget 2026–27 proposes an incentive of ₹100 crore on a single bond issuance exceeding:",
-      "options": [
-        "₹1,000 crore",
-        "₹2,500 crore",
-        "₹500 crore",
-        "₹750 crore"
-      ],
+      "text": "In Union Budget 2026–27, the government proposed restructuring which two power-sector public financial institutions?",
+      "options": ["PFC and REC", "IREDA and NHPC", "NTPC and PGCIL", "SIDBI and NABARD"],
       "answer": 0,
       "explanation": "Cities issuing a single Municipal Bond of more than ₹1,000 crore will receive an incentive of ₹100 crore. Also proposed: restructuring of PFC and REC, and a committee on \"Banking for Viksit Bharat\".",
       "hook": "Municipal Bond = 10% kicker: ₹100 cr incentive on ₹1,000+ cr single bond."
@@ -352,13 +342,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Health, Agri & 16th FC",
       "page": "p. 42",
       "badge": "BPSC Trap",
-      "text": "Based on the 16th Finance Commission's recommendations, how much has the Centre allocated to states as Finance Commission grants for FY 2026–27?",
-      "options": [
-        "₹1.1 lakh crore",
-        "₹1.8 lakh crore",
-        "₹1.4 lakh crore",
-        "₹2.2 lakh crore"
-      ],
+      "text": "How many Northeastern states are covered under the Buddhist Circuit development scheme announced in Union Budget 2026–27?",
+      "options": ["4 states", "5 states", "6 states", "8 states"],
       "answer": 2,
       "explanation": "FY 2026–27 allocates ₹1.4 lakh crore as 16th Finance Commission grants to states. The Buddhist Circuit scheme covers 6 NE states: Arunachal Pradesh, Sikkim, Assam, Manipur, Mizoram, and Tripura.",
       "hook": "16th FC Grants = ₹1.4 lakh cr; Buddhist Circuit = 6 NE states (all NE except Meghalaya & Nagaland)."
@@ -539,14 +524,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Overview & Deficits",
       "page": "p. 40",
       "badge": "Numerical",
-      "text": "In Union Budget 2026–27, total estimated Capital Expenditure (Capex) has been pegged at approximately:",
-      "options": [
-        "₹12.22 lakh crore",
-        "₹13.10 lakh crore",
-        "₹11.11 lakh crore",
-        "₹11.55 lakh crore"
-      ],
-      "answer": 0,
+      "text": "In Union Budget 2026–27, approximately what percentage of total government expenditure is earmarked for Capital Expenditure (Capex)?",
+      "options": ["15.4%", "22.8%", "28.5%", "31.2%"],
+      "answer": 1,
       "explanation": "Total Receipts (₹53,47,315 cr) = Revenue Receipts ₹35,33,150 cr + Capital Receipts ₹18,14,165 cr. (Don't confuse with Expenditure: Revenue Exp ₹41,25,494 cr + Capex ₹12,21,821 cr!).",
       "hook": "Receipts: Rev 35.33L + Cap 18.14L | Expenditure: Rev 41.25L + Cap 12.21L."
     },

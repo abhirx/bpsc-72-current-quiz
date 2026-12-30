@@ -98,14 +98,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "GDP & Fiscal",
       "page": "p. 45",
       "badge": "Core Fact",
-      "text": "According to Economic Survey 2025–26, India's total gross GST collections in FY 2024–25 reached:",
-      "options": [
-        "₹20.2 lakh crore",
-        "₹19.8 lakh crore",
-        "₹22.1 lakh crore",
-        "₹24.5 lakh crore"
-      ],
-      "answer": 2,
+      "text": "According to Economic Survey 2025–26, gross GST collections in FY 2024–25 stood at what percentage of GDP?",
+      "options": ["3.2% of GDP", "4.0% of GDP", "4.8% of GDP", "5.5% of GDP"],
+      "answer": 1,
       "explanation": "SASCI provided ₹1.5 lakh crore in 50-year interest-free loans to states in FY25. Gross GST reached ₹22.1 lakh crore in FY25 (4% of GDP, up from ₹20.2 lakh cr in FY24; Apr–Dec 2025 was ₹17.4 lakh cr). Income tax return filers rose from 6.9 cr (FY22) to 9.2 cr (FY25).",
       "hook": "SASCI = ₹1.5L cr (50-yr 0% loan) · FY25 GST = ₹22.1L cr (4% GDP) · ITR filers = 9.2 cr."
     },
@@ -149,14 +144,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Banking & External",
       "page": "p. 46",
       "badge": "Numerical",
-      "text": "In FY 2024–25 (Economic Survey 2025–26), India's total exports (merchandise + services) reached a record high of:",
-      "options": [
-        "$825.3 billion",
-        "$854.1 billion",
-        "$802.5 billion",
-        "$778.2 billion"
-      ],
-      "answer": 0,
+      "text": "According to Economic Survey 2025–26, what was India's global share in Commercial Services exports in FY 2024–25?",
+      "options": ["1.8%", "3.1%", "4.3%", "5.6%"],
+      "answer": 2,
       "explanation": "FY 2024–25 record exports: Total = $825.3 billion (+6.1% YoY); Services = $387.6 billion (+13.6% YoY); Non-petroleum merchandise = $374.3 billion. India's global share: Merchandise 1.8%, Commercial Services 4.3%.",
       "hook": "FY25 Exports: Total $825.3B · Services $387.6B · Non-oil goods $374.3B."
     },
@@ -166,14 +156,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Banking & External",
       "page": "p. 46",
       "badge": "BPSC Trap",
-      "text": "India remained the world's largest recipient of remittances in FY 2024–25 with inflows of:",
-      "options": [
-        "$135.4 billion",
-        "$125.0 billion",
-        "$119.5 billion",
-        "$142.8 billion"
-      ],
-      "answer": 0,
+      "text": "According to Economic Survey 2025–26, India's Q2 FY 2025–26 Current Account Deficit (CAD) stood at approximately what percentage of GDP?",
+      "options": ["0.8% of GDP", "1.3% of GDP", "2.1% of GDP", "2.7% of GDP"],
+      "answer": 1,
       "explanation": "FY 2024–25 remittances rose to $135.4 billion (#1 globally). Forex reserves reached $701.4 billion on 16 Jan 2026 (covering ~11 months of imports & >94% of external debt). Q2 FY26 Current Account Deficit (CAD) was ~1.3% of GDP.",
       "hook": "Remittances = $135.4B (#1) · Forex = $701.4B (11m cover) · CAD = 1.3% GDP."
     },
@@ -319,14 +304,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Infra, Health & Jobs",
       "page": "p. 48",
       "badge": "BPSC Trap",
-      "text": "According to Economic Survey 2025–26, what historic financial milestone did India's power distribution companies (DISCOMs) achieve in FY 2025?",
-      "options": [
-        "Achieved 100% smart metering across every rural and urban feeder",
-        "Eliminated all cross-subsidies across agricultural electricity tariffs",
-        "Recorded a net profit after tax (PAT) of ₹2,701 crore for the first time",
-        "Reached 60% solar and wind share in annual electricity generation"
-      ],
-      "answer": 2,
+      "text": "According to Economic Survey 2025–26, Aggregate Technical and Commercial (AT&C) losses of Indian power DISCOMs declined from 22.62% (FY14) to what level in FY 2025?",
+      "options": ["11.80%", "15.04%", "18.45%", "19.90%"],
+      "answer": 1,
       "explanation": "DISCOMs posted a net profit (PAT) of ₹2,701 crore for the FIRST time in FY 2025, with AT&C losses dropping from 22.62% (FY14) to 15.04% (FY25). Renewable energy share in installed capacity reached ~49.83% (India is 3rd globally in total RE & solar capacity).",
       "hook": "Power: 509.74 GW · Gap = 0% · DISCOMs first-ever PAT ₹2,701 cr · RE share 49.83% (3rd globally)."
     },
@@ -659,14 +639,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "External, FDI & Inflation",
       "page": "p. 46",
       "badge": "Numerical",
-      "text": "According to Economic Survey 2025–26, what was India's gross FDI inflow during April–November 2025?",
-      "options": [
-        "$52.4 billion",
-        "$58.9 billion",
-        "$71.2 billion",
-        "$64.7 billion"
-      ],
-      "answer": 3,
+      "text": "According to Economic Survey 2025–26, India's foreign exchange reserves (as of 16 January 2026) provided import cover for approximately how many months?",
+      "options": ["7 months", "9 months", "11 months", "15 months"],
+      "answer": 2,
       "explanation": "During April–November 2025, India recorded gross FDI inflows of $64.7 billion.",
       "hook": "Gross FDI (Apr–Nov 2025) = $64.7 billion."
     },

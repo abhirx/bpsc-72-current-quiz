@@ -152,13 +152,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "2035–2040 Targets",
       "page": "p. 44",
       "badge": "Numerical",
-      "text": "By 2035, India aims to grow its Bio-economy to what target size?",
-      "options": [
-        "$300 billion",
-        "$691 billion",
-        "$500 billion",
-        "$850 billion"
-      ],
+      "text": "By which target year does India aim to grow its Bio-economy to $691 billion?",
+      "options": ["2030", "2035", "2040", "2047"],
       "answer": 1,
       "explanation": "2035 targets (p. 44): Bio-economy of $691 billion and an additional carbon sink of 3.5–4 billion tonnes CO2 equivalent.",
       "hook": "2035 = $691B Bio-economy · 3.5–4 Bt CO2 sink · Indian Space Station."

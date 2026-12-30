@@ -119,13 +119,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Agri, Infra, States & Bihar Econ",
       "page": "p. 184",
       "badge": "High Yield",
-      "text": "Under Pradhan Mantri Mudra Yojana (PMMY), what is the loan limit of the newly added fourth category, 'Tarun Plus'?",
-      "options": [
-        "₹5 lakh to ₹10 lakh",
-        "₹10 lakh to ₹20 lakh",
-        "₹10 lakh to ₹25 lakh",
-        "₹20 lakh to ₹50 lakh"
-      ],
+      "text": "What is the name of the newly added fourth loan category under Pradhan Mantri Mudra Yojana (PMMY)?",
+      "options": ["Kishore Plus", "Tarun Plus", "Shishu Plus", "Udyam Plus"],
       "answer": 1,
       "explanation": "PMMY's 4 categories are Shishu (up to ₹50K), Kishore (₹50K–₹5L), Tarun (₹5L–₹10L), and Tarun Plus (₹10L–₹20L).",
       "hook": "PMMY 'Tarun Plus' loan limit = ₹10 lakh to ₹20 lakh."
@@ -612,13 +607,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Agri, Infra, States & Bihar Econ",
       "page": "p. 190",
       "badge": "Numerical",
-      "text": "What is the approved Fair and Remunerative Price (FRP) for Sugarcane for the 2026–27 season?",
-      "options": [
-        "₹340 per quintal",
-        "₹355 per quintal",
-        "₹380 per quintal",
-        "₹365 per quintal"
-      ],
+      "text": "Which body formally approves the Fair and Remunerative Price (FRP) for Sugarcane in India?",
+      "options": ["Food Corporation of India", "Commission for Agricultural Costs and Prices", "NITI Aayog", "Cabinet Committee on Economic Affairs"],
       "answer": 3,
       "explanation": "CCEA approved Sugarcane FRP (2026–27) at ₹365/quintal and Kharif Common Paddy MSP at ₹2,441/quintal.",
       "hook": "2026–27 Sugarcane FRP = ₹365/qtl · Common Paddy MSP = ₹2,441/qtl."

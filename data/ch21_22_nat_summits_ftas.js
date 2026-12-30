@@ -271,13 +271,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "India's FTAs & Trade Pacts (p. 51)",
       "page": "p. 51",
       "badge": "High Yield",
-      "text": "Under the India–New Zealand Comprehensive FTA (2026), what long-term investment commitment into India was agreed?",
-      "options": [
-        "$10 billion",
-        "$15 billion",
-        "$25 billion",
-        "$20 billion"
-      ],
+      "text": "Which country signed a Comprehensive FTA with India (effective October 2026) eliminating 100% tariffs on Indian exports?",
+      "options": ["Australia", "Canada", "United Kingdom", "New Zealand"],
       "answer": 3,
       "explanation": "Effective 20 October 2026, the India–New Zealand FTA eliminates 100% tariffs on Indian exports, expands work visas, and commits $20 billion in investments into India.",
       "hook": "India–New Zealand FTA (Oct 2026) = 100% tariff elimination + $20B investment."
@@ -339,14 +334,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "India's FTAs & Trade Pacts (p. 51)",
       "page": "p. 51",
       "badge": "High Yield",
-      "text": "Under the India–EFTA Trade and Economic Partnership Agreement (TEPA), what binding FDI commitment did EFTA nations make over 15 years?",
-      "options": [
-        "$50 billion",
-        "$75 billion",
-        "$125 billion",
-        "$100 billion"
-      ],
-      "answer": 3,
+      "text": "Under the India–EFTA Trade and Economic Partnership Agreement (TEPA), how many direct jobs are targeted in India over 15 years?",
+      "options": ["5 lakh jobs", "10 lakh jobs", "15 lakh jobs", "20 lakh jobs"],
+      "answer": 1,
       "explanation": "EFTA countries committed $100 billion in FDI and 10 lakh direct jobs in India over 15 years under TEPA.",
       "hook": "India–EFTA TEPA = $100 billion FDI & 10 lakh jobs over 15 years."
     },

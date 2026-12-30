@@ -395,13 +395,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "National & Bihar (p. 100)",
       "page": "p. 100",
       "badge": "Numerical",
-      "text": "According to India's first National Household Travel Survey (NSO), what is the average monthly commuting expense of an Indian worker?",
-      "options": [
-        "₹612",
-        "₹950",
-        "₹785",
-        "₹1,044"
-      ],
+      "text": "According to India's first National Household Travel Survey (NSO), what percentage share of work commutes is accounted for by two-wheelers?",
+      "options": ["31.4%", "36.8%", "42.6%", "49.2%"],
       "answer": 2,
       "explanation": "NHTS (NSO) found average monthly commute spend of ₹785 (Urban ₹1,044, Rural ₹612), with two-wheelers as the top mode (42.6%).",
       "hook": "NHTS Commute = ₹785 avg (Urban ₹1,044 / Rural ₹612)."

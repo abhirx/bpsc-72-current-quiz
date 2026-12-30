@@ -500,16 +500,11 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Economy, Tech & Defence",
       "page": "p. 10",
       "badge": "Numerical",
-      "text": "What record value did India's seafood exports reach in FY 2025–26?",
-      "options": [
-        "$7.12 billion",
-        "$8.46 billion",
-        "$9.25 billion",
-        "$6.80 billion"
-      ],
+      "text": "Which two public sector enterprises formed the joint venture setting up India's first commercial Coal-to-Ammonium Nitrate project at Jharsuguda, Odisha?",
+      "options": ["NTPC and GAIL", "BHEL and Coal India", "IOCL and ONGC", "SAIL and NMDC"],
       "answer": 1,
-      "explanation": "India's seafood exports reached an all-time high of $8.46 billion in FY 2025–26, with the USA as the largest importer by value.",
-      "hook": "FY 2025–26 Seafood Exports = $8.46 billion (USA #1 by value)."
+      "explanation": "BHEL and Coal India Limited formed the joint venture establishing India's first commercial Coal-to-Ammonium Nitrate project at Jharsuguda, Odisha (Edu Teria p. 10).",
+      "hook": "1st Coal-to-Ammonium Nitrate JV (Jharsuguda) = BHEL + Coal India."
     }
   ]
 });

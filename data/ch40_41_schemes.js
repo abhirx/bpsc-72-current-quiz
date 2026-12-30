@@ -47,14 +47,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Central Schemes (p. 105)",
       "page": "p. 105",
       "badge": "BPSC Trap",
-      "text": "Under MoRTH's 'PM-RAHAT' scheme, what cashless medical benefit is provided to road accident victims?",
-      "options": [
-        "Up to ₹1 lakh for 5 days",
-        "Up to ₹1.5 lakh for 7 days",
-        "Up to ₹2.5 lakh for 10 days",
-        "Up to ₹5 lakh for 14 days"
-      ],
-      "answer": 1,
+      "text": "Under MoRTH's 'PM-RAHAT' scheme, for how many maximum days are road accident victims entitled to cashless medical treatment?",
+      "options": ["3 days", "5 days", "7 days", "14 days"],
+      "answer": 2,
       "explanation": "PM-RAHAT provides cashless treatment up to ₹1.5 lakh for up to 7 days via the Motor Vehicle Accident Fund.",
       "hook": "PM-RAHAT (MoRTH) = ₹1.5 lakh cashless for 7 days."
     },
@@ -180,13 +175,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Bihar State Schemes (p. 108)",
       "page": "p. 108",
       "badge": "Bihar Special",
-      "text": "Under 'Bihar Ki Beti Startup Challenge Yojana', what financial grant range is offered to up to 2,100 young women?",
-      "options": [
-        "₹25,000 to ₹1,00,000",
-        "₹1,00,000 to ₹5,00,000",
-        "₹50,000 to ₹2,00,000",
-        "₹2,00,000 to ₹10,00,000"
-      ],
+      "text": "How many female students and young women are targeted under the 'Bihar Ki Beti Startup Challenge Yojana' (2026–27 to 2029–30)?",
+      "options": ["1,000 women", "1,500 women", "2,100 women", "3,500 women"],
       "answer": 2,
       "explanation": "Bihar Ki Beti Startup Challenge Yojana (2026–27 to 2029–30) offers ₹50,000 to ₹2,00,000 to up to 2,100 female students and young women.",
       "hook": "Bihar Ki Beti Startup = 2,100 women · ₹50,000 to ₹2,00,000."
@@ -197,13 +187,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Bihar State Schemes (p. 108)",
       "page": "p. 108",
       "badge": "Bihar Special",
-      "text": "What non-repayable seed grant is provided to eligible low-income families under the Bihar Laghu Udyami Yojana (BLUY)?",
-      "options": [
-        "₹1,00,000",
-        "₹1,50,000",
-        "₹5,00,000",
-        "₹2,00,000"
-      ],
+      "text": "Which Bihar scheme provides a non-repayable seed grant to eligible low-income families to start micro-enterprises?",
+      "options": ["Bihar Yuva Udyami Yojana", "Bihar Mahila Rozgar Yojana", "Bihar Gramin Swavalamban Yojana", "Bihar Laghu Udyami Yojana"],
       "answer": 3,
       "explanation": "BLUY provides a ₹2,00,000 non-repayable seed grant to families with monthly income below ₹6,000.",
       "hook": "Bihar Laghu Udyami Yojana (BLUY) = ₹2 lakh non-repayable grant."
@@ -214,13 +199,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Bihar State Schemes (p. 108)",
       "page": "p. 108",
       "badge": "Bihar Special",
-      "text": "Under Bihar's Mukhyamantri Prakhand Parivahan Yojana (MPPY), what subsidy is provided for purchasing buses connecting blocks to district headquarters?",
-      "options": [
-        "₹5,00,000",
-        "₹2,00,000",
-        "₹3,00,000",
-        "₹10,00,000"
-      ],
+      "text": "Which Bihar scheme provides a bus-purchase subsidy to strengthen public transport connecting blocks to district headquarters?",
+      "options": ["Mukhyamantri Prakhand Parivahan Yojana", "Mukhyamantri Gramin Sadak Parivahan Yojana", "Mukhyamantri Zila Sampark Bus Yojana", "Mukhyamantri Jan Parivahan Yojana"],
       "answer": 0,
       "explanation": "MPPY provides a ₹5,00,000 bus purchase subsidy to strengthen block-to-district headquarters public transport.",
       "hook": "Bihar MPPY = ₹5 lakh bus subsidy."
@@ -243,13 +223,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Bihar State Schemes (p. 108)",
       "page": "p. 108",
       "badge": "Bihar Special",
-      "text": "What graduation DBT incentive is provided to female graduates under Bihar's Mukhyamantri Kanya Utthan Yojana?",
-      "options": [
-        "₹25,000",
-        "₹35,000",
-        "₹50,000",
-        "₹1,00,000"
-      ],
+      "text": "Which Bihar flagship scheme provides direct benefit transfer (DBT) incentives to female graduates in the state?",
+      "options": ["Mukhyamantri Balika Protsahan Yojana", "Mukhyamantri Beti Shiksha Yojana", "Mukhyamantri Kanya Utthan Yojana", "Mukhyamantri Mahila Samman Yojana"],
       "answer": 2,
       "explanation": "Mukhyamantri Kanya Utthan Yojana provides ₹50,000 via DBT to female graduates in Bihar. Also on p. 108: Bihar Heli Tourism & Air Tourism Seva Yojana 2026.",
       "hook": "Bihar Kanya Utthan (Graduation) = ₹50,000 DBT."
