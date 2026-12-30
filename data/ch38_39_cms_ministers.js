@@ -2,8 +2,8 @@ window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
 window.BPSC_CHAPTERS.push({
   "id": "ch38_39_cms_ministers",
   "chapterNumber": 38,
-  "title": "CMs, Governors, Union Ministers & Scheme Dates",
-  "subtitle": "Ch. 38–39: Updated Dec 2026 CMs/Governors (Bihar Samrat Choudhary!), Union Cabinet & Scheme Launch Dates",
+  "title": "CMs, Governors & Union Ministers",
+  "subtitle": "Ch. 38–39: Updated Dec 2026 CMs/Governors (Bihar Samrat Choudhary!) & 18th Lok Sabha Union Cabinet",
   "source": "Edu Teria डेढ़ वार्षिकी 2026 · pp. 103–104",
   "categories": [
     {
@@ -13,131 +13,212 @@ window.BPSC_CHAPTERS.push({
     {
       "id": "union_min",
       "label": "18th LS Ministers (p. 104)"
-    },
-    {
-      "id": "launch_dates",
-      "label": "Scheme Launch Dates (p. 104)"
     }
   ],
   "questions": [
     {
-      "id": "ch38_q1",
+      "id": "ch38_q01",
       "cat": "cms_govs",
       "catLabel": "CMs & Governors (p. 103)",
       "page": "p. 103",
-      "badge": "BPSC Trap",
-      "text": "MUST-KNOW 2026 BIHAR UPDATE! According to Edu Teria (Dec 2026, p. 103), who are the Chief Minister and Governor of BIHAR?",
+      "badge": "Bihar Special",
+      "text": "According to Edu Teria (December 2026), who is the 24th Chief Minister of Bihar?",
       "options": [
-        "Chief Minister: Samrat Choudhary | Governor: Rajendra Vishwanath Arlekar",
-        "Chief Minister: Nitish Kumar | Governor: Arif Mohammad Khan",
-        "Chief Minister: Samrat Choudhary (24th)| Governor: Lt. Gen. Syed Ata Hasnain (43rd)",
-        "Chief Minister: Vijay Kumar Sinha | Governor: Lt. Gen. Syed Ata Hasnain"
-      ],
-      "answer": 2,
-      "explanation": "CRITICAL DEC 2026 BIHAR UPDATE (p. 103): CM of Bihar = Samrat Choudhary (24th); Governor of Bihar = Lt. Gen. Syed Ata Hasnain (43rd)! Also note: former Bihar Speaker Nand Kishore Yadav is Governor of Nagaland!",
-      "hook": "Bihar (Dec 2026): CM = Samrat Choudhary (24th) · Governor = Lt. Gen. Syed Ata Hasnain (43rd) · Nagaland Gov = Nand Kishore Yadav!"
-    },
-    {
-      "id": "ch38_q2",
-      "cat": "cms_govs",
-      "catLabel": "CMs & Governors (p. 103)",
-      "page": "p. 103",
-      "badge": "BPSC Trap",
-      "text": "Match these MAJOR 2026 Chief Minister & Governor changes in East & South India (p. 103):\n• West Bengal\n• Tamil Nadu\n• Keralam\n• Karnataka",
-      "options": [
-        "WB: Mamata Banerjee | TN: M.K. Stalin | Kerala: Pinarayi Vijayan | Karnataka: Siddaramaiah",
-        "WB: Suvendu Adhikari | TN: Edappadi Palaniswami | Keralam: V.D. Satheesan | Karnataka: Basavaraj Bommai",
-        "WB: CM Suvendu Adhikari, Gov R.N. Ravi | TN: CM C. Joseph Vijay, Gov Rajendra Vishwanath Arlekar | Keralam: CM V.D. Satheesan, Gov Om Prakash Mathur | Karnataka: CM D.K. Shivakumar, Gov Dr. Sudha Yadav",
-        "WB: R.N. Ravi | TN: C. Joseph Vijay | Keralam: Arif Mohammad Khan | Karnataka: D.K. Shivakumar"
-      ],
-      "answer": 2,
-      "explanation": "HUGE 2026 STATE UPDATES on p. 103: WB (CM Suvendu Adhikari, Gov R.N. Ravi), TN (CM C. Joseph Vijay, Gov Rajendra Vishwanath Arlekar), Keralam (CM V.D. Satheesan, Gov Om Prakash Mathur), Karnataka (CM D.K. Shivakumar, Gov Dr. Sudha Yadav), Odisha (CM Mohan Charan Majhi, Gov Braj Mohan Ram), Telangana (CM Revanth Reddy, Gov Shiv Pratap Shukla), Jharkhand (CM Hemant Soren, Gov Santosh Kumar Gangwar).",
-      "hook": "2026 Big State Flips: WB Suvendu Adhikari · TN C. Joseph Vijay · Keralam V.D. Satheesan · Karnataka D.K. Shivakumar!"
-    },
-    {
-      "id": "ch38_q3",
-      "cat": "cms_govs",
-      "catLabel": "CMs & Governors (p. 103)",
-      "page": "p. 103",
-      "badge": "Core Fact",
-      "text": "Match these Northeast, North & UT Chief Ministers / LGs as of Dec 2026 (p. 103):\n• Manipur & Nagaland\n• Delhi & Ladakh\n• Himachal Pradesh & Uttarakhand\n• Andaman & Nicobar Islands (Capital: Sri Vijaya Puram)",
-      "options": [
-        "Manipur: CM Yumnam Khemchand Singh, Gov Ajay Kumar Bhalla; Nagaland: CM Neiphiu Rio, Gov Nand Kishore Yadav| Delhi: CM Rekha Gupta, LG Taranjit Singh Sandhu; Ladakh: LG Vinay Kumar Saxena| HP: CM Sukhvinder Sukhu, Gov Kavinder Gupta; UK: CM Pushkar Dhami, Gov Dr. Dhal Singh Bisen| A&N: LG Dinesh Sharma",
-        "Manipur: Yumnam Khemchand | Delhi: Rekha Gupta, LG V.K. Saxena | A&N: Devendra Kumar Joshi",
-        "Manipur: N. Biren Singh | Delhi: Atishi, LG V.K. Saxena | Ladakh: B.D. Mishra",
-        "Manipur: Ajay Bhalla | Delhi: Parvesh Verma | HP: Shiv Pratap Shukla | A&N: Praful Patel"
+        "Samrat Choudhary",
+        "Nitish Kumar",
+        "Vijay Kumar Sinha",
+        "Tejashwi Yadav"
       ],
       "answer": 0,
-      "explanation": "All exact Dec 2026 updates on p. 103! Also: Sikkim Gov = Dushyant Gautam; Mizoram Gov = Gen. V.K. Singh; Haryana Gov = Prof. Ashim Kumar Ghosh; Maharashtra Gov = Jishnu Dev Varma; Goa Gov = Pusapati Ashok Gajapathi Raju; J&K CM = Omar Abdullah, LG = Manoj Sinha; Puducherry CM = N. Rangasamy, LG = Dr. K. Kailashnathan.",
-      "hook": "2026 UTs/NE: Delhi = Rekha Gupta + LG Taranjit Sandhu · Ladakh = LG Vinay Kumar Saxena · A&N = LG Dinesh Sharma · Manipur CM = Yumnam Khemchand."
+      "explanation": "Samrat Choudhary serves as the 24th Chief Minister of Bihar as of December 2026.",
+      "hook": "Bihar 24th Chief Minister (Dec 2026) = Samrat Choudhary."
     },
     {
-      "id": "ch38_q4",
-      "cat": "union_min",
-      "catLabel": "18th LS Ministers (p. 104)",
-      "page": "p. 104",
-      "badge": "BPSC Trap",
-      "text": "Match BIHAR's FOUR Union Cabinet Ministers in the 18th Lok Sabha Council of Ministers (Ch. 39, p. 104) with their exact portfolios:\n• Rajiv Ranjan Singh (Lalan Singh)\n• Giriraj Singh\n• Chirag Paswan\n• Jitan Ram Manjhi",
+      "id": "ch38_q02",
+      "cat": "cms_govs",
+      "catLabel": "CMs & Governors (p. 103)",
+      "page": "p. 103",
+      "badge": "Bihar Special",
+      "text": "Who is the 43rd Governor of Bihar as of December 2026?",
       "options": [
-        "Lalan Singh: Panchayati Raj | Giriraj Singh: Agriculture | Chirag Paswan: Youth Affairs | Manjhi: MSME",
-        "Lalan Singh: Railways | Giriraj Singh: Rural Development | Chirag Paswan: Civil Aviation | Manjhi: Social Justice",
-        "Lalan Singh: Jal Shakti | Giriraj Singh: Textiles | Chirag Paswan: Food Processing | Manjhi: Tribal Affairs",
-        "Lalan Singh: Panchayati Raj + Fisheries, Animal Husbandry & Dairying | Giriraj Singh: Textiles | Chirag Paswan: Food Processing Industries | Jitan Ram Manjhi: MSME"
+        "Arif Mohammad Khan",
+        "Lt. Gen. Syed Ata Hasnain",
+        "Rajendra Vishwanath Arlekar",
+        "Nand Kishore Yadav"
+      ],
+      "answer": 1,
+      "explanation": "Lt. Gen. Syed Ata Hasnain serves as the 43rd Governor of Bihar.",
+      "hook": "Bihar 43rd Governor (Dec 2026) = Lt. Gen. Syed Ata Hasnain."
+    },
+    {
+      "id": "ch38_q03",
+      "cat": "cms_govs",
+      "catLabel": "CMs & Governors (p. 103)",
+      "page": "p. 103",
+      "badge": "Bihar Special",
+      "text": "Former Bihar Assembly Speaker Nand Kishore Yadav was appointed Governor of which state?",
+      "options": [
+        "Jharkhand",
+        "Odisha",
+        "Nagaland",
+        "Manipur"
+      ],
+      "answer": 2,
+      "explanation": "Nand Kishore Yadav serves as the Governor of Nagaland (with Neiphiu Rio as Chief Minister).",
+      "hook": "Nagaland Governor = Nand Kishore Yadav (former Bihar Speaker)."
+    },
+    {
+      "id": "ch38_q04",
+      "cat": "cms_govs",
+      "catLabel": "CMs & Governors (p. 103)",
+      "page": "p. 103",
+      "badge": "High Yield",
+      "text": "Who assumed office as Chief Minister of West Bengal (with R.N. Ravi as Governor) in 2026?",
+      "options": [
+        "Mamata Banerjee",
+        "Dilip Ghosh",
+        "Sukanta Majumdar",
+        "Suvendu Adhikari"
       ],
       "answer": 3,
-      "explanation": "All 4 Bihar Union Cabinet Ministers verified on p. 104! Also note key update on p. 104: Pralhad Joshi holds additional charge of Education Ministry (alongside Consumer Affairs/Food & MNRE)!",
-      "hook": "Bihar Union Cabinet (4): Lalan Singh (Panchayati Raj+Fisheries) · Giriraj (Textiles) · Chirag (Food Processing) · Manjhi (MSME)."
+      "explanation": "Suvendu Adhikari became Chief Minister of West Bengal, with R.N. Ravi serving as Governor.",
+      "hook": "West Bengal (Dec 2026): CM Suvendu Adhikari · Governor R.N. Ravi."
     },
     {
-      "id": "ch38_q5",
+      "id": "ch38_q05",
+      "cat": "cms_govs",
+      "catLabel": "CMs & Governors (p. 103)",
+      "page": "p. 103",
+      "badge": "High Yield",
+      "text": "Who assumed office as Chief Minister of Tamil Nadu (with Rajendra Vishwanath Arlekar as Governor) in 2026?",
+      "options": [
+        "C. Joseph Vijay",
+        "M.K. Stalin",
+        "Edappadi K. Palaniswami",
+        "K. Annamalai"
+      ],
+      "answer": 0,
+      "explanation": "C. Joseph Vijay assumed office as Chief Minister of Tamil Nadu, with Rajendra Vishwanath Arlekar as Governor.",
+      "hook": "Tamil Nadu (Dec 2026): CM C. Joseph Vijay · Governor R.V. Arlekar."
+    },
+    {
+      "id": "ch38_q06",
+      "cat": "cms_govs",
+      "catLabel": "CMs & Governors (p. 103)",
+      "page": "p. 103",
+      "badge": "High Yield",
+      "text": "Who assumed office as Chief Minister of Keralam (with Om Prakash Mathur as Governor) in 2026?",
+      "options": [
+        "Pinarayi Vijayan",
+        "V.D. Satheesan",
+        "Ramesh Chennithala",
+        "Shashi Tharoor"
+      ],
+      "answer": 1,
+      "explanation": "V.D. Satheesan became Chief Minister of Keralam, with Om Prakash Mathur serving as Governor.",
+      "hook": "Keralam (Dec 2026): CM V.D. Satheesan · Governor Om Prakash Mathur."
+    },
+    {
+      "id": "ch38_q07",
+      "cat": "cms_govs",
+      "catLabel": "CMs & Governors (p. 103)",
+      "page": "p. 103",
+      "badge": "High Yield",
+      "text": "Who serves as Chief Minister of Karnataka (with Dr. Sudha Yadav as Governor) as of December 2026?",
+      "options": [
+        "Siddaramaiah",
+        "Basavaraj Bommai",
+        "D.K. Shivakumar",
+        "H.D. Kumaraswamy"
+      ],
+      "answer": 2,
+      "explanation": "D.K. Shivakumar serves as Chief Minister of Karnataka, with Dr. Sudha Yadav as Governor.",
+      "hook": "Karnataka (Dec 2026): CM D.K. Shivakumar · Governor Dr. Sudha Yadav."
+    },
+    {
+      "id": "ch38_q08",
+      "cat": "cms_govs",
+      "catLabel": "CMs & Governors (p. 103)",
+      "page": "p. 103",
+      "badge": "Core Fact",
+      "text": "Who serves as the Chief Minister of Delhi (with Taranjit Singh Sandhu as Lieutenant Governor)?",
+      "options": [
+        "Atishi",
+        "Parvesh Verma",
+        "Vijender Gupta",
+        "Rekha Gupta"
+      ],
+      "answer": 3,
+      "explanation": "Rekha Gupta serves as Chief Minister of Delhi, with Taranjit Singh Sandhu as Lieutenant Governor. (Ladakh LG = Vinay Kumar Saxena; A&N LG = Dinesh Sharma; Manipur CM = Yumnam Khemchand Singh).",
+      "hook": "Delhi (Dec 2026): CM Rekha Gupta · LG Taranjit Singh Sandhu."
+    },
+    {
+      "id": "ch38_q09",
       "cat": "union_min",
       "catLabel": "18th LS Ministers (p. 104)",
       "page": "p. 104",
-      "badge": "Core Fact",
-      "text": "Match these key Union Cabinet Ministers & dual portfolios on p. 104:\n• Shivraj Singh Chouhan & Manohar Lal Khattar\n• Ashwini Vaishnaw & Kiren Rijiju\n• H.D. Kumaraswamy & Kinjarapu Rammohan Naidu\n• Gajendra Singh Shekhawat & C.R. Patil",
+      "badge": "Bihar Special",
+      "text": "Which portfolio does Bihar's Union Cabinet Minister Rajiv Ranjan Singh (Lalan Singh) hold in the 18th Lok Sabha Council of Ministers?",
       "options": [
-        "Chouhan: Agriculture + Rural Dev; Khattar: Housing/Urban + Power | Vaishnaw: Railways + I&B + Electronics/IT; Rijiju: Parliamentary + Minority Affairs | Kumaraswamy: Heavy Industries + Steel; Rammohan Naidu: Civil Aviation | Shekhawat: Culture + Tourism; C.R. Patil: Jal Shakti",
-        "Chouhan: Agriculture + Rural Dev | Rijiju: Law | Kumaraswamy: Steel | C.R. Patil: Housing",
-        "Chouhan: Agriculture | Khattar: Power only | Kumaraswamy: Mines | Shekhawat: Jal Shakti",
-        "Chouhan: Food Processing | Vaishnaw: Telecom | Rammohan Naidu: Ports | C.R. Patil: Environment"
+        "Panchayati Raj and Fisheries, Animal Husbandry & Dairying",
+        "Rural Development and Agriculture",
+        "Food Processing Industries",
+        "Micro, Small and Medium Enterprises"
       ],
       "answer": 0,
-      "explanation": "All verified on p. 104! Also: Mansukh Mandaviya (Labour + Youth Affairs/Sports), J.P. Nadda (Health + Chemicals & Fertilizers), Jyotiraditya Scindia (Communications + DoNER), Annapurna Devi (Women & Child Dev), G. Kishan Reddy (Coal + Mines), Bhupender Yadav (MoEFCC), Jual Oram (Tribal Affairs), Hardeep Singh Puri (Petroleum), Sarbananda Sonowal (Ports/Shipping), Dr. Virendra Kumar (Social Justice).",
-      "hook": "Key Dual Portfolios: Chouhan (Agri+Rural) · Khattar (MoHUA+Power) · Vaishnaw (Rail+I&B+MeitY) · Pralhad Joshi (Education addl + Food + MNRE)."
+      "explanation": "Rajiv Ranjan Singh (Lalan Singh) holds Panchayati Raj and Fisheries, Animal Husbandry & Dairying. Bihar's 4th Cabinet Minister Giriraj Singh holds Textiles.",
+      "hook": "Lalan Singh = Panchayati Raj + Fisheries, Animal Husbandry & Dairying."
     },
     {
-      "id": "ch38_q6",
-      "cat": "launch_dates",
-      "catLabel": "Scheme Launch Dates (p. 104)",
+      "id": "ch38_q10",
+      "cat": "union_min",
+      "catLabel": "18th LS Ministers (p. 104)",
+      "page": "p. 104",
+      "badge": "Bihar Special",
+      "text": "Which portfolio does Bihar's Union Cabinet Minister Jitan Ram Manjhi hold?",
+      "options": [
+        "Textiles",
+        "Micro, Small and Medium Enterprises",
+        "Food Processing Industries",
+        "Social Justice and Empowerment"
+      ],
+      "answer": 1,
+      "explanation": "Jitan Ram Manjhi is the Union Minister for Micro, Small and Medium Enterprises (MSME).",
+      "hook": "Jitan Ram Manjhi = Union Minister of MSME."
+    },
+    {
+      "id": "ch38_q11",
+      "cat": "union_min",
+      "catLabel": "18th LS Ministers (p. 104)",
+      "page": "p. 104",
+      "badge": "Bihar Special",
+      "text": "Which portfolio does Bihar's Union Cabinet Minister Chirag Paswan hold?",
+      "options": [
+        "Textiles",
+        "Youth Affairs and Sports",
+        "Food Processing Industries",
+        "Civil Aviation"
+      ],
+      "answer": 2,
+      "explanation": "Chirag Paswan is the Union Minister for Food Processing Industries.",
+      "hook": "Chirag Paswan = Food Processing Industries · Giriraj Singh = Textiles."
+    },
+    {
+      "id": "ch38_q12",
+      "cat": "union_min",
+      "catLabel": "18th LS Ministers (p. 104)",
       "page": "p. 104",
       "badge": "BPSC Trap",
-      "text": "Match the THREE newest 2025 Central Schemes at the bottom of the Launch Dates table on p. 104:\n• PM Viksit Bharat Rozgar Yojana\n• PM-SETU Yojana\n• PM Dhan-Dhaanya Krishi Yojana",
+      "text": "Which Union Minister holds additional charge of the Ministry of Education (alongside Consumer Affairs, Food & Public Distribution and MNRE) as of December 2026?",
       "options": [
-        "PM Viksit Bharat Rozgar: 1 July 2025 | PM-SETU: 4 October 2025 | PM Dhan-Dhaanya: 24 February 2025",
-        "PM Viksit Bharat Rozgar: 1 August 2025 | PM-SETU: 4 October 2025 | PM Dhan-Dhaanya Krishi: 11 October 2025",
-        "PM Viksit Bharat Rozgar: 1 August 2025 | PM-SETU: 11 October 2025 | PM Dhan-Dhaanya: 4 October 2025",
-        "PM Viksit Bharat Rozgar: 15 August 2025 | PM-SETU: 2 October 2025 | PM Dhan-Dhaanya: 1 November 2025"
+        "Dharmendra Pradhan",
+        "Ashwini Vaishnaw",
+        "Shivraj Singh Chouhan",
+        "Pralhad Joshi"
       ],
-      "answer": 1,
-      "explanation": "Exact 2025 launch dates on p. 104: PM Viksit Bharat Rozgar = 1 Aug 2025; PM-SETU = 4 Oct 2025; PM Dhan-Dhaanya Krishi Yojana = 11 Oct 2025!",
-      "hook": "2025 Launch Trio: Viksit Bharat Rozgar (1 Aug) → PM-SETU (4 Oct) → Dhan-Dhaanya Krishi (11 Oct)."
-    },
-    {
-      "id": "ch38_q7",
-      "cat": "launch_dates",
-      "catLabel": "Scheme Launch Dates (p. 104)",
-      "page": "p. 104",
-      "badge": "Numerical",
-      "text": "Match these classic BPSC-favourite Central Scheme launch dates from p. 104:\n• PM Jan Dhan Yojana & Swachh Bharat Mission\n• Beti Bachao Beti Padhao & PM Mudra Yojana\n• PM Ujjwala Yojana & Ayushman Bharat (PM-JAY)\n• PM-KISAN & PM Vishwakarma Yojana",
-      "options": [
-        "PMJDY: 28 Aug 2014 | BBBP: 21 Jan 2015 | PM-JAY: 25 Sep 2018 | Vishwakarma: 15 Nov 2023",
-        "PMJDY: 28 Aug 2014; SBM: 2 Oct 2014 | BBBP: 22 Jan 2015; Mudra: 8 Apr 2015 | Ujjwala: 1 May 2016; PM-JAY: 23 Sep 2018 | PM-KISAN: 24 Feb 2019; PM Vishwakarma: 17 Sep 2023",
-        "PMJDY: 15 Aug 2014 | Mudra: 9 May 2015 | Ujjwala: 10 Aug 2021 | PM-KISAN: 1 Feb 2019",
-        "PMJDY: 2 Oct 2014 | Mudra: 8 Apr 2015 | Ujjwala: 1 May 2016 | PM-KISAN: 24 Feb 2020"
-      ],
-      "answer": 1,
-      "explanation": "All exact launch dates on p. 104! Also remember: Make in India (25 Sep 2014), UJALA (5 Jan 2015), HRIDAY (21 Jan 2015), APY/PMJJBY/PMSBY (9 May 2015), Smart City & AMRUT (25 Jun 2015), Digital India (1 Jul 2015), Startup India (16 Jan 2016), Ujjwala 2.0 (10 Aug 2021), PM Gati Shakti (13 Oct 2021), Mission LiFE (20 Oct 2022), Agnipath (14 Jun 2022), Amrit Dharohar (5 Jun 2023), PM-JANMAN (15 Nov 2023), PM Suryodaya (13 Feb 2024).",
-      "hook": "Classic Dates: PMJDY 28 Aug 14 · BBBP 22 Jan 15 · Mudra 8 Apr 15 · Ujjwala 1 May 16 · PM-JAY 23 Sep 18 · PM-KISAN 24 Feb 19 · Vishwakarma 17 Sep 23 · JANMAN 15 Nov 23."
+      "answer": 3,
+      "explanation": "As of December 2026 (p. 104), Pralhad Joshi holds additional charge of the Ministry of Education alongside Consumer Affairs/Food & Public Distribution and MNRE.",
+      "hook": "Pralhad Joshi = Additional charge of Education (+ Food & MNRE)."
     }
   ]
 });

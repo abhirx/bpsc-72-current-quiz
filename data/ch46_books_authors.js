@@ -17,174 +17,276 @@ window.BPSC_CHAPTERS.push({
   ],
   "questions": [
     {
-      "id": "ch46_q1",
+      "id": "ch46_q01",
       "cat": "books_p116",
       "catLabel": "Books & Authors (p. 116)",
       "page": "p. 116",
-      "badge": "BPSC Trap",
-      "text": "BIHAR-LINKED BOOK! Who authored \"The S.I.S. Story: How an Accidental Entrepreneur from Bihar Created a Global Services Conglomerate\"?",
+      "badge": "Bihar Special",
+      "text": "Who authored 'The S.I.S. Story: How an Accidental Entrepreneur from Bihar Created a Global Services Conglomerate'?",
       "options": [
-        "N.K. Singh",
         "Prince Mathews Thomas",
+        "N.K. Singh",
         "Sanjaya Baru",
         "Shiv Kumar Mohanka"
       ],
-      "answer": 1,
-      "explanation": "Prince Mathews Thomas authored \"The S.I.S. Story: How an Accidental Entrepreneur from Bihar Created a Global Services Conglomerate\" (on Ravindra Kishore Sinha's SIS!). Also note: N.K. Singh (former 15th FC Chair, Bihar cadre) wrote \"Endeavours: An Ensemble of My Life\" (p. 115).",
-      "hook": "Bihar Books: \"The S.I.S. Story\" = Prince Mathews Thomas · \"Endeavours\" = N.K. Singh."
+      "answer": 0,
+      "explanation": "Prince Mathews Thomas authored 'The S.I.S. Story' (on Ravindra Kishore Sinha's SIS). Former 15th FC Chair N.K. Singh authored 'Endeavours: An Ensemble of My Life'.",
+      "hook": "'The S.I.S. Story' = Prince Mathews Thomas · 'Endeavours' = N.K. Singh."
     },
     {
-      "id": "ch46_q2",
+      "id": "ch46_q02",
       "cat": "books_p115",
       "catLabel": "Books & Authors (p. 115)",
       "page": "p. 115",
-      "badge": "BPSC Trap",
-      "text": "Who authored the memoir \"The Second Orbit: Belief of a man... Dream of 1.4 Billion Hearts\"?",
+      "badge": "High Yield",
+      "text": "Who authored the memoir 'The Second Orbit: Belief of a man... Dream of 1.4 Billion Hearts'?",
       "options": [
-        "K. Sivan",
         "Rakesh Sharma",
+        "Group Captain Shubhanshu Shukla",
         "S. Somanath",
-        "Group Captain Shubhanshu Shukla"
-      ],
-      "answer": 3,
-      "explanation": "Ashok Chakra 2026 awardee & ISS astronaut Shubhanshu Shukla authored \"The Second Orbit: Belief of a man... Dream of 1.4 Billion Hearts\"!",
-      "hook": "\"The Second Orbit\" = Shubhanshu Shukla (ISS astronaut & Ashok Chakra 2026)."
-    },
-    {
-      "id": "ch46_q3",
-      "cat": "books_p115",
-      "catLabel": "Books & Authors (p. 115)",
-      "page": "p. 115",
-      "badge": "Core Fact",
-      "text": "Match these high-profile memoirs & political books from p. 115:\n• \"Belonging: A Journey of Love\"\n• \"Bharatiya Ganatantra Ki Vijaygatha: Mera Jeevan, Mera Sangharsh\"\n• \"When Audit Matters\"\n• \"The Bench, the Bar and the Bizarre\"",
-      "options": [
-        "Sonia Gandhi | Former President Ram Nath Kovind | Former CAG Vinod Rai | Solicitor General Tushar Mehta",
-        "Priyanka Gandhi | Pranab Mukherjee | Shaktikanta Das | D.Y. Chandrachud",
-        "Sonia Gandhi | Venkaiah Naidu | Vinod Rai | Kapil Sibal",
-        "Sudha Murty | Ram Nath Kovind | N.K. Singh | Tushar Mehta"
-      ],
-      "answer": 0,
-      "explanation": "All four exact p. 115 authors: Sonia Gandhi (\"Belonging\"), Ram Nath Kovind (\"Bharatiya Ganatantra Ki Vijaygatha\"), Vinod Rai (\"When Audit Matters\"), Tushar Mehta (\"The Bench, the Bar and the Bizarre\" & \"The Lawful and the Awful\").",
-      "hook": "Sonia Gandhi (Belonging) · Kovind (Vijaygatha) · Vinod Rai (Audit) · Tushar Mehta (Bench, Bar & Bizarre)."
-    },
-    {
-      "id": "ch46_q4",
-      "cat": "books_p115",
-      "catLabel": "Books & Authors (p. 115)",
-      "page": "p. 115",
-      "badge": "Core Fact",
-      "text": "Match these notable p. 115 books with their authors:\n• \"Arguments with Gandhi\"\n• \"The Curious and the Classified: Unearthing Military Myths and Mysteries\"\n• \"Tides of Time\" (released by VP)\n• \"We, the People of India: Decoding a Nation's Symbols\"",
-      "options": [
-        "Shashi Tharoor | Gen. Bipin Rawat | Arundhati Roy | Gopalkrishna Gandhi",
-        "Ramachandra Guha | Lt. Gen. K.J.S. Dhillon | Sudha Murty | Anurag Behar",
-        "Vikram Sampath | Manoj Mukund Naravane | Chitra Banerjee | T.M. Krishna",
-        "Ramachandra Guha | Gen. Manoj Mukund Naravane | Sudha Murty | T.M. Krishna"
-      ],
-      "answer": 3,
-      "explanation": "All four exact p. 115 authors verified!",
-      "hook": "Guha (Arguments with Gandhi) · Naravane (Curious & Classified) · Sudha Murty (Tides of Time) · T.M. Krishna (We, the People)."
-    },
-    {
-      "id": "ch46_q5",
-      "cat": "books_p115",
-      "catLabel": "Books & Authors (p. 115)",
-      "page": "p. 115",
-      "badge": "Core Fact",
-      "text": "Match these sports, wildlife & diplomacy books on p. 115:\n• \"The One: Cricket, My Life and More\"\n• \"Finding My Way\" (memoir)\n• \"Ghost-Eye\"\n• \"Bringing the Cheetah Back to India\"",
-      "options": [
-        "Shikhar Dhawan | Malala Yousafzai | Amitav Ghosh | Prashant Agrawal",
-        "Rohit Sharma | Malala Yousafzai | Amitav Ghosh | Navdeep Suri",
-        "Virat Kohli | Greta Thunberg | Salman Rushdie | Jairam Ramesh",
-        "Shikhar Dhawan | Jacinda Ardern | Kiran Desai | Valmik Thapar"
-      ],
-      "answer": 0,
-      "explanation": "Exact p. 115 authors! Also on p. 115: \"Bridging the Gulf\" (India–UAE) = Navdeep Suri; \"Giants at the Gates: Nepal\" = Rajeev Upadhyay; \"View from the East Wing\" = Jill Biden; \"Regime Change\" (Trump) = Maggie Haberman & Jonathan Swan; \"The Outsider\" = Vir Das; \"All-Time Favourite Friendship Stories\" = Ruskin Bond; \"Forgotten Heroes of Indian Science\" = Anand Ranganathan & Sheetal Ranganathan.",
-      "hook": "Dhawan (The One) · Malala (Finding My Way) · Amitav Ghosh (Ghost-Eye) · Cheetah = Prashant Agrawal · Jill Biden (East Wing)."
-    },
-    {
-      "id": "ch46_q6",
-      "cat": "books_p115",
-      "catLabel": "Books & Authors (p. 115)",
-      "page": "p. 115",
-      "badge": "Core Fact",
-      "text": "Match these RSS/Governance/History books on p. 115:\n• \"RSS@100: A Century of Service, Unity & Sacrifice\"\n• \"A Century of Service – The RSS in 100 Acts of Seva\"\n• \"VIP Culture in India\"\n• \"Sankalp Se Siddhi Ka Modi Yug\"",
-      "options": [
-        "Tarun Vijay | Sudha Murty | Alok Ranjan | Anil K. Antony",
-        "Shyam Jaju | Shantanu Gupta | Nabam Rebia | Adish C. Aggarwala",
-        "Shyam Jaju & Anupam Trivedi| Dr. Tamilisai Soundararajan| Nabam Rebia| Ghanshyam Tiwari",
-        "Anil K. Antony | Tamilisai Soundararajan | Vinod Rai | Ghanshyam Tiwari"
-      ],
-      "answer": 2,
-      "explanation": "All four exact p. 115 authors! Also on p. 115: \"Timeless India\" = Tarun Vijay; \"Advantage India\" = Anil K. Antony; \"Beyond GDP\" = Alok Ranjan; \"Called by the Hills\" = Anuradha Roy; \"India's First Olympic Gold\" = K. Arumugam; \"Maverick Jaspal\" = S. Kannan & G. Rajaraman; \"The Library Man of India (P.N. Panicker)\" = P.P. Sathyan.",
-      "hook": "RSS@100 (Shyam Jaju) · 100 Acts of Seva (Tamilisai) · VIP Culture (Nabam Rebia) · Modi Yug (Ghanshyam Tiwari)."
-    },
-    {
-      "id": "ch46_q7",
-      "cat": "books_p116",
-      "catLabel": "Books & Authors (p. 116)",
-      "page": "p. 116",
-      "badge": "BPSC Trap",
-      "text": "Match these heavyweight economic, legal & defence books on p. 116:\n• \"The Great Sanctions Hack\"\n• \"Why the Constitution Matters\"\n• \"Operation Sindoor: The Untold Stories of India's Deep Strikes Inside Pakistan\"\n• \"Secession of the Successful: The Flight out of New India\"",
-      "options": [
-        "Raghuram Rajan | S. Muralidhar | Gen. Naravane | Arvind Subramanian",
-        "Former RBI Gov. Urjit Patel | Former CJI D.Y. Chandrachud | Lt. Gen. Kanwal Jeet Singh Dhillon | Sanjaya Baru",
-        "Shaktikanta Das | D.Y. Chandrachud | K.J.S. Dhillon | P. Chidambaram",
-        "Urjit Patel | Tushar Mehta | Arjun Subramaniam | Sanjaya Baru"
+        "K. Sivan"
       ],
       "answer": 1,
-      "explanation": "All four exact p. 116 blockbusters! Also on p. 116: \"[In] Complete Justice? The Supreme Court at 75\" = Justice S. Muralidhar; \"Wings of Valour\" (IAF) = Swapnil Pandey; \"Shooting Straight\" = Arjun Subramaniam.",
-      "hook": "p. 116 Heavyweights: Urjit Patel (Sanctions Hack) · D.Y. Chandrachud (Constitution) · K.J.S. Dhillon (Op Sindoor) · Sanjaya Baru (Secession)."
+      "explanation": "ISS astronaut and Ashok Chakra 2026 awardee Group Captain Shubhanshu Shukla authored 'The Second Orbit'.",
+      "hook": "'The Second Orbit' = Group Captain Shubhanshu Shukla."
     },
     {
-      "id": "ch46_q8",
-      "cat": "books_p116",
-      "catLabel": "Books & Authors (p. 116)",
-      "page": "p. 116",
-      "badge": "BPSC Trap",
-      "text": "Match these global political & literary books on p. 116:\n• \"I Am Giorgia\" (Italian PM Giorgia Meloni's autobiography — Indian edition foreword author)\n• \"107 Days\"\n• \"A Different Kind of Power\"\n• \"The Loneliness of Sonia and Sunny\"",
-      "options": [
-        "Foreword: S. Jaishankar | \"107 Days\": Joe Biden | \"Different Kind of Power\": Angela Merkel | \"Sonia & Sunny\": Arundhati Roy",
-        "Foreword: Narendra Modi | \"107 Days\": Donald Trump | \"Different Kind of Power\": Jacinda Ardern | \"Sonia & Sunny\": Jhumpa Lahiri",
-        "Foreword: PM Narendra Modi | \"107 Days\": Kamala Harris | \"A Different Kind of Power\": Jacinda Ardern | \"Loneliness of Sonia & Sunny\": Kiran Desai",
-        "Foreword: Amit Shah | \"107 Days\": Kamala Harris | \"Different Kind of Power\": Malala | \"Sonia & Sunny\": Kiran Desai"
-      ],
-      "answer": 2,
-      "explanation": "All four exact p. 116 authors! Also on p. 116: \"Mother Mary Comes to Me\" = Arundhati Roy; \"Wild Fictions\" = Amitav Ghosh; \"The World After Gaza\" = Pankaj Mishra; \"A Billion Butterflies\" (Climate/Chaos) = Jagdish Shukla.",
-      "hook": "Meloni Indian foreword = PM Modi · \"107 Days\" = Kamala Harris · \"Different Kind of Power\" = Jacinda Ardern · \"Sonia & Sunny\" = Kiran Desai."
-    },
-    {
-      "id": "ch46_q9",
-      "cat": "books_p116",
-      "catLabel": "Books & Authors (p. 116)",
-      "page": "p. 116",
+      "id": "ch46_q03",
+      "cat": "books_p115",
+      "catLabel": "Books & Authors (p. 115)",
+      "page": "p. 115",
       "badge": "Core Fact",
-      "text": "Match these Indian political history & biography titles on p. 116:\n• \"The Chief Minister and the Spy\"\n• \"The New Icon: Savarkar and the Facts\"\n• \"Believer's Dilemma: Vajpayee (1977–2018)\"\n• \"The Great Conciliator: Lal Bahadur Shastri\"",
+      "text": "Who authored the book 'Belonging: A Journey of Love'?",
       "options": [
-        "Vikram Sood | Vikram Sampath | Ramachandra Guha | Srinath Raghavan",
-        "A.S. Dulat | Arun Shourie | Prem Prakash | Gopalkrishna Gandhi",
-        "Amarjit Singh Dulat | Arun Shourie | Abhishek Choudhary | Sanjeev Chopra",
-        "A.S. Dulat | Shantanu Gupta | Abhishek Choudhary | Himanshu Roy"
+        "Sudha Murty",
+        "Priyanka Gandhi",
+        "Sonia Gandhi",
+        "Arundhati Roy"
       ],
       "answer": 2,
-      "explanation": "All four exact p. 116 authors! Also on p. 116: \"Indira Gandhi and the Years that Transformed India\" = Srinath Raghavan; \"The Undying Light\" = Gopalkrishna Gandhi; \"PMO: Prime Minister's Office Through the Years\" = Himanshu Roy; \"The Monk Who Became CM (Yogi Adityanath)\" = Shantanu Gupta; \"Modi's Niti Shastra\" = Dr. Adish C. Aggarwala; \"Sanskriti Ka Panchwa Adhyay\" = Dr. Prabhat Ojha.",
-      "hook": "Dulat (CM & Spy) · Arun Shourie (Savarkar) · Abhishek Choudhary (Vajpayee) · Sanjeev Chopra (Shastri) · Srinath Raghavan (Indira)."
+      "explanation": "Sonia Gandhi authored 'Belonging: A Journey of Love'. (Sudha Murty authored 'Tides of Time').",
+      "hook": "'Belonging: A Journey of Love' = Sonia Gandhi."
+    },
+    {
+      "id": "ch46_q04",
+      "cat": "books_p115",
+      "catLabel": "Books & Authors (p. 115)",
+      "page": "p. 115",
+      "badge": "Core Fact",
+      "text": "Who authored 'Bharatiya Ganatantra Ki Vijaygatha: Mera Jeevan, Mera Sangharsh'?",
+      "options": [
+        "M. Venkaiah Naidu",
+        "Pranab Mukherjee",
+        "Rajnath Singh",
+        "Ram Nath Kovind"
+      ],
+      "answer": 3,
+      "explanation": "Former President Ram Nath Kovind authored 'Bharatiya Ganatantra Ki Vijaygatha: Mera Jeevan, Mera Sangharsh'.",
+      "hook": "'Bharatiya Ganatantra Ki Vijaygatha' = Ram Nath Kovind."
+    },
+    {
+      "id": "ch46_q05",
+      "cat": "books_p115",
+      "catLabel": "Books & Authors (p. 115)",
+      "page": "p. 115",
+      "badge": "Core Fact",
+      "text": "Who authored 'When Audit Matters'?",
+      "options": [
+        "Vinod Rai",
+        "Shaktikanta Das",
+        "N.K. Singh",
+        "Urjit Patel"
+      ],
+      "answer": 0,
+      "explanation": "Former Comptroller and Auditor General (CAG) Vinod Rai authored 'When Audit Matters'.",
+      "hook": "'When Audit Matters' = Former CAG Vinod Rai."
+    },
+    {
+      "id": "ch46_q06",
+      "cat": "books_p115",
+      "catLabel": "Books & Authors (p. 115)",
+      "page": "p. 115",
+      "badge": "Core Fact",
+      "text": "Who authored 'The Bench, the Bar and the Bizarre'?",
+      "options": [
+        "Justice D.Y. Chandrachud",
+        "Tushar Mehta",
+        "Kapil Sibal",
+        "Justice S. Muralidhar"
+      ],
+      "answer": 1,
+      "explanation": "Solicitor General Tushar Mehta authored 'The Bench, the Bar and the Bizarre' (and 'The Lawful and the Awful').",
+      "hook": "'The Bench, the Bar and the Bizarre' = Tushar Mehta."
+    },
+    {
+      "id": "ch46_q07",
+      "cat": "books_p115",
+      "catLabel": "Books & Authors (p. 115)",
+      "page": "p. 115",
+      "badge": "Core Fact",
+      "text": "Who authored 'The Curious and the Classified: Unearthing Military Myths and Mysteries'?",
+      "options": [
+        "Lt. Gen. K.J.S. Dhillon",
+        "Gen. Bipin Rawat",
+        "Gen. Manoj Mukund Naravane",
+        "Arjun Subramaniam"
+      ],
+      "answer": 2,
+      "explanation": "Former Army Chief Gen. Manoj Mukund Naravane authored 'The Curious and the Classified'.",
+      "hook": "'The Curious and the Classified' = Gen. M.M. Naravane."
+    },
+    {
+      "id": "ch46_q08",
+      "cat": "books_p115",
+      "catLabel": "Books & Authors (p. 115)",
+      "page": "p. 115",
+      "badge": "Core Fact",
+      "text": "Who authored 'Arguments with Gandhi'?",
+      "options": [
+        "Shashi Tharoor",
+        "Vikram Sampath",
+        "Gopalkrishna Gandhi",
+        "Ramachandra Guha"
+      ],
+      "answer": 3,
+      "explanation": "Historian Ramachandra Guha authored 'Arguments with Gandhi'. (T.M. Krishna wrote 'We, the People of India'; Shikhar Dhawan wrote 'The One'; Malala Yousafzai wrote 'Finding My Way').",
+      "hook": "'Arguments with Gandhi' = Ramachandra Guha."
+    },
+    {
+      "id": "ch46_q09",
+      "cat": "books_p116",
+      "catLabel": "Books & Authors (p. 116)",
+      "page": "p. 116",
+      "badge": "High Yield",
+      "text": "Who authored 'The Great Sanctions Hack'?",
+      "options": [
+        "Urjit Patel",
+        "Raghuram Rajan",
+        "Arvind Subramanian",
+        "Sanjaya Baru"
+      ],
+      "answer": 0,
+      "explanation": "Former RBI Governor Urjit Patel authored 'The Great Sanctions Hack'. (Sanjaya Baru wrote 'Secession of the Successful').",
+      "hook": "'The Great Sanctions Hack' = Former RBI Gov. Urjit Patel."
     },
     {
       "id": "ch46_q10",
       "cat": "books_p116",
       "catLabel": "Books & Authors (p. 116)",
       "page": "p. 116",
-      "badge": "Core Fact",
-      "text": "Match the remaining standout books on p. 116:\n• \"The Chola Tigers: Avengers of Somnath\"\n• \"Tested: The Remarkable Power of Resolve\"\n• \"The Man Who Fed India\" (M.S. Swaminathan)\n• \"Different But No Less\"",
+      "badge": "High Yield",
+      "text": "Who authored 'Why the Constitution Matters'?",
       "options": [
-        "Ashwin Sanghi | Steve Smith | Nirmala Lakshman | Naseeruddin Shah",
-        "Amish Tripathi | Mitchell Starc | Priyambada Jayakumar | P.S. Raman",
-        "Devdutt Pattanaik | Pat Cummins | Ashok Chopra | Anupam Kher",
-        "Amish Tripathi | Pat Cummins | Priyambada Jayakumar | Anupam Kher"
+        "Tushar Mehta",
+        "Justice D.Y. Chandrachud",
+        "Justice S. Muralidhar",
+        "Gopalkrishna Gandhi"
+      ],
+      "answer": 1,
+      "explanation": "Former Chief Justice of India D.Y. Chandrachud authored 'Why the Constitution Matters'.",
+      "hook": "'Why the Constitution Matters' = Former CJI D.Y. Chandrachud."
+    },
+    {
+      "id": "ch46_q11",
+      "cat": "books_p116",
+      "catLabel": "Books & Authors (p. 116)",
+      "page": "p. 116",
+      "badge": "High Yield",
+      "text": "Who authored 'Operation Sindoor: The Untold Stories of India's Deep Strikes Inside Pakistan'?",
+      "options": [
+        "Gen. Manoj Mukund Naravane",
+        "Arjun Subramaniam",
+        "Lt. Gen. Kanwal Jeet Singh Dhillon",
+        "Swapnil Pandey"
+      ],
+      "answer": 2,
+      "explanation": "Lt. Gen. Kanwal Jeet Singh (K.J.S.) Dhillon authored 'Operation Sindoor'.",
+      "hook": "'Operation Sindoor' = Lt. Gen. K.J.S. Dhillon."
+    },
+    {
+      "id": "ch46_q12",
+      "cat": "books_p116",
+      "catLabel": "Books & Authors (p. 116)",
+      "page": "p. 116",
+      "badge": "BPSC Trap",
+      "text": "Who wrote the foreword for the Indian edition of Italian PM Giorgia Meloni's autobiography 'I Am Giorgia'?",
+      "options": [
+        "S. Jaishankar",
+        "Amit Shah",
+        "Ram Nath Kovind",
+        "Narendra Modi"
       ],
       "answer": 3,
-      "explanation": "All four exact p. 116 authors! Also on p. 116: \"Leo: Untold Story of CSK\" = P.S. Raman; \"The Diary of a Cricketer's Wife\" = Puja Pujara & Namita Kala; \"The Man Who Became Cinema: Dilip Kumar\" = Ashok Chopra; \"Life on Mars\" = Namita Gokhale; \"The Weight Loss Revolution\" = Dr. Ambrish Mithal & Shivam Vij; \"Careless People\" = Sarah Wynn-Williams; \"Demography, Representation, Delimitation\" = Ravi K. Mishra.",
-      "hook": "Amish (Chola Tigers) · Pat Cummins (Tested) · Priyambada Jayakumar (Man Who Fed India) · Anupam Kher (Different But No Less)."
+      "explanation": "Prime Minister Narendra Modi wrote the foreword for the Indian edition of Giorgia Meloni's 'I Am Giorgia'.",
+      "hook": "'I Am Giorgia' (Indian edition foreword) = PM Narendra Modi."
+    },
+    {
+      "id": "ch46_q13",
+      "cat": "books_p116",
+      "catLabel": "Books & Authors (p. 116)",
+      "page": "p. 116",
+      "badge": "Core Fact",
+      "text": "Who authored the political memoir '107 Days'?",
+      "options": [
+        "Kamala Harris",
+        "Jacinda Ardern",
+        "Jill Biden",
+        "Joe Biden"
+      ],
+      "answer": 0,
+      "explanation": "Former US Vice President Kamala Harris authored '107 Days'. (Jacinda Ardern authored 'A Different Kind of Power').",
+      "hook": "'107 Days' = Kamala Harris · 'A Different Kind of Power' = Jacinda Ardern."
+    },
+    {
+      "id": "ch46_q14",
+      "cat": "books_p116",
+      "catLabel": "Books & Authors (p. 116)",
+      "page": "p. 116",
+      "badge": "Core Fact",
+      "text": "Who authored the novel 'The Loneliness of Sonia and Sunny'?",
+      "options": [
+        "Arundhati Roy",
+        "Kiran Desai",
+        "Jhumpa Lahiri",
+        "Amitav Ghosh"
+      ],
+      "answer": 1,
+      "explanation": "Booker Prize winner Kiran Desai authored 'The Loneliness of Sonia and Sunny'. (Arundhati Roy wrote 'Mother Mary Comes to Me'; Amitav Ghosh wrote 'Ghost-Eye' & 'Wild Fictions').",
+      "hook": "'The Loneliness of Sonia and Sunny' = Kiran Desai."
+    },
+    {
+      "id": "ch46_q15",
+      "cat": "books_p116",
+      "catLabel": "Books & Authors (p. 116)",
+      "page": "p. 116",
+      "badge": "Core Fact",
+      "text": "Who authored 'The Chief Minister and the Spy'?",
+      "options": [
+        "Vikram Sood",
+        "Arun Shourie",
+        "Amarjit Singh Dulat",
+        "Sanjeev Chopra"
+      ],
+      "answer": 2,
+      "explanation": "Former R&AW Chief Amarjit Singh (A.S.) Dulat authored 'The Chief Minister and the Spy'. (Arun Shourie wrote 'The New Icon: Savarkar'; Abhishek Choudhary wrote 'Believer's Dilemma: Vajpayee').",
+      "hook": "'The Chief Minister and the Spy' = A.S. Dulat."
+    },
+    {
+      "id": "ch46_q16",
+      "cat": "books_p116",
+      "catLabel": "Books & Authors (p. 116)",
+      "page": "p. 116",
+      "badge": "Core Fact",
+      "text": "Who authored 'The Chola Tigers: Avengers of Somnath'?",
+      "options": [
+        "Ashwin Sanghi",
+        "Devdutt Pattanaik",
+        "Vikram Sampath",
+        "Amish Tripathi"
+      ],
+      "answer": 3,
+      "explanation": "Amish Tripathi authored 'The Chola Tigers: Avengers of Somnath'. (Priyambada Jayakumar wrote 'The Man Who Fed India' on M.S. Swaminathan; Pat Cummins wrote 'Tested').",
+      "hook": "'The Chola Tigers' = Amish Tripathi."
     }
   ]
 });

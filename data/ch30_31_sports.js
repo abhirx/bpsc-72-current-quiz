@@ -2,8 +2,8 @@ window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
 window.BPSC_CHAPTERS.push({
   "id": "ch30_31_sports",
   "chapterNumber": "30–31",
-  "title": "Sports Events 2025–26 & Upcoming Hosts (Expanded Standalone)",
-  "subtitle": "40 crisp standalone BPSC MCQs covering every medal tally, Bihar star, Vaibhav Suryavanshi, Cricket, Tennis, Hockey, FIFA 2026, Chess, F1 & Ch. 31 Hosts (pp. 69–80)",
+  "title": "Sports Events 2025–26 & Upcoming Hosts",
+  "subtitle": "Asian & Para Games, CWG 2026, Vaibhav Suryavanshi, Cricket, Tennis, FIFA 2026, Chess & Ch. 31 Hosts",
   "source": "Edu Teria Ch. 30–31 (pp. 69–80)",
   "categories": [
     {
@@ -24,7 +24,7 @@ window.BPSC_CHAPTERS.push({
     },
     {
       "id": "other_bihar",
-      "label": "F1, Shooting, Athletics & Bihar Stars"
+      "label": "Athletics, Shooting & Bihar Stars"
     },
     {
       "id": "upcoming_ch31",
@@ -38,41 +38,24 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Asian, Para, CWG, Olympics & Natl Games",
       "page": "p. 69",
       "badge": "High Yield",
-      "text": "At the 20th Asian Games 2026 (Aichi–Nagoya, Japan; Mascot \"Honohon\", Motto \"Imagine One Asia\"), what was India's rank and total medal tally?",
+      "text": "At the 20th Asian Games 2026 (Aichi–Nagoya, Japan), what was India's final rank and medal tally?",
       "options": [
-        "5th with 85 medals (20 Gold, 28 Silver, 37 Bronze)",
-        "4th with 70 medals (21 Gold, 25 Silver, 24 Bronze)",
-        "3rd with 107 medals (28 Gold, 38 Silver, 41 Bronze)",
-        "4th with 85 medals (21 Gold, 27 Silver, 37 Bronze)"
+        "5th with 85 medals (20G, 28S, 37B)",
+        "4th with 70 medals (21G, 25S, 24B)",
+        "3rd with 107 medals (28G, 38S, 41B)",
+        "4th with 85 medals (21G, 27S, 37B)"
       ],
       "answer": 3,
-      "explanation": "India finished 4th behind China (341), Japan (269), and South Korea (150), ahead of Uzbekistan (70). Athletics won the most medals (24), Shooting 15, and Archery led India in golds (5G, beating South Korea's 3G).",
-      "hook": "20th Asian Games (Aichi–Nagoya, Honohon): India 4th = 85 (21G-27S-37B); Athletics 24, Archery 5G."
+      "explanation": "India finished 4th behind China (341), Japan (269), and South Korea (150) with 85 medals (21 Gold, 27 Silver, 37 Bronze). Opening flag-bearers: Pawan Sehrawat & Manu Bhaker; Closing: Neeru Dhanda.",
+      "hook": "20th Asian Games (Aichi–Nagoya, Mascot Honohon): India 4th = 85 (21G-27S-37B)."
     },
     {
       "id": "c30_q02",
       "cat": "multisport",
       "catLabel": "Asian, Para, CWG, Olympics & Natl Games",
       "page": "p. 69",
-      "badge": null,
-      "text": "Who were India's Opening and Closing Ceremony flag-bearers at the 20th Asian Games 2026 in Aichi–Nagoya?",
-      "options": [
-        "Opening: Pawan Sehrawat (Kabaddi) & Manu Bhaker; Closing: Neeru Dhanda",
-        "Opening: Pawan Sehrawat & Mirabai Chanu; Closing: Neeru Dhanda",
-        "Opening: Neeraj Chopra & Lovlina Borgohain; Closing: P.R. Sreejesh",
-        "Opening: Harmanpreet Singh & Manu Bhaker; Closing: Vithya Ramraj"
-      ],
-      "answer": 0,
-      "explanation": "Opening flag-bearers were Pawan Sehrawat & Manu Bhaker; closing flag-bearer was Neeru Dhanda (who won India's 1st women's Trap individual gold with an Asian record of 28 hits).",
-      "hook": "Asian Games 2026 Flag-bearers: Open = Pawan Sehrawat + Manu Bhaker; Close = Neeru Dhanda."
-    },
-    {
-      "id": "c30_q03",
-      "cat": "multisport",
-      "catLabel": "Asian, Para, CWG, Olympics & Natl Games",
-      "page": "p. 69",
       "badge": "High Yield",
-      "text": "At the 20th Asian Games 2026, Indian Women's Hockey beat China 1–0 to win their first gold in 44 years (since 1982). Who broke P.T. Usha's 42-year national 400m hurdles record (55.42s) by clocking 54.75s?",
+      "text": "At the 20th Asian Games 2026, who broke P.T. Usha's 42-year national 400m hurdles record by clocking 54.75 seconds?",
       "options": [
         "Vithya Ramraj",
         "Jyothi Yarraji",
@@ -80,59 +63,76 @@ window.BPSC_CHAPTERS.push({
         "Hima Das"
       ],
       "answer": 0,
-      "explanation": "Vithya Ramraj clocked 54.75s in 400m hurdles breaking P.T. Usha's 42-yr record. Both Men's (beat Malaysia 5–1) & Women's Hockey qualified directly for LA 2028; Lovlina Borgohain (75 kg) became 2nd Indian woman boxer after Mary Kom to win Asian Games gold; Pranavi Urs won Golf gold; Anahat Singh won Squash silver; Kabaddi teams beat Iran.",
-      "hook": "Vithya Ramraj = 54.75s (broke PT Usha); Hockey double gold → LA 2028; Lovlina 75kg; Pranavi = Golf G; Anahat = Squash S."
+      "explanation": "Vithya Ramraj clocked 54.75s in 400m hurdles, breaking P.T. Usha's 55.42s national record. Both Indian Men's and Women's Hockey teams won Asian Games gold and qualified directly for LA 2028.",
+      "hook": "Vithya Ramraj = 54.75s (broke P.T. Usha's 42-yr 400m hurdles NR)."
+    },
+    {
+      "id": "c30_q03",
+      "cat": "multisport",
+      "catLabel": "Asian, Para, CWG, Olympics & Natl Games",
+      "page": "pp. 69–70",
+      "badge": "Bihar Special",
+      "text": "At the 5th Asian Para Games 2026 (Aichi–Nagoya), which Bihar athlete served as India's Opening Flag-bearer and won SL3 Badminton Silver?",
+      "options": [
+        "Sharad Kumar",
+        "Pramod Bhagat",
+        "Shailesh Kumar",
+        "Soman Rana"
+      ],
+      "answer": 1,
+      "explanation": "Hajipur (Bihar)'s Pramod Bhagat was Opening Flag-bearer (with Simran Sharma) and won SL3 Badminton Silver as India finished 4th with a record 114 medals (30G, 35S, 49B).",
+      "hook": "5th Asian Para Games (Uzumin): India 4th = 114 medals · Bihar's Pramod Bhagat = Flag-bearer + SL3 Silver."
     },
     {
       "id": "c30_q04",
       "cat": "multisport",
       "catLabel": "Asian, Para, CWG, Olympics & Natl Games",
-      "page": "pp. 69–70",
+      "page": "p. 70",
       "badge": "Bihar Special",
-      "text": "At the 5th Asian Para Games 2026 (Aichi–Nagoya; Mascot \"Uzumin\"), India finished 4th with a record 114 medals (30G-35S-49B). Which BIHAR athlete served as Opening Flag-bearer (with Simran Sharma) and won SL3 Badminton Silver?",
+      "text": "At the 23rd Commonwealth Games 2026 (Glasgow), which two Bihar athletes won medals for India?",
       "options": [
-        "Pramod Bhagat",
-        "Soman Rana",
-        "Shailesh Kumar",
-        "Sharad Kumar"
+        "Shailesh Kumar and Pramod Bhagat",
+        "Soman Rana and Sujeet Kumar Singh",
+        "Soman Rana and Jhandu Kumar",
+        "Jhandu Kumar and Sharad Kumar"
       ],
-      "answer": 0,
-      "explanation": "Hajipur (Bihar)'s Pramod Bhagat was Opening Flag-bearer (with Simran Sharma; Closing: Nishad Kumar & Mona Agarwal) and won SL3 Badminton Silver! Para Athletics gave 65 medals & Para Badminton 16; Mona Agarwal won India's 1st gold.",
-      "hook": "5th Asian Para Games (Uzumin): India 4th = 114 (30G-35S-49B); BIHAR's Pramod Bhagat (Hajipur) = Flag-bearer + SL3 Silver."
+      "answer": 2,
+      "explanation": "Soman Rana (Gaya) won Shot Put F57 Gold and Jhandu Kumar (Nalanda) won India's first medal of Glasgow CWG 2026 (Para Powerlifting Bronze). India finished 4th with 39 medals (13G, 17S, 9B).",
+      "hook": "CWG 2026 (Glasgow, India 4th = 39): Bihar's Soman Rana (Gaya, Gold) + Jhandu Kumar (Nalanda, Bronze)."
     },
     {
       "id": "c30_q05",
       "cat": "multisport",
       "catLabel": "Asian, Para, CWG, Olympics & Natl Games",
-      "page": "p. 70",
-      "badge": "Bihar Special",
-      "text": "At the 23rd Commonwealth Games 2026 (Glasgow; Mascot \"Finny\"; India 4th with 39 medals: 13G-17S-9B), which TWO Bihar athletes won medals for India?",
+      "page": "pp. 70–71",
+      "badge": "Core Fact",
+      "text": "Where were the 4th Summer Youth Olympics 2026—the first Olympic event ever held in Africa—hosted?",
       "options": [
-        "Jhandu Kumar (Gaya — Gold) and Soman Rana (Nalanda — Bronze)",
-        "Soman Rana and Jhandu Kumar",
-        "Soman Rana (Patna — Silver) and Sujeet Kumar (Madhepura — Bronze)",
-        "Shailesh Kumar (Jamui — Gold) and Pramod Bhagat (Hajipur — Silver)"
+        "Dakar, Senegal",
+        "Cairo, Egypt",
+        "Nairobi, Kenya",
+        "Kigali, Rwanda"
       ],
-      "answer": 1,
-      "explanation": "Direct Bihar BPSC gem (p. 70): Soman Rana (Gaya) won Shot Put F57 Gold, and Jhandu Kumar (Nalanda) won India's very first medal of Glasgow CWG 2026 (Para Powerlifting Bronze, 190 kg)! Opening flag-bearers: Mirabai Chanu (48 kg hat-trick gold) & Lovlina Borgohain; Closing: Jaismine Lamboria; 24th CWG 2030 = Ahmedabad.",
-      "hook": "CWG 2026 (Glasgow, India 4th = 39): BIHAR = Soman Rana (Gaya, Gold) + Jhandu Kumar (Nalanda, 1st medal Bronze); CWG 2030 = Ahmedabad."
+      "answer": 0,
+      "explanation": "Dakar, Senegal hosted the 4th Summer Youth Olympics 2026 (Mascot 'Ayo'), with China finishing #1 (33 medals) and India winning 10 medals including 2 boxing golds.",
+      "hook": "4th Summer Youth Olympics 2026 = Dakar, Senegal (1st Olympic event in Africa)."
     },
     {
       "id": "c30_q06",
       "cat": "multisport",
       "catLabel": "Asian, Para, CWG, Olympics & Natl Games",
       "page": "pp. 70–71",
-      "badge": null,
-      "text": "Where were the 4th Summer Youth Olympics 2026 (1st Olympic event in Africa; Mascot \"Ayo\") and 25th Winter Olympics 2026 (Mascot \"Tina\", Norway #1) held?",
+      "badge": "Core Fact",
+      "text": "Which country topped the medal table at the 25th Winter Olympics 2026 (Milano–Cortina, Italy) for the third consecutive edition?",
       "options": [
-        "Dakar, Senegal; Milano–Cortina, Italy",
-        "Cairo, Egypt; Milano–Cortina, Italy",
-        "Nairobi, Kenya; Beijing, China",
-        "Dakar, Senegal; French Alps, France"
+        "Germany",
+        "United States",
+        "Canada",
+        "Norway"
       ],
-      "answer": 0,
-      "explanation": "4th Summer Youth Olympics = Dakar, Senegal (2 boxing golds by Lairenlakpam Ambekar Meitei & Gunjan; China #1 with 33). 25th Winter Olympics = Milano–Cortina, Italy (Ski Mountaineering debuted; Norway #1 for 3rd straight time).",
-      "hook": "Youth Oly 2026 = Dakar (Ayo, India 21st/10); Winter Oly 2026 = Milano–Cortina (Tina, Norway #1)."
+      "answer": 3,
+      "explanation": "Norway topped the 25th Winter Olympics 2026 in Milano–Cortina (Mascot 'Tina') for the 3rd straight edition; Ski Mountaineering made its Olympic debut.",
+      "hook": "25th Winter Olympics 2026 (Milano–Cortina) = Norway #1 (3rd straight)."
     },
     {
       "id": "c30_q07",
@@ -140,58 +140,75 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Asian, Para, CWG, Olympics & Natl Games",
       "page": "p. 71",
       "badge": "Bihar Special",
-      "text": "At the 38th National Games 2025 (Uttarakhand; Theme \"Green Games\", Torch \"Tejaswini\", Services #1 with 68G), what was BIHAR's rank and medal tally?",
+      "text": "At the 38th National Games 2025 hosted in Uttarakhand, what was Bihar's rank and total medal tally?",
       "options": [
-        "29th with 12 medals (1 Gold, 6 Silver, 5 Bronze)",
-        "21st with 15 medals (2 Gold, 6 Silver, 7 Bronze)",
-        "24th with 18 medals (3 Gold, 7 Silver, 8 Bronze)",
-        "29th with 8 medals (0 Gold, 3 Silver, 5 Bronze)"
+        "24th with 18 medals (3G, 7S, 8B)",
+        "29th with 12 medals (1G, 6S, 5B)",
+        "21st with 15 medals (2G, 6S, 7B)",
+        "29th with 8 medals (0G, 3S, 5B)"
       ],
-      "answer": 0,
-      "explanation": "In the 38th National Games 2025 (Services #1, Maharashtra #2, Haryana #3), BIHAR ranked 29th with 12 medals (1 Gold, 6 Silver, 5 Bronze)! Best athletes: Srihari Nataraj & Dhinidhi Desinghu. Also on p. 71: 5th Khelo India University Games 2025 (Rajasthan; Mascot \"Khamma Ghani\") won by Chandigarh University (2nd straight: 67 medals).",
-      "hook": "38th National Games (UK): Services #1, BIHAR 29th = 12 medals (1G-6S-5B); 5th KIUG (RJ) = Chandigarh Univ."
+      "answer": 1,
+      "explanation": "Bihar finished 29th with 12 medals (1 Gold, 6 Silver, 5 Bronze) at the 38th National Games 2025 in Uttarakhand (Services #1 with 68 Golds; Theme 'Green Games').",
+      "hook": "38th National Games (Uttarakhand): Services #1 · Bihar 29th = 12 medals (1G-6S-5B)."
     },
     {
       "id": "c30_q08",
-      "cat": "cricket",
-      "catLabel": "Cricket & Vaibhav Suryavanshi",
-      "page": "pp. 71, 73",
-      "badge": "High Yield",
-      "text": "India won its record 3rd ICC Men's T20 World Cup 2026 title (beating New Zealand by 96 runs at Ahmedabad). Who won Player of the Tournament and Player of the Match (Final)?",
+      "cat": "multisport",
+      "catLabel": "Asian, Para, CWG, Olympics & Natl Games",
+      "page": "p. 71",
+      "badge": "Core Fact",
+      "text": "Which university won the 5th Khelo India University Games 2025 (hosted in Rajasthan) for the second consecutive time?",
       "options": [
-        "Player of Tournament: Abhishek Sharma; Final PoM: Jasprit Bumrah",
-        "Player of Tournament: Suryakumar Yadav; Final PoM: Hardik Pandya",
-        "Player of Tournament: Sanju Samson; Final PoM: Arshdeep Singh",
-        "Player of Tournament: Sanju Samson; Final PoM: Jasprit Bumrah"
+        "Panjab University",
+        "Jain University",
+        "Chandigarh University",
+        "Lovely Professional University"
       ],
-      "answer": 3,
-      "explanation": "Sanju Samson was Player of the Tournament and Jasprit Bumrah was Final PoM! (Scotland replaced Bangladesh; Rohit Sharma was Brand Ambassador; NZ's Finn Allen hit the fastest T20 WC century in 33 balls vs SA).",
-      "hook": "Men's T20 WC 2026 (India 3rd title): PoT = Sanju Samson, Final PoM = Jasprit Bumrah, Finn Allen = 33-ball 100."
+      "answer": 2,
+      "explanation": "Chandigarh University topped the 5th Khelo India University Games 2025 (Mascot 'Khamma Ghani') with 67 medals for the second straight edition.",
+      "hook": "5th KIUG 2025 (Rajasthan) = Chandigarh University (67 medals)."
     },
     {
       "id": "c30_q09",
       "cat": "cricket",
       "catLabel": "Cricket & Vaibhav Suryavanshi",
-      "page": "p. 71",
+      "page": "pp. 71, 73",
       "badge": "High Yield",
-      "text": "Who won the 13th ICC Women's ODI World Cup 2025, the ICC Champions Trophy 2025, and the ICC World Test Championship 2025?",
+      "text": "Who was named Player of the Tournament when India won its record third ICC Men's T20 World Cup title in 2026?",
       "options": [
-        "Women's ODI WC: Australia; CT 2025: India; WTC 2025: Australia",
-        "Women's ODI WC: India; CT 2025: New Zealand; WTC 2025: South Africa",
-        "Women's ODI WC: India; CT 2025: India; WTC 2025: England",
-        "Women's ODI WC: India; CT 2025: India; WTC 2025: South Africa"
+        "Sanju Samson",
+        "Jasprit Bumrah",
+        "Abhishek Sharma",
+        "Suryakumar Yadav"
       ],
-      "answer": 3,
-      "explanation": "Exact p. 71 ICC winners: 13th Women's ODI WC = India (Shafali Verma Final PoM; India also won 1st Blind Women's T20 WC beating Nepal); CT 2025 = India (3rd title); WTC 2025 = South Africa; 10th Women's T20 WC 2026 = Australia (Beth Mooney PoT & PoM).",
-      "hook": "W-ODI WC 25 = India (Deepti); CT 25 = India (Rachin); WTC 25 = South Africa; W-T20 WC 26 = Australia (Beth Mooney)."
+      "answer": 0,
+      "explanation": "Sanju Samson won Player of the Tournament and Jasprit Bumrah won Player of the Match in the Final as India beat New Zealand by 96 runs in Ahmedabad for a record 3rd Men's T20 World Cup title.",
+      "hook": "Men's T20 WC 2026 (India 3rd title): PoT = Sanju Samson · Final PoM = Jasprit Bumrah."
     },
     {
       "id": "c30_q10",
       "cat": "cricket",
       "catLabel": "Cricket & Vaibhav Suryavanshi",
+      "page": "p. 71",
+      "badge": "High Yield",
+      "text": "Which country won the ICC World Test Championship (WTC) 2025 final?",
+      "options": [
+        "Australia",
+        "India",
+        "New Zealand",
+        "South Africa"
+      ],
+      "answer": 3,
+      "explanation": "South Africa won the ICC WTC 2025 title. India won both the 13th ICC Women's ODI World Cup 2025 and the ICC Champions Trophy 2025; Australia won the 10th Women's T20 World Cup 2026.",
+      "hook": "ICC 2025–26: WTC 25 = South Africa · W-ODI WC 25 & CT 25 = India · W-T20 WC 26 = Australia."
+    },
+    {
+      "id": "c30_q11",
+      "cat": "cricket",
+      "catLabel": "Cricket & Vaibhav Suryavanshi",
       "page": "pp. 71–72",
       "badge": "Bihar Special",
-      "text": "Bihar's teenage prodigy Vaibhav Suryavanshi won Player of the Tournament in the 16th ICC U-19 World Cup 2026 (India's 6th title) AND won the Orange Cap in IPL 2026 with how many runs?",
+      "text": "Bihar's teenage cricketer Vaibhav Suryavanshi won the Orange Cap in IPL 2026 by scoring how many runs?",
       "options": [
         "720 runs",
         "776 runs",
@@ -199,16 +216,16 @@ window.BPSC_CHAPTERS.push({
         "684 runs"
       ],
       "answer": 1,
-      "explanation": "Vaibhav Suryavanshi won the IPL 2026 Orange Cap with 776 runs! (IPL 2026 19th ed: RCB won 2nd straight beating Gujarat Titans; Purple Cap: Kagiso Rabada 29 wkts. WPL 2026 4th ed: RCB beat DC; Smriti Mandhana 377 runs, Sophie Devine 17 wkts).",
-      "hook": "Vaibhav Suryavanshi (Bihar) = U-19 WC PoT + IPL 2026 Orange Cap (776 runs); Both IPL & WPL 2026 won by RCB!"
+      "explanation": "Vaibhav Suryavanshi won the IPL 2026 Orange Cap with 776 runs (and also won Player of the Tournament in India's 6th ICC U-19 World Cup triumph in 2026).",
+      "hook": "Vaibhav Suryavanshi (Bihar) = U-19 WC 2026 PoT + IPL 2026 Orange Cap (776 runs)."
     },
     {
-      "id": "c30_q11",
+      "id": "c30_q12",
       "cat": "cricket",
       "catLabel": "Cricket & Vaibhav Suryavanshi",
       "page": "p. 72",
       "badge": "Bihar Special",
-      "text": "In ACC Rising Stars 2026 (Doha, List-A) against UAE, Bihar's Vaibhav Suryavanshi smashed the world's fastest List-A double century in how many balls (hitting a world-record 28 sixes in 204 off 53)?",
+      "text": "In ACC Rising Stars 2026 against UAE, Vaibhav Suryavanshi smashed the world's fastest List-A double century in how many balls?",
       "options": [
         "45 balls",
         "60 balls",
@@ -216,501 +233,416 @@ window.BPSC_CHAPTERS.push({
         "68 balls"
       ],
       "answer": 2,
-      "explanation": "Vaibhav Suryavanshi hit a 52-ball 200 (28-ball 100, 40-ball 150, 28 sixes), became cricket's youngest captain (15y 232d for Bihar in Syed Mushtaq Ali Trophy), and broke Laxman Singh's 57-yr Duleep Trophy fifty record (15y 157d)!",
-      "hook": "Vaibhav Suryavanshi records: 52-ball 200 (28 sixes vs UAE) + youngest captain (15y 232d, Bihar SMAT) + youngest Duleep 50 (15y 157d)."
-    },
-    {
-      "id": "c30_q12",
-      "cat": "cricket",
-      "catLabel": "Cricket & Vaibhav Suryavanshi",
-      "page": "p. 72",
-      "badge": "High Yield",
-      "text": "Which team created history by winning its FIRST-EVER Ranji Trophy (91st edition, 2025–26, defeating Karnataka at Hubli), and which team won the 18th Syed Mushtaq Ali Trophy 2025?",
-      "options": [
-        "Vidarbha (Ranji); Mumbai (SMAT)",
-        "Saurashtra (Ranji); Jharkhand (SMAT)",
-        "Jammu & Kashmir; Jharkhand",
-        "Jammu & Kashmir (Ranji); Haryana (SMAT)"
-      ],
-      "answer": 2,
-      "explanation": "Jammu & Kashmir won its 1st Ranji Trophy (91st ed; 2024–25 was Vidarbha), and Jharkhand beat Haryana for SMAT 2025! Also: 33rd Vijay Hazare 2025–26 = Vidarbha; 63rd Duleep 2026 = East Zone; Irani Trophy 2026 = Rest of India (beat J&K).",
-      "hook": "91st Ranji = J&K (1st ever!); SMAT = Jharkhand; Vijay Hazare = Vidarbha; Duleep 26 = East Zone; Irani 26 = Rest of India."
+      "explanation": "Vaibhav Suryavanshi hit a 52-ball 200 (28 sixes in 204 off 53) vs UAE in Doha, became cricket's youngest captain (15y 232d, Bihar in SMAT), and broke the 57-year Duleep Trophy youngest fifty record.",
+      "hook": "Vaibhav Suryavanshi = 52-ball List-A 200 (28 sixes) + youngest captain (Bihar SMAT)."
     },
     {
       "id": "c30_q13",
       "cat": "cricket",
       "catLabel": "Cricket & Vaibhav Suryavanshi",
       "page": "p. 72",
-      "badge": null,
-      "text": "Which two Indian legends were inducted into the ICC Hall of Fame 2026 (alongside Kevin Pietersen), and which country became ICC's 111th member?",
+      "badge": "High Yield",
+      "text": "Which team won its first-ever Ranji Trophy title in the 91st edition (2025–26), defeating Karnataka in the final?",
       "options": [
-        "Yuvraj Singh & Anjum Chopra; Bhutan",
-        "Sourav Ganguly & Jhulan Goswami; Mauritius",
-        "Sourav Ganguly & Anjum Chopra; Mauritius",
-        "M.S. Dhoni & Mithali Raj; Nepal"
+        "Jammu & Kashmir",
+        "Vidarbha",
+        "Saurashtra",
+        "Jharkhand"
       ],
-      "answer": 2,
-      "explanation": "Sourav Ganguly (12th Indian) & Anjum Chopra (3rd Indian woman) entered ICC Hall of Fame 2026. Mauritius became ICC's 111th member (Cricket Canada was suspended). India also played its 600th Test on 15 Aug 2026 vs Sri Lanka (3rd after England & Australia).",
-      "hook": "ICC Hall of Fame 2026 = Ganguly (12th) & Anjum Chopra (3rd F); ICC 111th = Mauritius; India 600th Test = 15 Aug 2026 vs SL."
+      "answer": 0,
+      "explanation": "Jammu & Kashmir defeated Karnataka at Hubli for its maiden Ranji Trophy title (91st edition). Jharkhand won the 18th Syed Mushtaq Ali Trophy 2025, and Vidarbha won the 33rd Vijay Hazare Trophy.",
+      "hook": "91st Ranji = J&K (1st ever) · SMAT 25 = Jharkhand · Vijay Hazare = Vidarbha."
     },
     {
       "id": "c30_q14",
       "cat": "cricket",
       "catLabel": "Cricket & Vaibhav Suryavanshi",
-      "page": "pp. 72–73",
-      "badge": "BPSC Trap",
-      "text": "Which IPL franchise became the most expensive team in IPL history in March 2026 (~₹16,706 cr), and who became India's FIRST transgender cricket umpire?",
+      "page": "pp. 71–72",
+      "badge": "High Yield",
+      "text": "Which franchise won both the IPL 2026 (19th edition) and WPL 2026 (4th edition) titles?",
       "options": [
-        "Royal Challengers Bengaluru (RCB); Ritika Shree",
-        "Royal Challengers Bengaluru (RCB); Ananya Verma",
-        "Chennai Super Kings; Ritika Shree",
-        "Mumbai Indians; Ritika Shree"
+        "Mumbai Indians",
+        "Gujarat Titans",
+        "Delhi Capitals",
+        "Royal Challengers Bengaluru"
       ],
-      "answer": 0,
-      "explanation": "RCB was sold for ~₹16,706 cr ($1.78B+) to an Aditya Birla–TOI–Blackstone–Bolt Ventures consortium (KKR bought Cameron Green for ₹25.20 cr). Ritika Shree (TN) is India's 1st transgender cricket umpire. Also: Deepti Sharma = Wisden 2026 Leading Woman Cricketer & W-T20I top wkt-taker; Smriti Mandhana = TIME 100 Sports, BBC Sportswoman 2025 & 1st Indian woman with 100s in all 3 formats; Rashid Khan = 1st to 700 T20 wkts; Jos Buttler = 1st to 15,000 T20 runs; Kohli = 800 IPL fours.",
-      "hook": "Most expensive IPL team = RCB (₹16,706 cr); 1st trans umpire = Ritika Shree (TN); Deepti = Wisden 2026; Smriti = all-3-format 100s."
+      "answer": 3,
+      "explanation": "Royal Challengers Bengaluru (RCB) won both IPL 2026 (beating Gujarat Titans) and WPL 2026 (beating Delhi Capitals), and also became the most expensive IPL franchise (~₹16,706 cr).",
+      "hook": "IPL 2026 + WPL 2026 Double = RCB."
     },
     {
       "id": "c30_q15",
-      "cat": "tennis_hockey_fb",
-      "catLabel": "Tennis, Hockey & FIFA 2026",
-      "page": "p. 73",
-      "badge": "High Yield",
-      "text": "Who won the Men's Singles titles at the four 2026 Tennis Grand Slams (Australian, French, Wimbledon, US Open)?",
+      "cat": "cricket",
+      "catLabel": "Cricket & Vaibhav Suryavanshi",
+      "page": "p. 72",
+      "badge": "Core Fact",
+      "text": "Which two Indian cricketers were inducted into the ICC Hall of Fame 2026?",
       "options": [
-        "AO: Novak Djokovic | FO: Alexander Zverev | Wimbledon: Jannik Sinner | US Open: Carlos Alcaraz",
-        "AO: Carlos Alcaraz | FO: Jannik Sinner | Wimbledon: Alexander Zverev | US Open: Jannik Sinner",
-        "AO: Carlos Alcaraz | FO: Alexander Zverev | Wimbledon: Jannik Sinner | US Open: Alexander Zverev",
-        "AO: Jannik Sinner | FO: Carlos Alcaraz | Wimbledon: Carlos Alcaraz | US Open: Jannik Sinner"
+        "Yuvraj Singh and Anjum Chopra",
+        "Sourav Ganguly and Anjum Chopra",
+        "Sourav Ganguly and Jhulan Goswami",
+        "M.S. Dhoni and Mithali Raj"
       ],
-      "answer": 2,
-      "explanation": "2026 Men's Slams: AO Carlos Alcaraz (beat Djokovic), FO Alexander Zverev (beat Cobolli), Wimbledon Jannik Sinner (beat Zverev; 1st Video Review), US Open Alexander Zverev (beat Ben Shelton). Zverev became 30th ATP World #1 on 2 Nov 2026.",
-      "hook": "2026 Men's Slams: AO Alcaraz · FO Zverev · Wim Sinner · USO Zverev."
+      "answer": 1,
+      "explanation": "Sourav Ganguly (12th Indian) and Anjum Chopra (3rd Indian woman) were inducted into the ICC Hall of Fame 2026 alongside Kevin Pietersen. Mauritius became ICC's 111th member.",
+      "hook": "ICC Hall of Fame 2026 = Sourav Ganguly & Anjum Chopra · ICC 111th = Mauritius."
     },
     {
       "id": "c30_q16",
-      "cat": "tennis_hockey_fb",
-      "catLabel": "Tennis, Hockey & FIFA 2026",
-      "page": "p. 73",
-      "badge": "High Yield",
-      "text": "Who won the Women's Singles titles at the four 2026 Tennis Grand Slams (Australian, French, Wimbledon, US Open)?",
+      "cat": "cricket",
+      "catLabel": "Cricket & Vaibhav Suryavanshi",
+      "page": "pp. 72–73",
+      "badge": "BPSC Trap",
+      "text": "Who became India's first transgender cricket umpire?",
       "options": [
-        "AO: Aryna Sabalenka | FO: Iga Swiatek | Wimbledon: Elena Rybakina | US Open: Coco Gauff",
-        "AO: Elena Rybakina | FO: Mirra Andreeva (age 19) | Wimbledon: Linda Noskova | US Open: Elena Rybakina",
-        "AO: Elena Rybakina | FO: Coco Gauff | Wimbledon: Aryna Sabalenka | US Open: Mirra Andreeva",
-        "AO: Mirra Andreeva | FO: Elena Rybakina | Wimbledon: Karolina Muchova | US Open: Aryna Sabalenka"
+        "Ananya Verma",
+        "Neha Kulkarni",
+        "Ritika Shree",
+        "Kavya Menon"
       ],
-      "answer": 1,
-      "explanation": "2026 Women's Slams: AO Elena Rybakina (beat Sabalenka), FO 19-yr-old Mirra Andreeva (Russia), Wimbledon Linda Noskova (Czechia), US Open Elena Rybakina (beat Sabalenka). Also: Djokovic = 1st to 400 Slam wins & 100th ATP title; Italy won 113th Davis Cup 2025; Roger Federer = Hall of Fame Class 2026; Rohan Bopanna & Rafael Nadal retired.",
-      "hook": "2026 Women's Slams: AO Rybakina · FO Andreeva (19y) · Wim Noskova · USO Rybakina."
+      "answer": 2,
+      "explanation": "Ritika Shree from Tamil Nadu became India's first transgender cricket umpire.",
+      "hook": "India's 1st transgender cricket umpire = Ritika Shree (Tamil Nadu)."
     },
     {
       "id": "c30_q17",
-      "cat": "tennis_hockey_fb",
-      "catLabel": "Tennis, Hockey & FIFA 2026",
-      "page": "p. 74",
-      "badge": "High Yield",
-      "text": "Who won the Men's and Women's FIH Hockey World Cup 2026 titles, and which team won the Men's Hockey India League (HIL) 2026 in Bhubaneswar?",
+      "cat": "cricket",
+      "catLabel": "Cricket & Vaibhav Suryavanshi",
+      "page": "p. 73",
+      "badge": "Core Fact",
+      "text": "Who became the first Indian woman cricketer to score international centuries in all three formats (Test, ODI, and T20I)?",
       "options": [
-        "Men's FIH WC: Germany; Women's FIH WC: Netherlands; HIL 2026: Tamil Nadu Dragons",
-        "Men's FIH WC: Germany; Women's FIH WC: Argentina; HIL 2026: Kalinga Lancers",
-        "Men's FIH WC: Netherlands; Women's FIH WC: Germany; HIL 2026: Ranchi Royals",
-        "Men's FIH WC: India; Women's FIH WC: Argentina; HIL 2026: Kalinga Lancers"
+        "Smriti Mandhana",
+        "Harmanpreet Kaur",
+        "Shafali Verma",
+        "Jemimah Rodrigues"
       ],
-      "answer": 1,
-      "explanation": "Men's FIH WC 2026 & Junior WC 2025 = Germany (beat Spain); Women's FIH WC 2026 = Argentina (beat Netherlands); HIL 2026 = Kalinga Lancers! India won Men's ACT 2026 (Punjab), Men's & Women's Junior Asia Cup 2026, & Men's Senior Asia Cup 2025; Belgium won Sultan Azlan Shah 2025; Hockey India PoY = Hardik Singh & Navneet Kaur; Pritam Siwach = 1st woman hockey coach with Dronacharya.",
-      "hook": "FIH WC 2026: Men = Germany, Women = Argentina; HIL 2026 = Kalinga Lancers; ACT 26 = India."
+      "answer": 0,
+      "explanation": "Smriti Mandhana became the first Indian woman with centuries across Tests, ODIs, and T20Is (and won BBC Indian Sportswoman of the Year 2025). Deepti Sharma won Wisden 2026 Leading Woman Cricketer.",
+      "hook": "Smriti Mandhana = 1st Indian woman with 100s in all 3 formats."
     },
     {
       "id": "c30_q18",
       "cat": "tennis_hockey_fb",
       "catLabel": "Tennis, Hockey & FIFA 2026",
-      "page": "p. 74",
+      "page": "p. 73",
       "badge": "High Yield",
-      "text": "At the 23rd FIFA World Cup 2026 (48 teams; hosts Canada, Mexico, USA; Mascots Clutch, Jayu & Maple), which country beat Argentina in extra time (Ferran Torres 106') to become the FIRST nation holding both Men's & Women's FIFA World Cups simultaneously?",
+      "text": "Who won both the French Open 2026 and US Open 2026 Men's Singles Grand Slam titles?",
       "options": [
-        "France",
-        "Spain (2nd title; Golden Ball Rodri, Golden Glove Unai Simón)",
-        "Germany",
-        "Brazil"
+        "Carlos Alcaraz",
+        "Jannik Sinner",
+        "Novak Djokovic",
+        "Alexander Zverev"
       ],
-      "answer": 1,
-      "explanation": "Spain beat Argentina 1–0 in extra time (Ferran Torres 106', Final PoM). Golden Ball = Rodri (Spain), Golden Boot = Kylian Mbappé (France — all-time WC top scorer with 22 goals), Golden Glove = Unai Simón (Spain), Silver Ball & Boot = Lionel Messi.",
-      "hook": "23rd FIFA WC 2026: SPAIN beat Argentina (Ferran Torres 106'); Golden Ball = Rodri, Boot = Mbappé (22 WC goals), Glove = Unai Simón."
+      "answer": 3,
+      "explanation": "2026 Men's Singles Grand Slams: Australian Open = Carlos Alcaraz, French Open = Alexander Zverev, Wimbledon = Jannik Sinner, US Open = Alexander Zverev.",
+      "hook": "2026 Men's Slams: AO Alcaraz · FO Zverev · Wim Sinner · USO Zverev."
     },
     {
       "id": "c30_q19",
       "cat": "tennis_hockey_fb",
       "catLabel": "Tennis, Hockey & FIFA 2026",
-      "page": "pp. 74–75",
-      "badge": null,
-      "text": "Both Lionel Messi (31 Aug 2026; 208 caps, 126 goals) and Cristiano Ronaldo (5 Nov 2026; 234 caps, 146 goals) retired from international football in 2026. Who won the 79th Santosh Trophy 2026, 135th Durand Cup 2026, and 71st UEFA Champions League 2025–26?",
+      "page": "p. 73",
+      "badge": "High Yield",
+      "text": "Who won both the Australian Open 2026 and US Open 2026 Women's Singles Grand Slam titles?",
       "options": [
-        "Santosh Trophy: West Bengal; Durand Cup: Mohun Bagan; UCL: Real Madrid",
-        "Santosh Trophy: Services; Durand Cup: NorthEast United; UCL: Arsenal",
-        "Santosh Trophy: Kerala; Durand Cup: East Bengal; UCL: PSG",
-        "Santosh Trophy: Services; Durand Cup: East Bengal; UCL: PSG"
+        "Aryna Sabalenka",
+        "Elena Rybakina",
+        "Mirra Andreeva",
+        "Iga Swiatek"
       ],
-      "answer": 3,
-      "explanation": "79th Santosh Trophy (Dhakuakhana, Assam) = Services (beat Kerala); 135th Durand Cup = East Bengal (beat Mohun Bagan); 71st UCL (Budapest) = PSG (beat Arsenal 4–3 pens). Also: Donald Trump got 1st FIFA Peace Prize; David Beckham = 17th knighted footballer; India won 6th SAFF Women's title (Goa).",
-      "hook": "Santosh 79th = Services; Durand 135th = East Bengal; UCL 2025–26 = PSG; FIFA Peace Prize = Trump."
+      "answer": 1,
+      "explanation": "2026 Women's Singles Grand Slams: Australian Open = Elena Rybakina, French Open = Mirra Andreeva (age 19), Wimbledon = Linda Noskova, US Open = Elena Rybakina.",
+      "hook": "2026 Women's Slams: AO Rybakina · FO Andreeva · Wim Noskova · USO Rybakina."
     },
     {
       "id": "c30_q20",
-      "cat": "badm_box_wrest_chess",
-      "catLabel": "Badminton, Boxing, Wrestling & Chess",
-      "page": "p. 75",
+      "cat": "tennis_hockey_fb",
+      "catLabel": "Tennis, Hockey & FIFA 2026",
+      "page": "p. 74",
       "badge": "High Yield",
-      "text": "Who won the Thomas Cup 2026 (where India won Bronze) and Uber Cup 2026 in Denmark, and which Indian shuttler became the FIRST Indian to win Japan Open 2026 (Super 750)?",
+      "text": "Which country won the 23rd FIFA World Cup 2026 (beating Argentina in extra time) to hold both Men's and Women's FIFA World Cups simultaneously?",
       "options": [
-        "Thomas Cup: China; Uber Cup: Japan; Japan Open 2026: P.V. Sindhu",
-        "Thomas Cup: Denmark; Uber Cup: South Korea; Japan Open 2026: Ashmita Chaliha",
-        "Thomas Cup: Indonesia; Uber Cup: China; Japan Open 2026: Lakshya Sen",
-        "Thomas Cup: China; Uber Cup: South Korea; Japan Open 2026: P.V. Sindhu"
+        "France",
+        "Brazil",
+        "Spain",
+        "Germany"
       ],
-      "answer": 3,
-      "explanation": "Thomas Cup 2026 = China (India Bronze); Uber Cup 2026 = South Korea; P.V. Sindhu = 1st Indian Women's Singles winner at Japan Open 2026! Also: Satwik–Chirag won China Masters 2026; Ashmita Chaliha won Korea Masters 2026; Lin Chun-Yi beat Lakshya Sen at All England 2026; Viktor Axelsen retired at 32; Anahat Singh = 1st Indian World Junior Squash champ (Canada).",
-      "hook": "Thomas 26 = China (India B); Uber 26 = S. Korea; Japan Open 26 = P.V. Sindhu; World Jr Squash = Anahat Singh."
+      "answer": 2,
+      "explanation": "Spain defeated Argentina 1–0 in extra time (Ferran Torres 106') at the 23rd FIFA World Cup 2026 (hosted by Canada, Mexico, USA). Golden Ball = Rodri; Golden Boot = Kylian Mbappé; Golden Glove = Unai Simón.",
+      "hook": "23rd FIFA WC 2026 = Spain (beat Argentina) · Golden Ball Rodri · Boot Mbappé."
     },
     {
       "id": "c30_q21",
-      "cat": "badm_box_wrest_chess",
-      "catLabel": "Badminton, Boxing, Wrestling & Chess",
-      "page": "pp. 75–76",
-      "badge": "High Yield",
-      "text": "Who became the FIRST Indian woman (and 2nd Indian after Sushil Kumar 2010) to win Gold at the Senior World Wrestling Championships 2026 (Astana, Kazakhstan), and which Indian boxer reached World No. 1 in 57 kg?",
+      "cat": "tennis_hockey_fb",
+      "catLabel": "Tennis, Hockey & FIFA 2026",
+      "page": "p. 74",
+      "badge": "Core Fact",
+      "text": "Which team won the Men's Hockey India League (HIL) 2026 title in Bhubaneswar?",
       "options": [
-        "Neha Sangwan; Jaismine Lamboria",
-        "Manisha Bhanwala; Jaismine Lamboria",
-        "Manisha Bhanwala; Lovlina Borgohain",
-        "Antim Panghal; Nikhat Zareen"
+        "Kalinga Lancers",
+        "Tamil Nadu Dragons",
+        "Ranchi Royals",
+        "Delhi SG Pipers"
       ],
-      "answer": 1,
-      "explanation": "Manisha Bhanwala won India's 1st women's Senior World Wrestling Gold in Astana 2026! Jaismine Lamboria reached World #1 in 57 kg boxing (won Gold at Liverpool World Boxing 2025 with Meenakshi Hooda; India won 16 medals / 5G at Asian Boxing Ulaanbaatar).",
-      "hook": "1st Indian woman Senior World Wrestling Gold = Manisha Bhanwala (Astana 2026); Boxing World #1 (57kg) = Jaismine Lamboria."
+      "answer": 0,
+      "explanation": "Kalinga Lancers won HIL 2026 in Bhubaneswar. In the FIH Hockey World Cup 2026, Germany won the Men's title and Argentina won the Women's title.",
+      "hook": "HIL 2026 = Kalinga Lancers · FIH WC 2026: Men Germany, Women Argentina."
     },
     {
       "id": "c30_q22",
-      "cat": "badm_box_wrest_chess",
-      "catLabel": "Badminton, Boxing, Wrestling & Chess",
-      "page": "p. 76",
-      "badge": "High Yield",
-      "text": "At the 46th Chess Olympiad 2026 (Samarkand, Uzbekistan), India won the Gaprindashvili Cup for the 3rd consecutive time (Open Silver, Women Bronze). Who became India's 100th Chess Grandmaster?",
+      "cat": "tennis_hockey_fb",
+      "catLabel": "Tennis, Hockey & FIFA 2026",
+      "page": "pp. 74–75",
+      "badge": "Core Fact",
+      "text": "Which club won the 71st UEFA Champions League 2025–26 title in Budapest?",
       "options": [
-        "P. Iniyan (Tamil Nadu)",
-        "Pranav Venkatesh (Tamil Nadu)",
-        "Aravindh Chithambaram (Tamil Nadu)",
-        "Anuj Shrivatri"
+        "Real Madrid",
+        "Arsenal",
+        "Bayern Munich",
+        "Paris Saint-Germain"
       ],
       "answer": 3,
-      "explanation": "22-year-old Anuj Shrivatri (MP's 1st GM) became India's 100th Grandmaster! At Samarkand Olympiad: Open Gold Uzbekistan, Women Gold China; Kazakhstan's Timur Turlov elected 8th FIDE President.",
-      "hook": "100th Indian GM = Anuj Shrivatri (MP); 46th Chess Olympiad = India 3rd straight Gaprindashvili Cup; FIDE Pres = Timur Turlov."
+      "explanation": "Paris Saint-Germain (PSG) beat Arsenal on penalties in Budapest for the 71st UEFA Champions League. In Indian football: 79th Santosh Trophy = Services; 135th Durand Cup = East Bengal.",
+      "hook": "UCL 2025–26 = PSG · 79th Santosh = Services · 135th Durand = East Bengal."
     },
     {
       "id": "c30_q23",
       "cat": "badm_box_wrest_chess",
       "catLabel": "Badminton, Boxing, Wrestling & Chess",
-      "page": "pp. 76–77",
-      "badge": "BPSC Trap",
-      "text": "Who became the FIRST Indian to win the Grand Chess Tour 2026, who won FIDE Women's Candidates 2026 (Cyprus), and who became the world's youngest officially FIDE-rated player (3y 7m 20d)?",
+      "page": "p. 75",
+      "badge": "High Yield",
+      "text": "Which Indian shuttler became the first Indian to win the Women's Singles title at the Japan Open 2026 (Super 750)?",
       "options": [
-        "R. Praggnanandhaa; Divya Deshmukh; Faustino Oro",
-        "D. Gukesh; Divya Deshmukh; Elena Mishra",
-        "R. Praggnanandhaa; R. Vaishali; Sarvagya Singh Kushwaha",
-        "Arjun Erigaisi; Koneru Humpy; Sarvagya Singh Kushwaha"
+        "Ashmita Chaliha",
+        "P.V. Sindhu",
+        "Saina Nehwal",
+        "Unnati Hooda"
       ],
-      "answer": 2,
-      "explanation": "Praggnanandhaa = 1st Indian GCT winner; R. Vaishali = FIDE Women's Candidates 2026; Sarvagya Singh Kushwaha (Sagar, MP, rating 1572) = youngest FIDE-rated player (Elena Mishra, 4y Odisha = youngest female). Also: Divya Deshmukh won FIDE Women's WC 2025 (beat Humpy); Magnus Carlsen won Freestyle Chess WC 2026 & 1st Chess Esports WC; P. Iniyan won 62nd National Chess.",
-      "hook": "1st Indian GCT = Praggnanandhaa; Women's Candidates 26 = R. Vaishali; Youngest FIDE-rated = Sarvagya Singh Kushwaha (MP, 3y 7m)."
+      "answer": 1,
+      "explanation": "P.V. Sindhu became the first Indian to win Japan Open Women's Singles (2026). Also in 2026: Thomas Cup = China (India Bronze); Uber Cup = South Korea; World Junior Squash = Anahat Singh (1st Indian).",
+      "hook": "Japan Open 2026 = P.V. Sindhu · Thomas Cup = China (India B) · Uber Cup = S. Korea."
     },
     {
       "id": "c30_q24",
-      "cat": "other_bihar",
-      "catLabel": "F1, Shooting, Athletics & Bihar Stars",
-      "page": "p. 77",
-      "badge": null,
-      "text": "In the 2026 Formula-1 Grand Prix winners table (p. 77), which driver won the Belgian, Italian (Monza) & Spanish (Madrid) GPs for Mercedes, and who won the British GP vs Hungarian GP?",
+      "cat": "badm_box_wrest_chess",
+      "catLabel": "Badminton, Boxing, Wrestling & Chess",
+      "page": "pp. 75–76",
+      "badge": "High Yield",
+      "text": "Who became the first Indian woman to win Gold at the Senior World Wrestling Championships 2026 (Astana, Kazakhstan)?",
       "options": [
-        "George Russell; British GP: Lando Norris, Hungarian GP: Charles Leclerc",
-        "Max Verstappen; British GP: Lewis Hamilton, Hungarian GP: Lando Norris",
-        "Andrea Kimi Antonelli; British GP: Lewis Hamilton, Hungarian GP: Max Verstappen",
-        "Andrea Kimi Antonelli; British GP: Charles Leclerc (Ferrari), Hungarian GP: Lando Norris (McLaren)"
+        "Antim Panghal",
+        "Vinesh Phogat",
+        "Manisha Bhanwala",
+        "Neha Sangwan"
       ],
-      "answer": 3,
-      "explanation": "F1 2026: Antonelli (Bel/Ita/Spa), Russell (Aze/Aus/Aut), Verstappen (Singapore/Las Vegas), Hamilton (Barcelona), Leclerc (British), Norris (Hungarian).",
-      "hook": "F1 2026: Antonelli = Bel/Ita/Spa; Leclerc = British; Norris = Hungarian; Hamilton = Barcelona."
+      "answer": 2,
+      "explanation": "Manisha Bhanwala became the first Indian woman (and 2nd Indian after Sushil Kumar 2010) to win Senior World Wrestling Gold in Astana 2026. In boxing, Jaismine Lamboria reached World No. 1 (57 kg).",
+      "hook": "1st Indian woman Senior World Wrestling Gold = Manisha Bhanwala (Astana 2026)."
     },
     {
       "id": "c30_q25",
-      "cat": "other_bihar",
-      "catLabel": "F1, Shooting, Athletics & Bihar Stars",
-      "page": "p. 77",
-      "badge": "Bihar Special",
-      "text": "Which BIHAR athlete won Bronze at the Asian Senior Kurash Championship in Dushanbe (Tajikistan), and where did India top the 1st World Yogasana Sports Championship 2026 with 114 medals (102G)?",
+      "cat": "badm_box_wrest_chess",
+      "catLabel": "Badminton, Boxing, Wrestling & Chess",
+      "page": "p. 76",
+      "badge": "High Yield",
+      "text": "Who became India's 100th Chess Grandmaster (and the first GM from Madhya Pradesh)?",
       "options": [
-        "Shailesh Kumar (Jamui); New Delhi",
-        "Sujeet Kumar Singh; EKA Arena, Ahmedabad (Gujarat)",
-        "Sujeet Kumar Singh (Patna); Pune",
-        "Anju Kumari (Bhojpur); Ahmedabad"
+        "Anuj Shrivatri",
+        "P. Iniyan",
+        "Pranav Venkatesh",
+        "Aravindh Chithambaram"
       ],
-      "answer": 1,
-      "explanation": "Sujeet Kumar Singh (Madhepura, Bihar) won Kurash Bronze in Dushanbe! India topped the 1st World Yogasana Championship 2026 in Ahmedabad with 114 medals (102G). Also on p. 77: Esha Singh 25m Pistol Gold + 43/50 WR (Munich); Dheeraj Bommadevara = 1st Indian male recurve Archery WC Final Gold (Mexico); Parul Chaudhary 5000m NR (15:04.26); Sudarsan Pattnaik = Russia Grand Sand Master Cup; Ariha Pangambam = 1st Indian Asian Aerobic Gymnastics Gold.",
-      "hook": "BIHAR's Sujeet Kumar Singh (Madhepura) = Asian Kurash Bronze; 1st World Yogasana = Ahmedabad (India 102G); Esha Singh = 43/50 WR."
+      "answer": 0,
+      "explanation": "22-year-old Anuj Shrivatri (MP's 1st GM) became India's 100th Grandmaster. At the 46th Chess Olympiad 2026 (Samarkand), India won its 3rd straight Gaprindashvili Cup.",
+      "hook": "India's 100th Chess GM = Anuj Shrivatri (Madhya Pradesh)."
     },
     {
       "id": "c30_q26",
-      "cat": "other_bihar",
-      "catLabel": "F1, Shooting, Athletics & Bihar Stars",
-      "page": "p. 78",
-      "badge": "Bihar Special",
-      "text": "Which BIHAR athlete won 4 individual Gold medals at the 46th National Masters Athletics Championship in Thiruvananthapuram, and who became India's fastest sprinter clocking 10.09 seconds in 100m?",
+      "cat": "badm_box_wrest_chess",
+      "catLabel": "Badminton, Boxing, Wrestling & Chess",
+      "page": "pp. 76–77",
+      "badge": "High Yield",
+      "text": "Who became the first Indian to win the Grand Chess Tour (2026)?",
       "options": [
-        "Anju Kumari (Gaya); Gurinder Vir Singh",
-        "Anju Kumari; Gurinder Vir Singh (10.09s)",
-        "Ragini Kumari (Patna); Amlan Borgohain",
-        "Mariyam Fatima (Patna); Animesh Kujur"
+        "D. Gukesh",
+        "Arjun Erigaisi",
+        "Viswanathan Anand",
+        "R. Praggnanandhaa"
       ],
-      "answer": 1,
-      "explanation": "Bhojpur (Bihar)'s Anju Kumari won 4 Gold medals at the 46th National Masters Athletics Championship! Gurinder Vir Singh clocked 10.09s in 100m. Also on p. 78: Sumit Antil F64 Javelin WR 74.82m; Payal Nag (Odisha) = world's 1st quadruple amputee World Para Archery Gold (beat Sheetal Devi); Sabastian Sawe (Kenya) = 1st competitive sub-2-hr marathon (1:59:30, London); Sourav Kothari beat Pankaj Advani (IBSF World Billiards); Rohit Majgul (Gir Somnath) = 1st Siddi athlete picked for CWG/Asian Games; Cycling League of India (CLI) = world's 1st road cycling franchise league.",
-      "hook": "BIHAR's Anju Kumari (Bhojpur) = 4 Masters Golds; Gurinder Vir = 10.09s; Sumit Antil = 74.82m WR; Payal Nag = 1st quad-amputee gold; Sawe = 1:59:30."
+      "answer": 3,
+      "explanation": "R. Praggnanandhaa became the first Indian to win the Grand Chess Tour (2026). R. Vaishali won FIDE Women's Candidates 2026, and Divya Deshmukh won the FIDE Women's World Cup 2025.",
+      "hook": "1st Indian Grand Chess Tour winner = R. Praggnanandhaa · Women's Candidates 26 = R. Vaishali."
     },
     {
       "id": "c30_q27",
-      "cat": "other_bihar",
-      "catLabel": "F1, Shooting, Athletics & Bihar Stars",
-      "page": "p. 79",
-      "badge": "Bihar Special",
-      "text": "Which BIHAR athlete won Men's High Jump T63/42 Gold at the 12th World Para Athletics Championship 2025 (New Delhi), and who became Bihar's FIRST female FIDE Master?",
+      "cat": "badm_box_wrest_chess",
+      "catLabel": "Badminton, Boxing, Wrestling & Chess",
+      "page": "pp. 76–77",
+      "badge": "BPSC Trap",
+      "text": "Who became the world's youngest officially FIDE-rated chess player at age 3 years, 7 months, and 20 days?",
       "options": [
-        "Soman Rana; Mariyam Fatima",
-        "Sharad Kumar; Divya Deshmukh",
-        "Shailesh Kumar; Mariyam Fatima",
-        "Shailesh Kumar; Anshu Kumari"
+        "Elena Mishra",
+        "Sarvagya Singh Kushwaha",
+        "Faustino Oro",
+        "Anish Sarkar"
       ],
-      "answer": 2,
-      "explanation": "Double Bihar p. 79 goldmine: Shailesh Kumar won Men's High Jump T63/42 Gold at 12th World Para Athletics 2025 (New Delhi; Mascot Viraj; India 10th with 22 medals), and Mariyam Fatima became Bihar's 1st female FIDE Master!",
-      "hook": "BIHAR p. 79: Shailesh Kumar = World Para High Jump Gold; Mariyam Fatima = Bihar's 1st female FIDE Master."
+      "answer": 1,
+      "explanation": "Sarvagya Singh Kushwaha (Sagar, MP; rating 1572) became the world's youngest officially FIDE-rated player (Odisha's Elena Mishra became the youngest female at age 4).",
+      "hook": "World's youngest FIDE-rated player = Sarvagya Singh Kushwaha (Sagar, MP, 3y 7m)."
     },
     {
       "id": "c30_q28",
       "cat": "other_bihar",
-      "catLabel": "F1, Shooting, Athletics & Bihar Stars",
-      "page": "p. 79",
+      "catLabel": "Athletics, Shooting & Bihar Stars",
+      "page": "p. 77",
       "badge": "Bihar Special",
-      "text": "Which TWO major national/international sporting events were hosted in BIHAR (Patna & Rajgir) in 2025 (p. 79)?",
+      "text": "Which athlete from Madhepura, Bihar won Bronze at the Asian Senior Kurash Championship in Dushanbe, Tajikistan?",
       "options": [
-        "Khelo India Water Sports Festival (Patna) & Squash World Cup (Rajgir)",
-        "National Para Athletics (Patna) & PKL Final (Rajgir)",
-        "World Para Athletics Grand Prix (Patna) & Archery Premier League (Rajgir)",
-        "1st Indian Open Athletics Meet & Asia Rugby U-20 Sevens Championship"
+        "Shailesh Kumar",
+        "Jhandu Kumar",
+        "Sujeet Kumar Singh",
+        "Soman Rana"
       ],
-      "answer": 3,
-      "explanation": "Patna hosted the 1st Indian Open Athletics Meet (19 Jul 2025), and Rajgir hosted Asia Rugby U-20 Sevens (Indian women's Bronze team included 4 Bihar girls: Gudiya Kumari, Anshu Kumari, Alpana Kumari, Aarti Kumari)!",
-      "hook": "Patna = 1st Indian Open Athletics Meet; Rajgir = Asia Rugby U-20 Sevens (4 Bihar girls Bronze!)."
+      "answer": 2,
+      "explanation": "Sujeet Kumar Singh (Madhepura, Bihar) won Bronze at the Asian Senior Kurash Championship in Dushanbe. Also on p. 77: India topped the 1st World Yogasana Sports Championship 2026 in Ahmedabad (102 Golds).",
+      "hook": "Bihar's Sujeet Kumar Singh (Madhepura) = Asian Senior Kurash Bronze."
     },
     {
       "id": "c30_q29",
       "cat": "other_bihar",
-      "catLabel": "F1, Shooting, Athletics & Bihar Stars",
-      "page": "p. 79",
-      "badge": "High Yield",
-      "text": "Where was the Khelo India Water Sports Festival 2025 held (Mascot: Himalayan Kingfisher; MP #1 with 10G), and which company became Team India's new BCCI lead sponsor?",
+      "catLabel": "Athletics, Shooting & Bihar Stars",
+      "page": "p. 78",
+      "badge": "Bihar Special",
+      "text": "Which athlete from Bhojpur, Bihar won four individual Gold medals at the 46th National Masters Athletics Championship in Thiruvananthapuram?",
       "options": [
-        "Dal Lake, Srinagar (J&K); Apollo Tyres",
-        "Chilika Lake, Odisha; Dream11",
-        "Dal Lake, Srinagar (J&K); Tata Motors",
-        "Vembanad Lake, Kerala; Apollo Tyres"
+        "Anju Kumari",
+        "Mariyam Fatima",
+        "Ragini Kumari",
+        "Anshu Kumari"
       ],
       "answer": 0,
-      "explanation": "Khelo India Water Sports Festival 2025 = Dal Lake, Srinagar (MP #1). BCCI named Apollo Tyres as Team India's new lead sponsor! Also on p. 79: National Sports Policy 2025 replaces 2001 (top 5 by 2047, 2036 Olympics); India won 1st Squash World Cup 2025 (Chennai, beat Hong Kong); Dabang Delhi won PKL 2025; Curacao = smallest FIFA WC nation; Kush Maini = 1st Indian Monaco F2 Sprint winner; 2029 World Police & Fire Games = Gujarat (Ahmedabad/Gandhinagar/Ekta Nagar); Veer Savarkar Sports Complex = Naranpura, Ahmedabad.",
-      "hook": "Khelo India Water = Dal Lake (MP #1); BCCI Sponsor = Apollo Tyres; Squash WC 25 = India (Chennai); PKL 25 = Dabang Delhi; Sports Policy 2025 replaces 2001."
+      "explanation": "Anju Kumari (Bhojpur, Bihar) won 4 Gold medals at the 46th National Masters Athletics Championship. Also on p. 78: Gurinder Vir Singh set the 100m NR at 10.09s; Sumit Antil set the F64 Javelin WR at 74.82m.",
+      "hook": "Bihar's Anju Kumari (Bhojpur) = 4 Golds at 46th National Masters Athletics."
     },
     {
       "id": "c30_q30",
-      "cat": "upcoming_ch31",
-      "catLabel": "Ch. 31: Upcoming Sports Hosts",
-      "page": "p. 80",
-      "badge": "Bihar Special",
-      "text": "Which upcoming 2027 international sporting event in Ch. 31 (p. 80) is scheduled to be hosted at Rajgir, Nalanda (Bihar)?",
+      "cat": "other_bihar",
+      "catLabel": "Athletics, Shooting & Bihar Stars",
+      "page": "p. 78",
+      "badge": "High Yield",
+      "text": "Who became the world's first quadruple amputee to win Gold at the World Para Archery Championships?",
       "options": [
-        "Asian Wrestling Championship 2027",
-        "Fencing World Cup 2027",
-        "Archery Asia Cup 2027",
-        "ISSF World Cup 2027"
+        "Sheetal Devi",
+        "Sarita Adhana",
+        "Rakesh Kumar",
+        "Payal Nag"
       ],
-      "answer": 1,
-      "explanation": "HUGE Bihar BPSC Prelims question: Fencing World Cup 2027 will be hosted at RAJGIR, NALANDA (Bihar)!",
-      "hook": "Fencing World Cup 2027 Host = RAJGIR, NALANDA (Bihar)!"
+      "answer": 3,
+      "explanation": "Payal Nag (Odisha) defeated Sheetal Devi to become the world's first quadruple amputee World Para Archery Gold medallist. Also on p. 78: Kenya's Sabastian Sawe ran the 1st competitive sub-2-hr marathon (1:59:30, London).",
+      "hook": "1st quadruple amputee World Para Archery Gold = Payal Nag (Odisha)."
     },
     {
       "id": "c30_q31",
-      "cat": "upcoming_ch31",
-      "catLabel": "Ch. 31: Upcoming Sports Hosts",
-      "page": "p. 80",
-      "badge": "High Yield",
-      "text": "Who will host the 14th ICC Men's ODI World Cup (2027), the 15th ODI World Cup (2031), and the ICC Champions Trophy 2029?",
+      "cat": "other_bihar",
+      "catLabel": "Athletics, Shooting & Bihar Stars",
+      "page": "p. 79",
+      "badge": "Bihar Special",
+      "text": "Who became Bihar's first female FIDE Master in chess?",
       "options": [
-        "2027: South Africa, Zimbabwe & Namibia | 2031: India & Sri Lanka | CT 2029: England",
-        "2027: Australia & New Zealand | 2031: England | CT 2029: South Africa",
-        "2027: South Africa, Zimbabwe & Namibia | 2031: India & Bangladesh | CT 2029: India",
-        "2027: India & Sri Lanka | 2031: South Africa | CT 2029: India"
+        "Anshu Kumari",
+        "Mariyam Fatima",
+        "Divya Deshmukh",
+        "Ragini Kumari"
       ],
-      "answer": 2,
-      "explanation": "Ch. 31 Cricket Hosts: Men's T20 WC 2028 = Aus–NZ, 2030 = Eng–Ire–Sco; ODI WC 2027 = SA–Zim–Nam, 2031 = Ind–Ban; CT 2029 = India; WTC Finals 2027/29/31 = Eng & Wales; Women's T20 WC 2028 = Pakistan; U-19 Women's T20 WC 2027 = Bangladesh & Nepal; Men's ODI Asia Cup 2027 = Bangladesh.",
-      "hook": "ODI WC: 27 SA-Zim-Nam, 31 Ind-Ban; CT 29 = India; W-T20 28 = Pakistan; U-19 W-T20 27 = Ban-Nep."
+      "answer": 1,
+      "explanation": "Mariyam Fatima became Bihar's first female FIDE Master. Also on p. 79: Bihar's Shailesh Kumar won Men's High Jump T63/42 Gold at the 12th World Para Athletics Championship 2025; Patna hosted the 1st Indian Open Athletics Meet and Rajgir hosted Asia Rugby U-20 Sevens.",
+      "hook": "Mariyam Fatima = Bihar's 1st female FIDE Master · Shailesh Kumar = World Para High Jump Gold."
     },
     {
       "id": "c30_q32",
-      "cat": "upcoming_ch31",
-      "catLabel": "Ch. 31: Upcoming Sports Hosts",
-      "page": "p. 80",
-      "badge": "High Yield",
-      "text": "Who will host the 24th FIFA World Cup (2030), 25th FIFA World Cup (2034), and FIFA Women's World Cup 2027?",
+      "cat": "other_bihar",
+      "catLabel": "Athletics, Shooting & Bihar Stars",
+      "page": "p. 79",
+      "badge": "Core Fact",
+      "text": "Where was the Khelo India Water Sports Festival 2025 hosted (topped by Madhya Pradesh)?",
       "options": [
-        "2030: Argentina & Uruguay | 2034: Saudi Arabia | Women's 2027: Brazil",
-        "2030: Spain & Morocco | 2034: Australia | Women's 2027: Germany",
-        "2030: UK & Ireland | 2034: Qatar | Women's 2027: USA",
-        "2030: Spain, Portugal, Morocco| 2034: Saudi Arabia| Women's 2027: Brazil"
+        "Chilika Lake, Odisha",
+        "Vembanad Lake, Kerala",
+        "Dal Lake, Srinagar",
+        "Naini Lake, Uttarakhand"
       ],
-      "answer": 3,
-      "explanation": "FIFA Hosts (p. 80): 2030 = 6 nations (Spain, Portugal, Morocco, Argentina, Paraguay, Uruguay); 2034 = Saudi Arabia; Women's WC 2027 = Brazil, 2031 = USA/Costa Rica/Jamaica/Mexico, 2035 = UK; AFC Women's Asian Cup 2029 = Uzbekistan.",
-      "hook": "FIFA: 2030 (6 nations), 2034 Saudi Arabia; Women's 27 Brazil, 31 USA+, 35 UK; AFC Women 2029 = Uzbekistan."
+      "answer": 2,
+      "explanation": "Dal Lake, Srinagar (J&K) hosted the Khelo India Water Sports Festival 2025 (Mascot: Himalayan Kingfisher; MP #1 with 10 Golds). Also on p. 79: Apollo Tyres became BCCI's lead sponsor; India won the 1st Squash World Cup 2025 in Chennai.",
+      "hook": "Khelo India Water Sports 2025 = Dal Lake, Srinagar (MP #1)."
     },
     {
       "id": "c30_q33",
       "cat": "upcoming_ch31",
       "catLabel": "Ch. 31: Upcoming Sports Hosts",
       "page": "p. 80",
-      "badge": "High Yield",
-      "text": "Who will host the 21st & 22nd Asian Games (2030 & 2034), 24th Commonwealth Games (2030), 47th Chess Olympiad (2028), and World Indoor Athletics 2028?",
+      "badge": "Bihar Special",
+      "text": "Which upcoming 2027 international sporting event is scheduled to be hosted at Rajgir, Nalanda (Bihar)?",
       "options": [
-        "Asian Games: Doha & Dubai | CWG 2030: New Delhi | Chess Olympiad 2028: Abu Dhabi | Indoor Athletics: Bhubaneswar",
-        "Asian Games: Doha & Riyadh | CWG 2030: Ahmedabad | Chess Olympiad 2028: Riyadh | Indoor Athletics: Pune",
-        "Asian Games: Doha (2030) & Riyadh (2034)| 24th CWG 2030: Ahmedabad (India)| 47th Chess Olympiad 2028: Abu Dhabi| World Indoor Athletics 2028: Bhubaneswar (Odisha)",
-        "Asian Games: Tokyo & Seoul | CWG 2030: London | Chess Olympiad 2028: Tashkent | Indoor Athletics: New Delhi"
+        "Fencing World Cup 2027",
+        "Asian Wrestling Championship 2027",
+        "Archery Asia Cup 2027",
+        "ISSF World Cup 2027"
       ],
-      "answer": 2,
-      "explanation": "Exact Ch. 31 hosts: Asian Games 2030 Doha & 2034 Riyadh; 24th CWG 2030 = Ahmedabad; 47th Chess Olympiad 2028 = Abu Dhabi; World Indoor Athletics 2028 = Bhubaneswar.",
-      "hook": "Asian: 30 Doha, 34 Riyadh; CWG 30 = Ahmedabad; Chess Oly 28 = Abu Dhabi; Indoor Athletics 28 = Bhubaneswar."
+      "answer": 0,
+      "explanation": "Rajgir, Nalanda (Bihar) is scheduled to host the Fencing World Cup 2027 — a top-priority Bihar Special current affairs fact.",
+      "hook": "Fencing World Cup 2027 Host = Rajgir, Nalanda (Bihar)."
     },
     {
       "id": "c30_q34",
-      "cat": "multisport",
-      "catLabel": "Asian, Para, CWG, Olympics & Natl Games",
-      "page": "p. 71",
-      "badge": null,
-      "text": "Which university won the 5th Khelo India University Games 2025 (hosted in Rajasthan; Mascot \"Khamma Ghani\") for the second consecutive time with 67 medals?",
-      "options": [
-        "Chandigarh University",
-        "Panjab University",
-        "Jain University",
-        "Lovely Professional University"
-      ],
-      "answer": 0,
-      "explanation": "Chandigarh University topped the 5th Khelo India University Games 2025 (Rajasthan; Mascot \"Khamma Ghani\") for the 2nd straight time with 67 medals.",
-      "hook": "5th KIUG 2025 (Rajasthan, Khamma Ghani) = Chandigarh University (67 medals, 2nd straight)."
-    },
-    {
-      "id": "c30_q35",
-      "cat": "cricket",
-      "catLabel": "Cricket & Vaibhav Suryavanshi",
-      "page": "pp. 71–72",
-      "badge": "High Yield",
-      "text": "Which franchise won BOTH IPL 2026 (19th ed, beating Gujarat Titans) and WPL 2026 (4th ed, beating Delhi Capitals), and who won the 10th ICC Women's T20 World Cup 2026?",
-      "options": [
-        "Royal Challengers Bengaluru (RCB); England",
-        "Royal Challengers Bengaluru (RCB); Australia",
-        "Mumbai Indians; India",
-        "Gujarat Titans; Australia"
-      ],
-      "answer": 1,
-      "explanation": "RCB won both IPL 2026 (2nd straight; Kagiso Rabada Purple Cap 29 wkts) and WPL 2026 (Smriti Mandhana 377 runs, Sophie Devine 17 wkts). Australia won the 10th Women's T20 WC 2026 (Beth Mooney PoT & PoM).",
-      "hook": "IPL & WPL 2026 double = RCB! 10th Women's T20 WC 2026 = Australia (Beth Mooney)."
-    },
-    {
-      "id": "c30_q36",
-      "cat": "cricket",
-      "catLabel": "Cricket & Vaibhav Suryavanshi",
-      "page": "p. 73",
-      "badge": null,
-      "text": "Who became the FIRST Indian woman cricketer to score centuries in all three international formats (and won BBC Indian Sportswoman of the Year 2025), and who won Wisden 2026 Leading Woman Cricketer?",
-      "options": [
-        "Shafali Verma; Deepti Sharma",
-        "Smriti Mandhana; Jemimah Rodrigues",
-        "Smriti Mandhana; Deepti Sharma",
-        "Harmanpreet Kaur; Smriti Mandhana"
-      ],
-      "answer": 2,
-      "explanation": "Smriti Mandhana hit 100s in all 3 formats (also TIME 100 Sports & BBC Sportswoman 2025); Deepti Sharma won Wisden 2026 Leading Woman Cricketer. Also: Rashid Khan = 1st to 700 T20 wkts; Jos Buttler = 1st to 15,000 T20 runs.",
-      "hook": "Smriti = all-3-format 100s & BBC 2025; Deepti = Wisden 2026; Rashid = 700 T20 wkts; Buttler = 15,000 T20 runs."
-    },
-    {
-      "id": "c30_q37",
-      "cat": "badm_box_wrest_chess",
-      "catLabel": "Badminton, Boxing, Wrestling & Chess",
-      "page": "pp. 75–76",
-      "badge": null,
-      "text": "Who became the FIRST Indian to win the World Junior Squash Championship (in Canada), and who defeated Koneru Humpy to win the FIDE Women's World Cup 2025?",
-      "options": [
-        "Joshna Chinappa; R. Vaishali",
-        "Dipika Pallikal; Divya Deshmukh",
-        "Anahat Singh; Divya Deshmukh",
-        "Anahat Singh; R. Vaishali"
-      ],
-      "answer": 2,
-      "explanation": "Anahat Singh won India's 1st World Junior Squash title (Canada) and Asian Games 2026 silver; Divya Deshmukh defeated Koneru Humpy for the FIDE Women's World Cup 2025!",
-      "hook": "1st Indian World Jr Squash = Anahat Singh; FIDE Women's WC 2025 = Divya Deshmukh (beat Humpy)."
-    },
-    {
-      "id": "c30_q38",
-      "cat": "other_bihar",
-      "catLabel": "F1, Shooting, Athletics & Bihar Stars",
-      "page": "p. 78",
-      "badge": "High Yield",
-      "text": "Who became the world's FIRST quadruple amputee to win World Para Archery Gold (defeating Sheetal Devi), and which Kenyan ran the FIRST competitive sub-2-hour marathon (1:59:30, London)?",
-      "options": [
-        "Payal Nag (Odisha); Sabastian Sawe (Kenya)",
-        "Sheetal Devi; Eliud Kipchoge",
-        "Rakesh Kumar; Sabastian Sawe (Kenya)",
-        "Payal Nag (Odisha); Kelvin Kiptum"
-      ],
-      "answer": 0,
-      "explanation": "Payal Nag (Odisha) became the world's 1st quadruple amputee World Para Archery Gold winner (beating Sheetal Devi); Kenya's Sabastian Sawe ran 1:59:30 in London. Also: Sumit Antil set F64 Javelin WR 74.82m; Sourav Kothari beat Pankaj Advani for IBSF World Billiards.",
-      "hook": "Payal Nag (Odisha) = 1st quad-amputee Para Archery Gold; Sabastian Sawe = 1:59:30 marathon; Sumit Antil = 74.82m WR."
-    },
-    {
-      "id": "c30_q39",
-      "cat": "other_bihar",
-      "catLabel": "F1, Shooting, Athletics & Bihar Stars",
-      "page": "p. 79",
-      "badge": null,
-      "text": "Which team won the 1st Squash World Cup 2025 (in Chennai, beating Hong Kong), which franchise won PKL 2025, and which state will host the 2029 World Police & Fire Games?",
-      "options": [
-        "India; Patna Pirates; Bihar",
-        "India; Dabang Delhi; Haryana",
-        "Egypt; Puneri Paltan; Maharashtra",
-        "India; Dabang Delhi; Gujarat"
-      ],
-      "answer": 3,
-      "explanation": "India won the 1st Squash World Cup 2025 in Chennai; Dabang Delhi won PKL 2025; Gujarat will host the 2029 World Police & Fire Games. Also: National Sports Policy 2025 replaces 2001 (top 5 by 2047, 2036 Olympics); Curacao = smallest FIFA WC nation.",
-      "hook": "Squash WC 25 = India (Chennai); PKL 25 = Dabang Delhi; 2029 World Police Games = Gujarat; Sports Policy 2025 replaces 2001."
-    },
-    {
-      "id": "c30_q40",
       "cat": "upcoming_ch31",
       "catLabel": "Ch. 31: Upcoming Sports Hosts",
       "page": "p. 80",
       "badge": "High Yield",
-      "text": "Which state will host the 39th National Games 2027, where will the 2029 Asian Winter Games & Asian Youth Games be held, and which Indian city hosts Thomas & Uber Cup 2028?",
+      "text": "Which Indian city has been selected to host the 24th Commonwealth Games in 2030?",
       "options": [
-        "Meghalaya; Almaty & Tashkent; New Delhi",
-        "Bihar (National Games); Riyadh & Doha; Bengaluru",
-        "Meghalaya (National Games); Sapporo & Tashkent; Hyderabad",
-        "Goa (National Games); Almaty & Bishkek; New Delhi"
+        "New Delhi",
+        "Bhubaneswar",
+        "Bengaluru",
+        "Ahmedabad"
       ],
-      "answer": 0,
-      "explanation": "39th National Games 2027 = Meghalaya; 2029 Asian Winter = Almaty, Asian Youth = Tashkent; New Delhi hosts Thomas & Uber Cup 2028 (plus ISSF WC 2027, Archery Asia Cup 2027 & ISSF Jr WC 2028). Also: Winter Olympics 2030 = French Alps, 2034 = Salt Lake City; 14th SAG 2027 = Pakistan.",
-      "hook": "39th Natl Games 27 = Meghalaya; 2029 Asian Winter = Almaty, Youth = Tashkent; Thomas & Uber 28 = New Delhi."
+      "answer": 3,
+      "explanation": "Ahmedabad will host the 24th Commonwealth Games 2030. Other key hosts on p. 80: Asian Games 2030 = Doha, 2034 = Riyadh; 47th Chess Olympiad 2028 = Abu Dhabi; World Indoor Athletics 2028 = Bhubaneswar.",
+      "hook": "24th CWG 2030 = Ahmedabad · Asian Games 2030 Doha / 2034 Riyadh."
+    },
+    {
+      "id": "c30_q35",
+      "cat": "upcoming_ch31",
+      "catLabel": "Ch. 31: Upcoming Sports Hosts",
+      "page": "p. 80",
+      "badge": "Core Fact",
+      "text": "Which country will host the 25th FIFA World Cup in 2034?",
+      "options": [
+        "Qatar",
+        "Saudi Arabia",
+        "Australia",
+        "United Kingdom"
+      ],
+      "answer": 1,
+      "explanation": "Saudi Arabia will host the 25th FIFA World Cup 2034 (24th FIFA WC 2030 is co-hosted by Spain, Portugal, Morocco + Argentina, Paraguay, Uruguay; Women's WC 2027 = Brazil).",
+      "hook": "FIFA WC: 2030 (6 nations) · 2034 Saudi Arabia · Women's 2027 Brazil."
+    },
+    {
+      "id": "c30_q36",
+      "cat": "upcoming_ch31",
+      "catLabel": "Ch. 31: Upcoming Sports Hosts",
+      "page": "p. 80",
+      "badge": "High Yield",
+      "text": "Which state is scheduled to host the 39th National Games in 2027?",
+      "options": [
+        "Bihar",
+        "Goa",
+        "Meghalaya",
+        "Assam"
+      ],
+      "answer": 2,
+      "explanation": "Meghalaya will host the 39th National Games 2027. Also on p. 80: ICC ODI WC 2027 = South Africa, Zimbabwe & Namibia; ODI WC 2031 = India & Bangladesh; Champions Trophy 2029 = India; Thomas & Uber Cup 2028 = New Delhi.",
+      "hook": "39th National Games 2027 = Meghalaya · CT 2029 = India · ODI WC 2031 = India–Bangladesh."
     }
   ]
 });

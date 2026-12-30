@@ -17,123 +17,208 @@ window.BPSC_CHAPTERS.push({
   ],
   "questions": [
     {
-      "id": "ch32_q1",
+      "id": "ch32_q01",
       "cat": "ops_p81",
       "catLabel": "Operations (p. 81)",
       "page": "p. 81",
-      "badge": "BPSC Trap",
-      "text": "BIHAR-SPECIFIC OPERATION! Which police force launched \"Naya Savera 3.0\" (July 2026) against human trafficking, commercial sexual exploitation, child labour, and bonded labour?",
+      "badge": "Bihar Special",
+      "text": "Which police force launched 'Naya Savera 3.0' against human trafficking, commercial sexual exploitation, child labour, and bonded labour?",
       "options": [
         "Bihar Police",
-        "Delhi Police",
+        "Uttar Pradesh Police",
         "Jharkhand Police",
-        "Uttar Pradesh Police"
+        "Delhi Police"
       ],
       "answer": 0,
-      "explanation": "Bihar Police launched \"Naya Savera 3.0\" in July 2026 against human trafficking, commercial sexual exploitation, child labour, and bonded labour!",
-      "hook": "Naya Savera 3.0 (Jul 2026) = Bihar Police (anti-trafficking & child/bonded labour)."
+      "explanation": "Bihar Police launched 'Naya Savera 3.0' in July 2026 to combat human trafficking, commercial sexual exploitation, child labour, and bonded labour.",
+      "hook": "Naya Savera 3.0 = Bihar Police (anti-trafficking & child/bonded labour)."
     },
     {
-      "id": "ch32_q2",
-      "cat": "ops_p81",
-      "catLabel": "Operations (p. 81)",
-      "page": "p. 81",
-      "badge": "Core Fact",
-      "text": "Match these Indian Defence & Counter-Terror Operations on p. 81:\n• Operation Drishti (AFMS, Sep & Nov 2026)\n• Operation Sohan (Indian Security Forces, Sep 2026)\n• Project Hawk Eye (J&K Police, Jun 2026)\n• Operation Southern Readiness 26-2 (Indian Navy, Jul 2026)",
-      "options": [
-        "Drishti: Border surveillance | Sohan: Udhampur | Hawk Eye: Amarnath Yatra | Southern Readiness: Air Force",
-        "Drishti: Eye camps | Sohan: Ladakh border | Hawk Eye: Cyber crime | Southern Readiness: Navy",
-        "Drishti: Free mega eye-surgery camps| Sohan: Counter-terror in Udhampur (J&K)| Hawk Eye: Modern surveillance for Amarnath Yatra| Southern Readiness: Multinational maritime security",
-        "Drishti: Satellite tracking | Sohan: Assam floods | Hawk Eye: Anti-drone | Southern Readiness: Antarctica"
-      ],
-      "answer": 2,
-      "explanation": "All four exact p. 81 operations verified!",
-      "hook": "Op Drishti (AFMS eye camps) · Op Sohan (Udhampur CT) · Hawk Eye (Amarnath Yatra) · Southern Readiness (Navy)."
-    },
-    {
-      "id": "ch32_q3",
-      "cat": "ops_p81",
-      "catLabel": "Operations (p. 81)",
-      "page": "p. 81",
-      "badge": "BPSC Trap",
-      "text": "Match these major Anti-Narcotics & Cyber Operations on p. 81:\n• Operation Monsoon Thunder (Nov 2026)\n• Operation Trident 2026 (Oct 2026 — distinct from 1971 Naval Op Trident!)\n• Operation Black Hawk (Aug 2026)\n• Operation Shockwave (Aug 2026)",
-      "options": [
-        "Monsoon Thunder: NCB + US DEA | Trident 2026: Coast Guard | Black Hawk: CBN | Shockwave: Rajasthan Police",
-        "Monsoon Thunder: India NCB + US DEA| Trident 2026: NCB, ED & NE Police| Black Hawk: Central Bureau of Narcotics| Shockwave: Rajasthan Police",
-        "Monsoon Thunder: NCB + Interpol | Trident 2026: BSF | Black Hawk: NIA | Shockwave: Gujarat Police",
-        "Monsoon Thunder: Navy | Trident 2026: Indian Navy | Black Hawk: CBI | Shockwave: Punjab Police"
-      ],
-      "answer": 1,
-      "explanation": "All four exact p. 81 operations verified! Also on p. 81: Gujarat Police = Op Delta Hunt (illegal Bangladeshi nationals), Op Mule Hunt 2.0 (₹44 cr cyber mule accounts), Op Surakshit Cyber Space; UP Police = Op Cy-Vajra (cyber fraud/fake call centres).",
-      "hook": "Drugs/Cyber p. 81: Monsoon Thunder (NCB+DEA) · Trident 2026 (NE drugs/hawala) · Shockwave (RJ border drones) · Cy-Vajra (UP cyber) · Mule/Delta Hunt (Gujarat)."
-    },
-    {
-      "id": "ch32_q4",
-      "cat": "ops_p81",
-      "catLabel": "Operations (p. 81)",
-      "page": "p. 81",
-      "badge": "Core Fact",
-      "text": "Match these International Military / UN Operations on p. 81:\n• Weapons Free Abyei Operation (UNISFA, Jul 2026)\n• Operation Nasr (Jun 2026)\n• Operation Economic Outcast (Aug 2026)",
-      "options": [
-        "Abyei: Somalia | Op Nasr: Iran vs USA | Economic Outcast: UN vs North Korea",
-        "Abyei: Sudan–South Sudan | Op Nasr: Lebanon | Economic Outcast: US Treasury vs Venezuela",
-        "Abyei: Disputed Sudan–South Sudan zone (UNISFA)| Op Nasr: Iran's military operation against Israel| Economic Outcast: US Treasury campaign to cut Iran's remaining economic lifelines",
-        "Abyei: Yemen | Op Nasr: Israel vs Hamas | Economic Outcast: EU vs Russia"
-      ],
-      "answer": 2,
-      "explanation": "All three international operations on p. 81 verified verbatim!",
-      "hook": "Abyei (Sudan–S. Sudan, UNISFA) · Op Nasr (Iran vs Israel) · Economic Outcast (US Treasury vs Iran)."
-    },
-    {
-      "id": "ch32_q5",
+      "id": "ch32_q02",
       "cat": "ops_p82",
       "catLabel": "Operations (p. 82)",
       "page": "p. 82",
-      "badge": "BPSC Trap",
-      "text": "Match these major Indian Humanitarian & Evacuation Operations on p. 82:\n• Operation Swadesh (Govt of India, Jan 2026)\n• Operation Amistad (Indian Army, Jun 2026)\n• Operation Jal Rahat (Indian Army, Jul 2026)",
+      "badge": "High Yield",
+      "text": "What was the objective of the Government of India's 'Operation Swadesh'?",
       "options": [
-        "Swadesh: Evacuation from Ukraine | Amistad: Chile earthquake | Jal Rahat: Kerala floods",
-        "Swadesh: Safe evacuation of Indians stranded in IRAN during violent protests | Amistad: Relief & rescue after devastating 7.2 & 7.5 earthquakes in VENEZUELA | Jal Rahat: Flood relief in ASSAM",
-        "Swadesh: Evacuation from Sudan | Amistad: Myanmar earthquake | Jal Rahat: Bihar floods",
-        "Swadesh: Evacuation from Iran | Amistad: Ecuador earthquake | Jal Rahat: Himachal floods"
+        "Evacuating Indians stranded in Sudan",
+        "Evacuating Indians stranded in Iran",
+        "Evacuating Indians stranded in Ukraine",
+        "Evacuating Indians stranded in Yemen"
       ],
       "answer": 1,
-      "explanation": "All three exact p. 82 humanitarian operations! Notice \"Amistad\" (Spanish for Friendship) = Venezuela earthquakes (7.2 & 7.5), and \"Swadesh\" = evacuating Indians from Iran!",
-      "hook": "Humanitarian Ops: Swadesh (Iran evacuation) · Amistad (Venezuela quakes) · Jal Rahat (Assam floods)."
+      "explanation": "Under Operation Swadesh (January 2026), the Government of India safely evacuated Indian nationals stranded in Iran during violent protests.",
+      "hook": "Operation Swadesh = Safe evacuation of Indians from Iran."
     },
     {
-      "id": "ch32_q6",
+      "id": "ch32_q03",
       "cat": "ops_p82",
       "catLabel": "Operations (p. 82)",
       "page": "p. 82",
-      "badge": "BPSC Trap",
-      "text": "Match these Counter-Terror & Anti-Naxal Operations on p. 82:\n• Operation Mahadev (Army, CRPF & J&K Police, Jul 2025)\n• Operation Trashi-I (Army, CRPF & J&K Police, Feb 2026)\n• Operation Antim Prahar (Maharashtra Police & CRPF, May 2026)\n• Operation Megaburu (CRPF & Jharkhand Police, Jan 2026)",
+      "badge": "High Yield",
+      "text": "Which country received disaster relief and rescue from the Indian Army under 'Operation Amistad' following devastating 7.2 and 7.5 magnitude earthquakes?",
       "options": [
-        "Mahadev: Pulwama | Trashi-I: Kupwara | Antim Prahar: Jharkhand | Megaburu: Bihar",
-        "Mahadev: Pahalgam mastermind | Trashi-I: Kishtwar | Antim Prahar: Chhattisgarh | Megaburu: Gadchiroli",
-        "Mahadev: Amarnath security | Antim Prahar: Bastar (CG) | Megaburu: Odisha",
-        "Mahadev: Eliminated Pahalgam terror mastermind LeT commander Suleiman Shah alias Musa| Trashi-I: Counter-terror in Chatroo, Kishtwar (J&K)| Antim Prahar: Gadchiroli (MH) declared Naxal-free| Megaburu: Anti-Naxal in Saranda & Kolhan forests"
+        "Chile",
+        "Ecuador",
+        "Venezuela",
+        "Peru"
+      ],
+      "answer": 2,
+      "explanation": "The Indian Army conducted Operation Amistad (June 2026) to deliver relief and rescue after 7.2 and 7.5 magnitude earthquakes struck Venezuela.",
+      "hook": "Operation Amistad (Indian Army) = Venezuela earthquake relief."
+    },
+    {
+      "id": "ch32_q04",
+      "cat": "ops_p82",
+      "catLabel": "Operations (p. 82)",
+      "page": "p. 82",
+      "badge": "Core Fact",
+      "text": "In which state did the Indian Army conduct flood-relief operations under 'Operation Jal Rahat'?",
+      "options": [
+        "Bihar",
+        "Kerala",
+        "Himachal Pradesh",
+        "Assam"
       ],
       "answer": 3,
-      "explanation": "All four exact p. 82 operations verified!",
-      "hook": "Op Mahadev (Pahalgam mastermind Suleiman Shah) · Trashi-I (Kishtwar) · Antim Prahar (Gadchiroli Naxal-free) · Megaburu (Jharkhand Saranda/Kolhan)."
+      "explanation": "The Indian Army carried out Operation Jal Rahat (July 2026) for flood rescue and relief in Assam.",
+      "hook": "Operation Jal Rahat (Indian Army) = Assam flood relief."
     },
     {
-      "id": "ch32_q7",
+      "id": "ch32_q05",
+      "cat": "ops_p82",
+      "catLabel": "Operations (p. 82)",
+      "page": "p. 82",
+      "badge": "High Yield",
+      "text": "Which joint counter-terror operation by the Indian Army, CRPF, and J&K Police eliminated Pahalgam terror mastermind Suleiman Shah alias Musa?",
+      "options": [
+        "Operation Mahadev",
+        "Operation Trashi-I",
+        "Operation Sohan",
+        "Operation All Out"
+      ],
+      "answer": 0,
+      "explanation": "Operation Mahadev eliminated LeT commander Suleiman Shah alias Musa, mastermind of the Pahalgam terror attack. (Operation Trashi-I was in Kishtwar, and Operation Sohan was in Udhampur).",
+      "hook": "Operation Mahadev = Eliminated Pahalgam mastermind Suleiman Shah."
+    },
+    {
+      "id": "ch32_q06",
+      "cat": "ops_p82",
+      "catLabel": "Operations (p. 82)",
+      "page": "p. 82",
+      "badge": "BPSC Trap",
+      "text": "Following 'Operation Antim Prahar' by Maharashtra Police and CRPF, which district was declared Naxal-free?",
+      "options": [
+        "Bastar, Chhattisgarh",
+        "Gadchiroli, Maharashtra",
+        "Sukma, Chhattisgarh",
+        "Latehar, Jharkhand"
+      ],
+      "answer": 1,
+      "explanation": "Gadchiroli district in Maharashtra was declared Naxal-free after Operation Antim Prahar (May 2026).",
+      "hook": "Operation Antim Prahar = Gadchiroli (Maharashtra) declared Naxal-free."
+    },
+    {
+      "id": "ch32_q07",
       "cat": "ops_p82",
       "catLabel": "Operations (p. 82)",
       "page": "p. 82",
       "badge": "Core Fact",
-      "text": "Match the remaining National & International Operations on p. 82:\n• Operation Chakra-6 (CBI, Sep 2026) & Operation Jackal-4 (Interpol)\n• Operation Chakravyuh & Operation White Cauldron (DRI) + Operation Kalki & Crystal Fortress (NCB)\n• Operation Upstream (WADA, Apr 2026) & Operation Epic Fury (US Military, Feb 2026)\n• Operation Shastra (Delhi Police), Operation Sanskar (Rajasthan) & Operation Kalanemi (Uttarakhand Police)",
+      "text": "In which state's Saranda and Kolhan forests did CRPF and state police conduct anti-Naxal 'Operation Megaburu'?",
       "options": [
-        "Chakra-6: Digital arrest scams; Jackal-4: West African cyber financial fraud | DRI/NCB: Anti-narcotics syndicates | Upstream: Anti-doping supply chains; Epic Fury: US strikes on Iran nuclear/military infra | Shastra: Social media gun culture; Sanskar: Dungarpur biker gangs; Kalanemi: Fake sadhus/religious conmen",
-        "Chakra-6: Digital arrest | Upstream: River cleaning | Shastra: Arms import",
-        "Chakra-6: Tax evasion | Epic Fury: Venezuela | Kalanemi: Cyber fraud",
-        "Chakra-6: Interpol | Epic Fury: Iran | Kalanemi: Illegal mining"
+        "Odisha",
+        "Chhattisgarh",
+        "Jharkhand",
+        "Madhya Pradesh"
+      ],
+      "answer": 2,
+      "explanation": "CRPF and Jharkhand Police conducted Operation Megaburu (January 2026) in the Saranda and Kolhan forests of Jharkhand.",
+      "hook": "Operation Megaburu = Jharkhand (Saranda & Kolhan forests)."
+    },
+    {
+      "id": "ch32_q08",
+      "cat": "ops_p82",
+      "catLabel": "Operations (p. 82)",
+      "page": "p. 82",
+      "badge": "High Yield",
+      "text": "Which agency launched 'Operation Chakra-6' to crack down on digital arrest scams across India?",
+      "options": [
+        "Enforcement Directorate",
+        "National Investigation Agency",
+        "Narcotics Control Bureau",
+        "Central Bureau of Investigation"
+      ],
+      "answer": 3,
+      "explanation": "CBI launched Operation Chakra-6 (September 2026) against digital arrest syndicates. (Interpol ran Operation Jackal-4 against West African cyber financial fraud).",
+      "hook": "Operation Chakra-6 = CBI crackdown on digital arrest scams."
+    },
+    {
+      "id": "ch32_q09",
+      "cat": "ops_p82",
+      "catLabel": "Operations (p. 82)",
+      "page": "p. 82",
+      "badge": "Core Fact",
+      "text": "Which state police launched 'Operation Kalanemi' against fake sadhus and religious conmen?",
+      "options": [
+        "Uttarakhand Police",
+        "Uttar Pradesh Police",
+        "Rajasthan Police",
+        "Madhya Pradesh Police"
       ],
       "answer": 0,
-      "explanation": "All remaining operations on p. 82 verified verbatim! Together, all 33 operations on pp. 81–82 are covered.",
-      "hook": "p. 82 Extras: Chakra-6 (CBI digital arrest) · Jackal-4 (Interpol) · Upstream (WADA doping) · Epic Fury (US vs Iran) · Kalanemi (UK fake babas)."
+      "explanation": "Uttarakhand Police launched Operation Kalanemi against fake sadhus and religious conmen. (Delhi Police ran Operation Shastra against social media gun culture; UP Police ran Operation Cy-Vajra against cyber fraud).",
+      "hook": "Operation Kalanemi = Uttarakhand Police (fake sadhus)."
+    },
+    {
+      "id": "ch32_q10",
+      "cat": "ops_p81",
+      "catLabel": "Operations (p. 81)",
+      "page": "p. 81",
+      "badge": "Core Fact",
+      "text": "Which two agencies jointly conducted the anti-narcotics 'Operation Monsoon Thunder'?",
+      "options": [
+        "NCB and Interpol",
+        "India's NCB and US DEA",
+        "CBI and US FBI",
+        "DRI and Europol"
+      ],
+      "answer": 1,
+      "explanation": "India's Narcotics Control Bureau (NCB) and the US Drug Enforcement Administration (DEA) jointly executed Operation Monsoon Thunder (November 2026). Also on p. 81: Operation Trident 2026 (NCB, ED & NE Police); Operation Shockwave (Rajasthan Police).",
+      "hook": "Operation Monsoon Thunder = India NCB + US DEA."
+    },
+    {
+      "id": "ch32_q11",
+      "cat": "ops_p81",
+      "catLabel": "Operations (p. 81)",
+      "page": "p. 81",
+      "badge": "Core Fact",
+      "text": "What was the focus of the Armed Forces Medical Services' (AFMS) 'Operation Drishti'?",
+      "options": [
+        "Border satellite surveillance",
+        "Anti-drone radar deployment",
+        "Free mega eye-surgery camps",
+        "High-altitude rescue drills"
+      ],
+      "answer": 2,
+      "explanation": "AFMS organised free mega eye-surgery camps under Operation Drishti. (Project Hawk Eye by J&K Police provided modern surveillance for the Amarnath Yatra).",
+      "hook": "Operation Drishti (AFMS) = Free mega eye-surgery camps."
+    },
+    {
+      "id": "ch32_q12",
+      "cat": "ops_p82",
+      "catLabel": "Operations (p. 82)",
+      "page": "p. 82",
+      "badge": "Core Fact",
+      "text": "Which global body launched 'Operation Upstream' to disrupt illicit doping supply chains?",
+      "options": [
+        "International Olympic Committee",
+        "Interpol",
+        "World Health Organization",
+        "World Anti-Doping Agency"
+      ],
+      "answer": 3,
+      "explanation": "World Anti-Doping Agency (WADA) launched Operation Upstream (April 2026) targeting doping supply chains. Other international ops: Weapons Free Abyei (UNISFA, Sudan–South Sudan), Operation Nasr (Iran vs Israel), Operation Epic Fury (US vs Iran).",
+      "hook": "Operation Upstream = WADA (anti-doping supply chains)."
     }
   ]
 });

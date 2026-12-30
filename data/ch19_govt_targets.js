@@ -29,11 +29,11 @@ window.BPSC_CHAPTERS.push({
       "text": "What is India's target year for launching Chandrayaan-4?",
       "options": [
         "2035",
-        "2029–30",
         "2026–27",
-        "2027–28"
+        "2027–28",
+        "2029–30"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "India's target for launching Chandrayaan-4 is 2027–28.",
       "hook": "Chandrayaan-4 = 2027–28."
     },
@@ -45,12 +45,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which two targets are both set for the year 2028?",
       "options": [
-        "Indian Space Station & 300 MT Steel capacity",
+        "Samudrayaan & 100% indigenous solar cell manufacturing",
         "Chandrayaan-4 & 500 GW Renewable Energy",
-        "Green Railways & HIV/AIDS elimination",
-        "Samudrayaan & 100% indigenous solar cell manufacturing"
+        "Indian Space Station & 300 MT Steel capacity",
+        "Green Railways & HIV/AIDS elimination"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Both sending 3 aquanauts to 6,000 m depth under Samudrayaan and achieving 100% indigenous solar cell manufacturing & self-reliance are targeted for 2028.",
       "hook": "2028 Pair = Samudrayaan (6,000 m) + 100% Indigenous Solar Cells."
     },
@@ -60,14 +60,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "2027–2030 Targets",
       "page": "p. 44",
       "badge": "Numerical",
-      "text": "By 2030, India targets how much Renewable Energy capacity and how much Solar Energy capacity?",
+      "text": "By 2030, what installed Solar Energy capacity does India target (within its 500 GW overall renewable energy goal)?",
       "options": [
-        "450 GW Renewable | 250 GW Solar",
-        "500 GW Renewable | 280 GW Solar",
-        "500 GW Renewable | 300 GW Solar",
-        "600 GW Renewable | 350 GW Solar"
+        "250 GW",
+        "300 GW",
+        "350 GW",
+        "280 GW"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "2030 Energy Targets: 500 GW Renewable Energy and 280 GW Solar Energy.",
       "hook": "2030 Energy = 500 GW RE · 280 GW Solar (NOT 300!)."
     },
@@ -77,14 +77,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "2027–2030 Targets",
       "page": "p. 44",
       "badge": "Numerical",
-      "text": "By 2030, what are India's targets for Steel production capacity and Coal Gasification?",
+      "text": "By 2030, what is India's national target for Coal Gasification?",
       "options": [
-        "300 MT Steel | 50 MT Coal Gasification",
-        "400 MT Steel | 100 MT Coal Gasification",
-        "300 MT Steel | 100 MT Coal Gasification",
-        "250 MT Steel | 150 MT Coal Gasification"
+        "150 million tonnes",
+        "100 million tonnes",
+        "50 million tonnes",
+        "75 million tonnes"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "By 2030, India aims to achieve 300 Metric Tonnes steel capacity and 100 Metric Tonnes coal gasification.",
       "hook": "2030 Industry = 300 MT Steel · 100 MT Coal Gasification."
     },
@@ -96,10 +96,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Which of the following is NOT a 2030 target in Edu Teria's Upcoming Govt Targets table?",
       "options": [
-        "Make Indian Railways Net-Zero Carbon / Green Railways",
+        "30% Electric Vehicles in total vehicle fleet",
         "Establish India's own Space Station",
-        "Make India free from Child Marriage",
-        "30% Electric Vehicles in total vehicle fleet"
+        "Make Indian Railways Net-Zero Carbon / Green Railways",
+        "Make India free from Child Marriage"
       ],
       "answer": 1,
       "explanation": "India's own Space Station (Bharatiya Antariksh Station) is targeted for 2035 — NOT 2030. Child marriage-free India, Green Railways, and 30% EVs are all 2030 targets.",
@@ -128,14 +128,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "2027–2030 Targets",
       "page": "p. 44",
       "badge": "Core Fact",
-      "text": "By 2030, India targets reducing total projected carbon emissions by how much, and increasing textile exports by how many times?",
+      "text": "By 2030, India aims to reduce total projected carbon emissions by:",
       "options": [
-        "3.5 Billion tonnes CO2 | 3x textile exports",
-        "2 Billion tonnes CO2 | 2x textile exports",
-        "1 Billion tonnes CO2 | 3x textile exports",
-        "500 Million tonnes CO2 | 4x textile exports"
+        "1 billion tonnes",
+        "2 billion tonnes",
+        "500 million tonnes",
+        "1.5 billion tonnes"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "2030 targets: 1 billion tonnes reduction in total carbon emissions, and tripling (3x) textile exports.",
       "hook": "2030 = −1 Billion tonnes carbon · 3× textile exports."
     },
@@ -149,8 +149,8 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "2040",
         "2035",
-        "2030",
-        "2047"
+        "2047",
+        "2030"
       ],
       "answer": 1,
       "explanation": "Both reducing GDP emission intensity by 47% (vs 2005) and reaching 60% non-fossil installed power capacity are 2035 targets!",
@@ -162,14 +162,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "2035–2040 Targets",
       "page": "p. 44",
       "badge": "Numerical",
-      "text": "By 2035, India aims to grow its Bio-economy to what size, and create an additional carbon sink of how much CO2 equivalent?",
+      "text": "By 2035, India aims to grow its Bio-economy to what target size?",
       "options": [
-        "$691 billion Bio-economy | 3.5–4 Bt CO2 sink",
-        "$300 billion Bio-economy | 2.5–3 Bt CO2 sink",
-        "$500 billion Bio-economy | 1 Bt CO2 sink",
-        "$1 trillion Bio-economy | 5 Bt CO2 sink"
+        "$300 billion",
+        "$691 billion",
+        "$500 billion",
+        "$850 billion"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "2035 targets (p. 44): Bio-economy of $691 billion and an additional carbon sink of 3.5–4 billion tonnes CO2 equivalent.",
       "hook": "2035 = $691B Bio-economy · 3.5–4 Bt CO2 sink · Indian Space Station."
     },
@@ -179,14 +179,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "2035–2040 Targets",
       "page": "p. 44",
       "badge": "Core Fact",
-      "text": "Match the two landmark ISRO human spaceflight targets:\n(i) Establishing India's own Space Station\n(ii) Landing an Indian astronaut on the Moon",
+      "text": "By which target year does India plan to land an Indian astronaut on the Moon?",
       "options": [
-        "Space Station: 2035 | Moon Landing: 2047",
-        "Space Station: 2028 | Moon Landing: 2040",
-        "Space Station: 2035 | Moon Landing: 2040",
-        "Space Station: 2030 | Moon Landing: 2035"
+        "2040",
+        "2038",
+        "2035",
+        "2045"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "India targets setting up its own Space Station by 2035 and landing an astronaut on the Moon by 2040.",
       "hook": "Space ladder: Chandrayaan-4 (2027–28) → Space Station (2035) → Indian on Moon (2040)."
     },
@@ -200,8 +200,8 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "100 GW (1 lakh MW)",
         "200 GW (2 lakh MW)",
-        "50 GW (50,000 MW)",
-        "150 GW (1.5 lakh MW)"
+        "150 GW (1.5 lakh MW)",
+        "50 GW (50,000 MW)"
       ],
       "answer": 0,
       "explanation": "India aims to raise nuclear power capacity to 100 GW (1,00,000 MW) by 2047.",
@@ -230,14 +230,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "2047–2070 Targets",
       "page": "p. 44",
       "badge": "BPSC Trap",
-      "text": "What is the target year for achieving Zero Carbon Emissions in Mumbai city vs. Net-Zero Carbon Emissions for India as a whole?",
+      "text": "By which target year does Mumbai aim to achieve Net-Zero Carbon Emissions (ahead of India's 2070 target)?",
       "options": [
-        "Mumbai: 2050 | India: 2070",
-        "Mumbai: 2050 | India: 2065",
-        "Mumbai: 2047 | India: 2070",
-        "Mumbai: 2040 | India: 2060"
+        "2045",
+        "2040",
+        "2060",
+        "2050"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Mumbai city targets zero carbon emissions by 2050, while India as a whole targets Net-Zero by 2070.",
       "hook": "Net-Zero Ladder: Indian Railways (2030) → Mumbai (2050) → India (2070)."
     },
@@ -249,12 +249,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Statement",
       "text": "Which pair of targets is INCORRECTLY matched with its target year?",
       "options": [
-        "60% Non-fossil installed electricity capacity — 2030",
         "Indian Railways Net-Zero Carbon — 2030",
         "85% cut in HFC usage — 2047",
+        "60% Non-fossil installed electricity capacity — 2030",
         "30% Electric Vehicles in total fleet — 2030"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "60% non-fossil installed power capacity is a 2035 target (not 2030!).",
       "hook": "Watch the trap: 500 GW RE is 2030, but 60% non-fossil share & 47% emission cut are 2035!"
     },
@@ -266,12 +266,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Numerical",
       "text": "Under the Samudrayaan Mission (target year 2028), how many aquanauts will be sent and to what ocean depth?",
       "options": [
+        "4 aquanauts to 6,000 m",
         "2 aquanauts to 5,000 m",
         "3 aquanauts to 6,000 m",
-        "4 aquanauts to 6,000 m",
         "3 aquanauts to 4,000 m"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Samudrayaan targets sending 3 aquanauts to a depth of 6,000 metres by 2028.",
       "hook": "Samudrayaan = 3 aquanauts · 6,000 m · 2028."
     },
@@ -284,8 +284,8 @@ window.BPSC_CHAPTERS.push({
       "text": "Arrange these four targets in correct chronological order (earliest to latest):\n1. Indian astronaut on Moon\n2. 100% indigenous solar cell manufacturing\n3. Mumbai Zero Carbon\n4. Indian Space Station",
       "options": [
         "4 → 2 → 1 → 3",
-        "2 → 4 → 3 → 1",
         "2 → 1 → 4 → 3",
+        "2 → 4 → 3 → 1",
         "2 → 4 → 1 → 3"
       ],
       "answer": 3,

@@ -2,397 +2,387 @@ window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
 window.BPSC_CHAPTERS.push({
   "id": "ch21_22_nat_summits_ftas",
   "chapterNumber": 21,
-  "title": "National Summits & India FTAs (2025–26)",
-  "subtitle": "Ch. 21–22: All Major National Summits, Venues, Themes & All 5 Free Trade Agreements",
+  "title": "National Summits & India's FTAs (BPSC Standard)",
+  "subtitle": "22 single-fact 72nd BPSC MCQs with strong distractors: Earthshot Mumbai, India Chem, Surajkund, 53rd Book Fair, DGP Conf & India's FTAs",
   "source": "Edu Teria डेढ़ वार्षिकी 2026 · pp. 50–51",
   "categories": [
-    {
-      "id": "summits_late26",
-      "label": "National Summits (May–Nov 2026)"
-    },
-    {
-      "id": "summits_early",
-      "label": "National Summits (Sep 25–May 26)"
-    },
-    {
-      "id": "ftas",
-      "label": "India FTAs 2025–26 (p. 51)"
-    }
+    { "id": "nat_summits", "label": "National Summits 2025–26 (pp. 50–51)" },
+    { "id": "ftas", "label": "India's FTAs & Trade Pacts (p. 51)" }
   ],
   "questions": [
     {
       "id": "ch21_q1",
-      "cat": "summits_late26",
-      "catLabel": "National Summits (May–Nov 2026)",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
       "page": "p. 50",
-      "badge": "BPSC Trap",
-      "text": "India hosted the 6th Earthshot Prize Summit & Ceremony for the FIRST time in November 2026. Where was it held, and what prize amount was awarded to each of the 5 winners?",
+      "badge": "High Yield",
+      "text": "Which Indian city hosted the 6th Earthshot Prize Summit and Ceremony for the first time in India in November 2026?",
       "options": [
-        "Mumbai (Maharashtra) | £1 million each",
-        "Gandhinagar (Gujarat) | €1 million each",
-        "Bengaluru (Karnataka) | £1 million each",
-        "New Delhi | $1 million each"
+        "New Delhi",
+        "Bengaluru",
+        "Mumbai",
+        "Hyderabad"
       ],
-      "answer": 0,
-      "explanation": "The 6th Earthshot Prize Summit & Ceremony (Nov 2026) was hosted by India for the first time in Mumbai, awarding £1 million to each of 5 winners.",
-      "hook": "6th Earthshot Prize (Nov 2026) = Mumbai (1st time in India) · 5 winners × £1M."
+      "answer": 2,
+      "explanation": "India hosted the 6th Earthshot Prize Summit & Ceremony for the first time in Mumbai (November 2026), awarding £1 million to each of the 5 global winners.",
+      "hook": "6th Earthshot Prize Summit (1st time in India, Nov 2026) = Mumbai (£1M per winner)."
     },
     {
       "id": "ch21_q2",
-      "cat": "summits_late26",
-      "catLabel": "National Summits (May–Nov 2026)",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
       "page": "p. 50",
-      "badge": "Core Fact",
-      "text": "Where was the All-India Conference of Chairpersons of Public Accounts Committees (PAC) 2026 held (Nov 2026), and who inaugurated it?",
+      "badge": null,
+      "text": "Which city hosted the All-India Conference of Chairpersons of Public Accounts Committees (PAC) in November 2026?",
       "options": [
-        "Patna (Bihar Assembly) | President Droupadi Murmu",
-        "Thiruvananthapuram| Lok Sabha Speaker Om Birla",
-        "Jaipur (Rajasthan Assembly) | PM Narendra Modi",
-        "New Delhi | Vice President C.P. Radhakrishnan"
+        "Thiruvananthapuram",
+        "Bengaluru",
+        "Bhubaneswar",
+        "Gandhinagar"
       ],
-      "answer": 1,
-      "explanation": "Held in Thiruvananthapuram (Kerala Assembly) in Nov 2026, inaugurated by Lok Sabha Speaker Om Birla. Theme: \"लेखा-परीक्षा जवाबदेही और सुशासन : लोक लेखा समिति की बदलती भूमिका\".",
-      "hook": "PAC Chairpersons 2026 = Thiruvananthapuram (Kerala) · Om Birla."
+      "answer": 0,
+      "explanation": "The All-India Conference of PAC Chairpersons 2026 was held in Thiruvananthapuram, inaugurated by Lok Sabha Speaker Om Birla.",
+      "hook": "All-India PAC Chairpersons Conference 2026 = Thiruvananthapuram (Om Birla)."
     },
     {
       "id": "ch21_q3",
-      "cat": "summits_late26",
-      "catLabel": "National Summits (May–Nov 2026)",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
       "page": "p. 50",
-      "badge": "Core Fact",
-      "text": "Who organised the 6th Anti-Terror Conference 2026 at DRDO Bhawan, New Delhi (Nov 2026), and what was its theme?",
+      "badge": null,
+      "text": "Which agency organised the 6th Anti-Terror Conference 2026 in New Delhi on the theme 'Cross-Border Terrorism'?",
       "options": [
-        "CBI | Theme: \"Zero Tolerance to Terror\"",
-        "IB | Theme: \"Cyber & Border Security\"",
-        "NSG | Theme: \"Countering Urban Terror\"",
-        "National Investigation Agency (NIA)| Theme: \"Cross-Border Terrorism\""
+        "Intelligence Bureau (IB)",
+        "National Investigation Agency (NIA)",
+        "National Security Guard (NSG)",
+        "Central Bureau of Investigation (CBI)"
       ],
-      "answer": 3,
-      "explanation": "The two-day 6th Anti-Terror Conference (Nov 2026) at DRDO Bhawan, New Delhi was organised by NIA on the theme \"सीमा पार आतंकवाद\" (Cross-Border Terrorism).",
-      "hook": "6th Anti-Terror Conf (Nov 2026) = NIA, DRDO Bhawan Delhi · \"सीमा पार आतंकवाद\"."
+      "answer": 1,
+      "explanation": "The National Investigation Agency (NIA) organised the 6th Anti-Terror Conference 2026 at DRDO Bhawan, New Delhi.",
+      "hook": "6th Anti-Terror Conference 2026 = NIA (Theme: 'Cross-Border Terrorism')."
     },
     {
       "id": "ch21_q4",
-      "cat": "summits_late26",
-      "catLabel": "National Summits (May–Nov 2026)",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
       "page": "p. 50",
-      "badge": "Core Fact",
-      "text": "Who organised the 3rd National Conference on Cyber Security, Digital Forensics & Intelligence 2026 (New Delhi) and the 1st All-India Official Language (Rajbhasha) Conference 2026 (New Delhi)?",
+      "badge": null,
+      "text": "Which country was the Partner Country at 'India Chem 2026' (14th edition) held in Mumbai?",
       "options": [
-        "NIELIT (MeitY)| Department of Telecommunications (DoT)",
-        "TRAI | Department of Official Language",
-        "CERT-In | Ministry of Home Affairs",
-        "CDAC | Ministry of Culture"
+        "Germany",
+        "South Korea",
+        "Singapore",
+        "Japan"
       ],
-      "answer": 0,
-      "explanation": "3rd Cyber Security/Digital Forensics Conf = NIELIT (MeitY), New Delhi; 1st All-India Rajbhasha Conference = Department of Telecommunications (DoT), New Delhi (Nov 2026).",
-      "hook": "Cyber Conf = NIELIT (MeitY) · 1st DoT Rajbhasha Conf = New Delhi (Nov 2026)."
+      "answer": 3,
+      "explanation": "Japan was the Partner Country at the 14th India Chem 2026 in Mumbai (Theme: 'Advantage Bharat: An Emerging Global Chemicals Hub').",
+      "hook": "14th India Chem 2026 (Mumbai) Partner Country = Japan."
     },
     {
       "id": "ch21_q5",
-      "cat": "summits_late26",
-      "catLabel": "National Summits (May–Nov 2026)",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
       "page": "p. 50",
-      "badge": "Core Fact",
-      "text": "At India Chem 2026 (14th edition, Oct 2026, Mumbai), which country was the Partner Country, and what was the theme?",
+      "badge": null,
+      "text": "Which hill town hosted the National Conference on e-Governance Reforms in October 2026?",
       "options": [
-        "Partner: USA | Theme: \"Advantage Bharat\"",
-        "Partner: Germany | Theme: \"Green Chemicals 2030\"",
-        "Partner: Japan | Theme: \"Advantage Bharat : An Emerging Global Chemicals Hub\"",
-        "Partner: South Korea | Theme: \"Chemicals for Viksit Bharat\""
+        "Shimla",
+        "Dharamshala",
+        "Dehradun",
+        "Gangtok"
       ],
-      "answer": 2,
-      "explanation": "India Chem 2026 (14th edition, Mumbai, Oct 2026): Partner Country = Japan; Theme = \"Advantage Bharat : An Emerging Global Chemicals Hub\".",
-      "hook": "14th India Chem 2026 = Mumbai · Partner Japan · \"Advantage Bharat\"."
+      "answer": 1,
+      "explanation": "The National Conference on e-Governance Reforms (Oct 2026) was held in Dharamshala (HP), whereas the 29th National Conference on e-Governance (Jul 2026) was held in Jaipur.",
+      "hook": "e-Governance Reforms Conf (Oct 2026) = Dharamshala · 29th National e-Gov = Jaipur."
     },
     {
       "id": "ch21_q6",
-      "cat": "summits_late26",
-      "catLabel": "National Summits (May–Nov 2026)",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
       "page": "p. 50",
-      "badge": "BPSC Trap",
-      "text": "Match the two e-Governance conferences held in 2026 with their exact venues:\n• 29th National Conference on e-Governance (July 2026)\n• National Conference on e-Governance Reforms (Oct 2026)",
+      "badge": null,
+      "text": "What was the official theme of the 10th India Mobile Congress (IMC) 2026 held at Yashobhoomi, New Delhi?",
       "options": [
-        "29th National e-Gov: New Delhi | e-Gov Reforms: Chandigarh",
-        "29th National e-Gov: Mumbai | e-Gov Reforms: Jaipur",
-        "29th National e-Gov: Bengaluru | e-Gov Reforms: Shimla",
-        "29th National e-Gov: Jaipur| e-Gov Reforms: Dharamshala"
+        "Scale Without Boundaries",
+        "Global Digital Innovation",
+        "Silicon to Systems",
+        "Connecting Viksit Bharat"
       ],
-      "answer": 3,
-      "explanation": "29th National Conference on e-Governance (July 2026) = Jaipur, Rajasthan (Theme: \"विकसित भारत 2047 : AI-सक्षम, डेटा-संचालित और सुरक्षित डिजिटल शासन\"). National Conf on e-Governance Reforms (Oct 2026) = Dharamshala, HP (DARPG + HP Govt).",
-      "hook": "29th e-Gov (Jul 26) = Jaipur · e-Gov Reforms (Oct 26) = Dharamshala (HP)."
+      "answer": 0,
+      "explanation": "The 10th IMC 2026 theme was 'Scale Without Boundaries' (4 pillars: Srishti, Samvardhan, Sashakt, Suraksha). ('Silicon to Systems' was Semicon India 2026).",
+      "hook": "10th India Mobile Congress 2026 = 'Scale Without Boundaries'."
     },
     {
       "id": "ch21_q7",
-      "cat": "summits_late26",
-      "catLabel": "National Summits (May–Nov 2026)",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
       "page": "p. 50",
-      "badge": "BPSC Trap",
-      "text": "What was the theme of the 10th India Mobile Congress (IMC) 2026 at Yashobhoomi, New Delhi (Oct 2026), and what were its four pillars?",
+      "badge": null,
+      "text": "Where was the 21st Maritime State Development Council (MSDC) meeting held in October 2026?",
       "options": [
-        "Theme: \"Silicon to Systems\" | 4 Pillars: Design, Build, Scale, Export",
-        "Theme: \"Digital Bharat 2047\" | 4 Pillars: Speed, Scale, Skill, Security",
-        "Theme: \"Scale Without Boundaries\" | 4 Pillars: Srishti, Samvardhan, Sashakt, Suraksha",
-        "Theme: \"Innovate to Transform\" | 4 Pillars: AI, 6G, Cloud, Space"
+        "Visakhapatnam",
+        "Kochi",
+        "Mumbai",
+        "Chennai"
       ],
       "answer": 2,
-      "explanation": "10th IMC 2026 (Yashobhoomi, Oct 2026, DoT + COAI): Theme = \"Scale Without Boundaries\"; 4 Pillars = Srishti, Samvardhan, Sashakt, Suraksha. (\"Innovate to Transform\" was the 9th IMC 2025 theme!).",
-      "hook": "10th IMC 2026 = \"Scale Without Boundaries\" (9th IMC 2025 was \"Innovate to Transform\")."
+      "explanation": "The 21st MSDC meeting was held in Mumbai. Also in Oct 2026: 5th Kautilya Economic Conclave & 12th BRICS Parliamentary Forum were held in New Delhi.",
+      "hook": "21st MSDC = Mumbai · 5th Kautilya Conclave & 12th BRICS Parliamentary = New Delhi."
     },
     {
       "id": "ch21_q8",
-      "cat": "summits_late26",
-      "catLabel": "National Summits (May–Nov 2026)",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
       "page": "p. 50",
-      "badge": "Core Fact",
-      "text": "Match these three October 2026 conferences with their venues/chairs:\n• 5th Kautilya Economic Conclave\n• 21st Maritime State Development Council (MSDC)\n• 12th BRICS Parliamentary Forum",
+      "badge": null,
+      "text": "Who inaugurated the 9th India Water Week 2026 at Bharat Mandapam, New Delhi in September 2026?",
       "options": [
-        "Kautilya: Taj Palace, New Delhi| 21st MSDC: Mumbai| 12th BRICS Parliamentary: New Delhi",
-        "Kautilya: New Delhi | 21st MSDC: Visakhapatnam | 12th BRICS Parliamentary: Jaipur",
-        "Kautilya: Gandhinagar | 21st MSDC: Mumbai | 12th BRICS Parliamentary: New Delhi",
-        "Kautilya: Mumbai | 21st MSDC: Kochi | 12th BRICS Parliamentary: Bengaluru"
+        "President Droupadi Murmu",
+        "Prime Minister Narendra Modi",
+        "Jal Shakti Minister C.R. Patil",
+        "Vice President C.P. Radhakrishnan"
       ],
-      "answer": 0,
-      "explanation": "Oct 2026 trio: 5th Kautilya Economic Conclave = Taj Palace, New Delhi (Finance Ministry + IEG); 21st MSDC = Mumbai (chaired by Sarbananda Sonowal); 12th BRICS Parliamentary Forum = New Delhi (chaired by Om Birla, theme: \"जन-केंद्रित विकास के लिए संसदों का सुदृढ़ीकरण\").",
-      "hook": "Oct 26: 5th Kautilya (Delhi) · 21st MSDC (Mumbai, Sonowal) · 12th BRICS Parl (Delhi, Om Birla)."
+      "answer": 3,
+      "explanation": "Vice President C.P. Radhakrishnan inaugurated the 9th India Water Week 2026 at Bharat Mandapam.",
+      "hook": "9th India Water Week 2026 = Inaugurated by VP C.P. Radhakrishnan."
     },
     {
       "id": "ch21_q9",
-      "cat": "summits_late26",
-      "catLabel": "National Summits (May–Nov 2026)",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
       "page": "p. 50",
-      "badge": "Core Fact",
-      "text": "Who inaugurated the 9th India Water Week 2026 at Bharat Mandapam (Sep 2026), and what was the theme of Semicon India 2026 at Yashobhoomi (Sep 2026)?",
+      "badge": "High Yield",
+      "text": "Which city hosted India's first National AI and Digital Water Summit in May 2026?",
       "options": [
-        "Inaugurated by C.R. Patil | Semicon India Theme: \"Silicon to Systems\"",
-        "Inaugurated by Vice President C.P. Radhakrishnan| Semicon India Theme: \"Silicon to Systems: Building the Ecosystem\"",
-        "Inaugurated by PM Modi | Semicon India Theme: \"Chips for Bharat\"",
-        "Inaugurated by President Murmu | Semicon India Theme: \"Make AI in India\""
+        "Hyderabad",
+        "Bengaluru",
+        "Pune",
+        "Chennai"
       ],
       "answer": 1,
-      "explanation": "9th India Water Week 2026 (Bharat Mandapam, Sep 2026, Jal Shakti Ministry): inaugurated by VP C.P. Radhakrishnan, theme \"जलवायु अनुकूल जल प्रबंधन\". Semicon India 2026 (Yashobhoomi, Sep 2026): theme \"Silicon to Systems: Building the Ecosystem\".",
-      "hook": "9th Water Week = VP C.P. Radhakrishnan (\"जलवायु अनुकूल जल प्रबंधन\") · Semicon 2026 = \"Silicon to Systems\"."
+      "explanation": "Bengaluru hosted India's first National AI & Digital Water Summit 2026.",
+      "hook": "1st National AI & Digital Water Summit 2026 = Bengaluru."
     },
     {
       "id": "ch21_q10",
-      "cat": "summits_late26",
-      "catLabel": "National Summits (May–Nov 2026)",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
       "page": "p. 50",
-      "badge": "Core Fact",
-      "text": "What was the theme of the 11th NITI Aayog Governing Council Meeting (June 2026, Rashtrapati Bhavan, New Delhi)?",
+      "badge": "High Yield",
+      "text": "Where was the 26th Central Zonal Council Meeting (chaired by Union Home Minister Amit Shah) held in May 2026?",
       "options": [
-        "\"विकसित भारत @2047 के लिए समावेशी मानव विकास\"",
-        "\"विकसित राज्य से विकसित भारत\"",
-        "\"टीम इंडिया @2047\"",
-        "\"सहकारी संघवाद और विकास\""
+        "Bastar, Chhattisgarh",
+        "Bhopal, Madhya Pradesh",
+        "Varanasi, Uttar Pradesh",
+        "Dehradun, Uttarakhand"
       ],
       "answer": 0,
-      "explanation": "11th NITI Aayog Governing Council Meeting (June 2026, Rashtrapati Bhavan): Theme = \"विकसित भारत @2047 के लिए समावेशी मानव विकास\". Also in June 2026: \"Youth for Viksit Bharat – MY Bharat Yuva\" Summit at Thyagaraj Stadium, New Delhi.",
-      "hook": "11th NITI Aayog GC (Jun 26) = Rashtrapati Bhavan · \"विकसित भारत @2047 के लिए समावेशी मानव विकास\"."
+      "explanation": "The 26th Central Zonal Council Meeting (covering MP, UP, Chhattisgarh, and Uttarakhand) was held in Bastar, Chhattisgarh.",
+      "hook": "26th Central Zonal Council Meeting (2026) = Bastar, Chhattisgarh."
     },
     {
       "id": "ch21_q11",
-      "cat": "summits_late26",
-      "catLabel": "National Summits (May–Nov 2026)",
-      "page": "p. 50",
-      "badge": "BPSC Trap",
-      "text": "Where were India's FIRST National AI & Digital Water Summit 2026 and the 26th Central Zonal Council Meeting (chaired by Amit Shah) held in May 2026?",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
+      "page": "p. 51",
+      "badge": null,
+      "text": "Which city hosted the 10th National Health Summit in 2026?",
       "options": [
-        "AI & Digital Water Summit: New Delhi | 26th Central Zonal Council: Raipur",
-        "AI & Digital Water Summit: Pune | 26th Central Zonal Council: Lucknow",
-        "AI & Digital Water Summit: Hyderabad | 26th Central Zonal Council: Bhopal",
-        "AI & Digital Water Summit: Bengaluru| 26th Central Zonal Council: Bastar"
+        "New Delhi",
+        "Jaipur",
+        "Chandigarh",
+        "Lucknow"
       ],
-      "answer": 3,
-      "explanation": "May 2026 pair: India's 1st National AI & Digital Water Summit = Bengaluru; 26th Central Zonal Council = Bastar (Chhattisgarh), chaired by Home & Cooperation Minister Amit Shah. (Also Oct 2026: Tribal Constitutional Rights Conf in New Delhi inaugurated by Jual Oram).",
-      "hook": "May 26: 1st AI & Digital Water = Bengaluru · 26th Central Zonal Council = Bastar (CG, Amit Shah)."
+      "answer": 2,
+      "explanation": "The 10th National Health Summit 2026 was held in Chandigarh. (CERT-In Samvad 2026 = Goa; Prakriti 2026 = New Delhi, launching Indian Carbon Market Portal).",
+      "hook": "10th National Health Summit = Chandigarh · CERT-In Samvad = Goa · Prakriti 2026 = New Delhi."
     },
     {
       "id": "ch21_q12",
-      "cat": "summits_early",
-      "catLabel": "National Summits (Sep 25–May 26)",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
       "page": "p. 51",
-      "badge": "Core Fact",
-      "text": "Match these April–May 2026 national summits with their venues:\n• 10th National Health Summit 2026\n• CERT-In Samvad 2026\n• Prakriti 2026 Summit (where Indian Carbon Market Portal was launched)",
+      "badge": "High Yield",
+      "text": "Which country was the Partner Country at the 39th Surajkund International Crafts Mela 2026 in Faridabad?",
       "options": [
-        "10th Health Summit: New Delhi | CERT-In Samvad: Bengaluru | Prakriti 2026: Dehradun",
-        "10th Health Summit: Chandigarh | CERT-In Samvad: Goa | Prakriti 2026: New Delhi",
-        "10th Health Summit: Jaipur | CERT-In Samvad: Mumbai | Prakriti 2026: Gandhinagar",
-        "10th Health Summit: Chandigarh | CERT-In Samvad: Hyderabad | Prakriti 2026: New Delhi"
+        "Morocco",
+        "Jordan",
+        "Tanzania",
+        "Egypt"
       ],
-      "answer": 1,
-      "explanation": "10th National Health Summit (Apr–May 2026) = Chandigarh (MoHFW); CERT-In Samvad (Apr 2026) = Goa; Prakriti 2026 (Mar 2026) = New Delhi (Power Minister inaugurated & launched Indian Carbon Market Portal).",
-      "hook": "10th Health (Chandigarh) · CERT-In Samvad (Goa) · Prakriti 2026 (Delhi, Carbon Market Portal)."
+      "answer": 3,
+      "explanation": "Egypt was the Partner Country at the 39th Surajkund Mela 2026, while Uttar Pradesh and Meghalaya were the joint Theme States.",
+      "hook": "39th Surajkund Mela 2026: Partner = Egypt · Theme States = UP & Meghalaya."
     },
     {
       "id": "ch21_q13",
-      "cat": "summits_early",
-      "catLabel": "National Summits (Sep 25–May 26)",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
       "page": "p. 51",
       "badge": "BPSC Trap",
-      "text": "At the 39th Surajkund International Crafts Mela 2026 (Faridabad, Haryana), which were the Theme States and Partner Country?",
+      "text": "At the 53rd New Delhi World Book Fair (January 2026), which country was the 'Guest of Honour' Country?",
       "options": [
-        "Theme States: Odisha & Madhya Pradesh | Partner Country: UAE",
-        "Theme States: Uttar Pradesh & Meghalaya (jointly)| Partner Country: Egypt (मिस्र)",
-        "Theme State: Rajasthan | Partner Country: Japan",
-        "Theme State: Bihar | Partner Country: Tanzania"
+        "Qatar",
+        "Spain",
+        "Saudi Arabia",
+        "France"
       ],
-      "answer": 1,
-      "explanation": "39th Surajkund Mela 2026 (Jan–Feb 2026, Faridabad): Joint Theme States = Uttar Pradesh & Meghalaya; Partner Country = Egypt (मिस्र).",
-      "hook": "39th Surajkund Mela 2026 = UP + Meghalaya (Theme States) · Egypt (Partner)."
+      "answer": 0,
+      "explanation": "At the 53rd New Delhi World Book Fair (Theme: Indian Military History @75), Qatar was Guest of Honour and Spain was the Focus Country.",
+      "hook": "53rd World Book Fair: Guest of Honour = Qatar · Focus Country = Spain."
     },
     {
       "id": "ch21_q14",
-      "cat": "summits_early",
-      "catLabel": "National Summits (Sep 25–May 26)",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
       "page": "p. 51",
-      "badge": "BPSC Trap",
-      "text": "At the 53rd World Book Fair (Jan 2026, New Delhi), what were the Theme, Guest of Honour Country, and Focus Country?",
+      "badge": "High Yield",
+      "text": "Where was the 60th All-India Conference of Directors General and Inspectors General of Police (DGPs/IGPs) held in November 2025?",
       "options": [
-        "Theme: \"वसुधैव कुटुम्बकम्\" | Guest Country: Russia | Focus Country: France",
-        "Theme: \"भारतीय सैन्य इतिहास\" | Guest Country: Saudi Arabia | Focus Country: Japan",
-        "Theme: \"भारतीय सैन्य इतिहास : शौर्य और प्रज्ञा @75\" | Guest Country: Qatar | Focus Country: Spain",
-        "Theme: \"डिजिटल भारत की पुस्तकें\" | Guest Country: Spain | Focus Country: Qatar"
+        "Bhubaneswar, Odisha",
+        "Nava Raipur, Chhattisgarh",
+        "Jaipur, Rajasthan",
+        "Guwahati, Assam"
       ],
-      "answer": 2,
-      "explanation": "53rd World Book Fair (Jan 2026, New Delhi): Theme = \"भारतीय सैन्य इतिहास : शौर्य और प्रज्ञा @75\"; Guest Country = Qatar; Focus Country = Spain. (Also Jan 2026: 3rd Int'l Conf on Indian Languages, New Delhi, inaugurated by VP).",
-      "hook": "53rd World Book Fair (Jan 26) = Military History @75 · Guest Qatar · Focus Spain."
+      "answer": 1,
+      "explanation": "Chaired by PM Modi, the 60th DGP/IGP Conference was held in Nava Raipur, Chhattisgarh (Theme: 'Viksit Bharat: Suraksha Aayam').",
+      "hook": "60th All-India DGP/IGP Conference = Nava Raipur, Chhattisgarh."
     },
     {
       "id": "ch21_q15",
-      "cat": "summits_early",
-      "catLabel": "National Summits (Sep 25–May 26)",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
       "page": "p. 51",
-      "badge": "Core Fact",
-      "text": "Where was the 60th All-India Conference of DGPs/IGPs held in November 2025, and what was its theme?",
+      "badge": null,
+      "text": "Where was the 2nd Prithvi Summit 2025 (addressed by Union Home Minister Amit Shah) held in December 2025?",
       "options": [
-        "Bhubaneswar (Odisha) | Theme: \"Smart Policing 2047\"",
-        "Jaipur (Rajasthan) | Theme: \"Internal Security\"",
-        "Gandhinagar (Gujarat) | Theme: \"विकसित भारत : सुरक्षा आयाम\"",
-        "Nava Raipur| Chaired by PM Modi| Theme: \"विकसित भारत: सुरक्षा आयाम\""
+        "Indore, Madhya Pradesh",
+        "Pune, Maharashtra",
+        "Gandhinagar, Gujarat",
+        "New Delhi"
       ],
-      "answer": 3,
-      "explanation": "60th DGP/IGP Conference (Nov 2025) = Nava Raipur (Chhattisgarh), chaired by PM Modi (inaugurated by Amit Shah), theme \"विकसित भारत : सुरक्षा आयाम\".",
-      "hook": "60th DGP/IGP (Nov 25) = Nava Raipur (CG) · \"विकसित भारत : सुरक्षा आयाम\"."
+      "answer": 2,
+      "explanation": "The 2nd Prithvi Summit 2025 was held in Gandhinagar, Gujarat. (Sujalam Bharat Vision Summit, 4th World Food India, and 1st Global Manuscript Heritage Conf were in New Delhi).",
+      "hook": "2nd Prithvi Summit 2025 = Gandhinagar, Gujarat."
     },
     {
       "id": "ch21_q16",
-      "cat": "summits_early",
-      "catLabel": "National Summits (Sep 25–May 26)",
+      "cat": "ftas",
+      "catLabel": "India's FTAs & Trade Pacts (p. 51)",
       "page": "p. 51",
-      "badge": "Core Fact",
-      "text": "Match these late-2025 national summits with their venues:\n• 2nd Prithvi Summit 2025 (Dec 2025, Amit Shah)\n• Sujalam Bharat Vision Summit 2025 (Nov 2025)\n• 4th World Food India (Sep 2025) & 1st Global Manuscript Heritage Conf (Sep 2025)",
+      "badge": "High Yield",
+      "text": "Under the India–New Zealand Comprehensive FTA (2026), what long-term investment commitment into India was agreed?",
       "options": [
-        "Prithvi: Gandhinagar (Gujarat)| Sujalam Bharat: Bharat Mandapam| World Food India & Manuscript Conf: New Delhi",
-        "Prithvi: Gandhinagar | Sujalam Bharat: Jaipur | World Food India: Kolkata",
-        "Prithvi: Bhopal | Sujalam Bharat: Bengaluru | World Food India: Hyderabad",
-        "Prithvi: Pune | Sujalam Bharat: Varanasi | World Food India: Mumbai"
+        "$10 billion",
+        "$15 billion",
+        "$25 billion",
+        "$20 billion"
       ],
-      "answer": 0,
-      "explanation": "2nd Prithvi Summit (Dec 2025) = Gandhinagar (linking agri, animal husbandry, dairy, coop with tech; inaugurated by Amit Shah); Sujalam Bharat (Nov 2025) = Bharat Mandapam (Jal Shakti + NITI Aayog); 4th World Food India (Sep 2025, Bharat Mandapam, theme \"समृद्धि के लिए प्रसंस्करण\"); 1st Global Manuscript Heritage Conf (Sep 2025, New Delhi, Culture Ministry). Also: World Water Day Conf 2026 (New Delhi) India theme = \"जल के लिए उद्योग\".",
-      "hook": "Late-25: 2nd Prithvi (Gandhinagar) · Sujalam Bharat & 4th World Food (Bharat Mandapam) · 1st Manuscript Conf (Delhi)."
+      "answer": 3,
+      "explanation": "Effective 20 October 2026, the India–New Zealand FTA eliminates 100% tariffs on Indian exports, expands work visas, and commits $20 billion in investments into India.",
+      "hook": "India–New Zealand FTA (Oct 2026) = 100% tariff elimination + $20B investment."
     },
     {
       "id": "ch21_q17",
       "cat": "ftas",
-      "catLabel": "India FTAs 2025–26 (p. 51)",
+      "catLabel": "India's FTAs & Trade Pacts (p. 51)",
       "page": "p. 51",
-      "badge": "BPSC Trap",
-      "text": "When did the India–New Zealand Comprehensive FTA come into force, and what are its headline commitments?",
+      "badge": "High Yield",
+      "text": "Under the India–UK Comprehensive Economic and Trade Agreement (CETA, effective July 2026), approximately what percentage of Indian products gained zero-duty access to the UK market?",
       "options": [
-        "1 October 2025 | $100 billion investment over 15 years",
-        "15 July 2026 | 99% tariff-free access & $10 billion investment",
-        "20 October 2026| 100% tariff elimination on Indian exports, work visas for Indian professionals & $20 billion investment in India",
-        "1 June 2026 | 98% tariff lines zero-duty"
+        "Nearly 99%",
+        "Nearly 85%",
+        "Nearly 90%",
+        "Nearly 75%"
       ],
-      "answer": 2,
-      "explanation": "India–New Zealand Comprehensive FTA took effect on 20 October 2026: 100% tariff removal on Indian exports, work visas for Indian doctors/nurses/professionals, and $20 billion investment in India.",
-      "hook": "India–NZ FTA = 20 Oct 2026 · 100% duty-free · $20B investment · Work visas."
+      "answer": 0,
+      "explanation": "Effective 15 July 2026, India–UK CETA grants zero-duty access to ~99% of Indian products with a $100 billion bilateral trade target by 2030.",
+      "hook": "India–UK CETA (Jul 2026) = ~99% Indian products zero-duty."
     },
     {
       "id": "ch21_q18",
       "cat": "ftas",
-      "catLabel": "India FTAs 2025–26 (p. 51)",
+      "catLabel": "India's FTAs & Trade Pacts (p. 51)",
       "page": "p. 51",
-      "badge": "BPSC Trap",
-      "text": "When did the India–UK CETA / FTA come into force, and what % of Indian products gained zero-duty access to the UK market?",
+      "badge": null,
+      "text": "Under the India–Oman CEPA (effective June 2026), Oman granted zero-duty access to what share of Indian exports by value?",
       "options": [
-        "27 January 2026 | 90% of Indian products get zero-duty access",
-        "15 July 2026| ~99% of Indian products get zero-duty access",
-        "1 June 2026 | 95% of Indian products get zero-duty access",
-        "20 October 2026 | 100% of Indian products get zero-duty access"
+        "92.50%",
+        "99.38%",
+        "95.10%",
+        "88.75%"
       ],
       "answer": 1,
-      "explanation": "India–UK CETA/FTA took effect on 15 July 2026: ~99% of Indian products gain zero import duty in UK (direct boost to apparel, footwear, IT, professionals), while India reduced duties on British automobiles and whisky.",
-      "hook": "India–UK CETA = 15 Jul 2026 · ~99% zero-duty · UK cars & whisky cheaper."
+      "explanation": "Effective 1 June 2026, Oman granted zero-duty access to 99.38% of Indian exports by value (98.08% of Oman's tariff lines).",
+      "hook": "India–Oman CEPA (Jun 2026) = 99.38% of Indian exports zero-duty."
     },
     {
       "id": "ch21_q19",
       "cat": "ftas",
-      "catLabel": "India FTAs 2025–26 (p. 51)",
+      "catLabel": "India's FTAs & Trade Pacts (p. 51)",
       "page": "p. 51",
-      "badge": "Numerical",
-      "text": "Under the India–Oman CEPA (effective 1 June 2026), Oman granted zero-duty access to what % of Indian exports (by value) and what % of its tariff lines?",
+      "badge": "BPSC Trap",
+      "text": "Which of the following European countries is NOT a member of the four-nation EFTA bloc with which India operationalised TEPA?",
       "options": [
-        "100% of exports & 99.00% of tariff lines",
-        "99.38% of Indian exports & 98.08% of Oman's tariff lines",
-        "85.50% of exports & 88.20% of tariff lines",
-        "95.00% of exports & 90.00% of tariff lines"
+        "Switzerland",
+        "Norway",
+        "Sweden",
+        "Iceland"
       ],
-      "answer": 1,
-      "explanation": "India–Oman CEPA (1 June 2026): Oman gave zero-duty access to 99.38% of Indian exports by value and 98.08% of its tariff lines (previously only 15.33% had zero-duty under MFN!).",
-      "hook": "India–Oman CEPA = 1 Jun 2026 · 99.38% exports / 98.08% tariff lines zero-duty."
+      "answer": 2,
+      "explanation": "The four EFTA members are Switzerland, Norway, Iceland, and Liechtenstein (Sweden is an EU member, not EFTA). India–EFTA TEPA (effective 1 Oct 2025) commits $100B FDI and 10 lakh jobs over 15 years.",
+      "hook": "EFTA 4 = Switzerland, Norway, Iceland, Liechtenstein ($100B FDI / 10L jobs over 15 yrs)."
     },
     {
       "id": "ch21_q20",
       "cat": "ftas",
-      "catLabel": "India FTAs 2025–26 (p. 51)",
+      "catLabel": "India's FTAs & Trade Pacts (p. 51)",
       "page": "p. 51",
-      "badge": "Core Fact",
-      "text": "When did the India–EFTA TEPA come into effect, which 4 European countries belong to EFTA, and what is the binding investment/jobs commitment?",
+      "badge": "High Yield",
+      "text": "Under the India–EFTA Trade and Economic Partnership Agreement (TEPA), what binding FDI commitment did EFTA nations make over 15 years?",
       "options": [
-        "1 October 2025 | Switzerland, Norway, Iceland & Liechtenstein | $100 billion FDI & 10 lakh direct jobs over 15 years",
-        "1 June 2026 | Switzerland, Sweden, Norway & Finland | $50 billion FDI over 10 years",
-        "1 October 2025 | Switzerland, Denmark, Iceland & Liechtenstein | $20 billion FDI over 10 years",
-        "15 July 2026 | Switzerland, Austria, Iceland & Norway | $100 billion FDI over 15 years"
+        "$50 billion",
+        "$75 billion",
+        "$125 billion",
+        "$100 billion"
       ],
-      "answer": 0,
-      "explanation": "India–EFTA TEPA became effective on 1 October 2025 with Switzerland, Norway, Iceland, and Liechtenstein, featuring a binding commitment of $100 billion FDI and 10 lakh direct jobs over 15 years.",
-      "hook": "India–EFTA TEPA = 1 Oct 2025 · SNIL (Switz, Norway, Iceland, Liecht) · $100B / 10L jobs / 15 yrs."
+      "answer": 3,
+      "explanation": "EFTA countries committed $100 billion in FDI and 10 lakh direct jobs in India over 15 years under TEPA.",
+      "hook": "India–EFTA TEPA = $100 billion FDI & 10 lakh jobs over 15 years."
     },
     {
       "id": "ch21_q21",
-      "cat": "ftas",
-      "catLabel": "India FTAs 2025–26 (p. 51)",
-      "page": "p. 51",
-      "badge": "Core Fact",
-      "text": "Regarding the India–EU FTA (talks milestone: 27 January 2026), which sectors will see tariff cuts by India?",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
+      "page": "p. 50",
+      "badge": null,
+      "text": "Which Ministry/Department organised the 1st All-India Official Language (Rajbhasha) Conference 2026 in New Delhi?",
       "options": [
-        "Only automobiles and wine",
-        "Only digital services and software",
-        "Chemicals, machinery, and other industrial goods",
-        "Only agricultural dairy products"
+        "Department of Telecommunications (DoT)",
+        "Ministry of Home Affairs",
+        "Ministry of Education",
+        "Ministry of Culture"
       ],
-      "answer": 2,
-      "explanation": "Under the India–EU FTA (27 Jan 2026), India will cut duties on chemicals, machinery, and industrial goods from the EU — removing most chemical duties immediately and phasing out machinery duties.",
-      "hook": "India–EU FTA (27 Jan 2026) = Chemicals (immediate cut) + Machinery (phased cut)."
+      "answer": 0,
+      "explanation": "The Department of Telecommunications (DoT) organised the 1st All-India Rajbhasha Conference 2026 in New Delhi (while NIELIT/MeitY organised the 3rd Cyber Security & Digital Forensics Conference).",
+      "hook": "1st All-India Rajbhasha Conference 2026 = DoT · 3rd Cyber Security Conf = NIELIT."
     },
     {
       "id": "ch21_q22",
-      "cat": "ftas",
-      "catLabel": "India FTAs 2025–26 (p. 51)",
+      "cat": "nat_summits",
+      "catLabel": "National Summits 2025–26 (pp. 50–51)",
       "page": "p. 51",
-      "badge": "BPSC Trap",
-      "text": "Arrange India's four implemented 2025–26 trade pacts in correct CHRONOLOGICAL order of coming into force:",
+      "badge": null,
+      "text": "At which 2026 summit in New Delhi was the Indian Carbon Market Portal formally launched?",
       "options": [
-        "India–UK → India–EFTA → India–Oman → India–NZ",
-        "India–EFTA → India–UK → India–Oman → India–NZ",
-        "India–Oman → India–EFTA → India–NZ → India–UK",
-        "India–EFTA → India–Oman → India–UK → India–New Zealand"
+        "Sujalam Bharat Summit",
+        "Prakriti 2026 Summit",
+        "Prithvi Summit 2026",
+        "Bharat Climate Summit"
       ],
-      "answer": 3,
-      "explanation": "Exact chronological order: EFTA (1 Oct 2025) → Oman CEPA (1 Jun 2026) → UK CETA (15 Jul 2026) → New Zealand FTA (20 Oct 2026).",
-      "hook": "FTA Chronology: EFTA (Oct 25) → Oman (Jun 26) → UK (Jul 26) → NZ (Oct 26)."
+      "answer": 1,
+      "explanation": "The Indian Carbon Market Portal was launched at the Prakriti 2026 Summit in New Delhi.",
+      "hook": "Indian Carbon Market Portal launched at = Prakriti 2026 Summit (New Delhi)."
     }
   ]
 });
