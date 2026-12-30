@@ -639,6 +639,40 @@ window.BPSC_CHAPTERS.push({
       "answer": 3,
       "explanation": "Sikkim was declared India's first Paperless Judiciary state. (Kerala announced India's 1st dedicated Department for Senior Citizens; Skyroot Aerospace became India's 1st Space-Tech Unicorn; Warangal got India's 1st PM MITRA Park).",
       "hook": "1st Paperless Judiciary state = Sikkim · 1st Senior Citizens Dept = Kerala."
+    },
+    {
+      "id": "c49a_q37",
+      "cat": "infra_econ_sci",
+      "catLabel": "Infra, Tech, Energy & Space",
+      "page": "p. 138",
+      "badge": "Core Fact",
+      "text": "In which city of Madhya Pradesh was the foundation stone laid for India's 7th National Postal Training Centre?",
+      "options": [
+        "Gwalior",
+        "Shivpuri",
+        "Jabalpur",
+        "Ujjain"
+      ],
+      "answer": 1,
+      "explanation": "Communications Minister Jyotiraditya Scindia laid the foundation of India's 7th National Postal Training Centre in Shivpuri, Madhya Pradesh.",
+      "hook": "India's 7th National Postal Training Centre = Shivpuri, MP."
+    },
+    {
+      "id": "c49a_q38",
+      "cat": "states_firsts",
+      "catLabel": "State Firsts & Governance",
+      "page": "p. 139",
+      "badge": "Core Fact",
+      "text": "Which city ranked 1st nationwide in NSO's first-ever District-Level Labour Market Indicator?",
+      "options": [
+        "Bengaluru",
+        "Pune",
+        "Surat",
+        "Ahmedabad"
+      ],
+      "answer": 2,
+      "explanation": "Surat (Gujarat) ranked 1st nationwide in NSO's first District-Level Labour Market Indicator (while Darbhanga, Bihar ranked lowest).",
+      "hook": "NSO 1st District Labour Indicator: #1 Surat · Lowest = Darbhanga."
     }
   ]
 });

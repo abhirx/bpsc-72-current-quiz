@@ -503,6 +503,23 @@ window.BPSC_CHAPTERS.push({
       "answer": 3,
       "explanation": "BCGCL (BHEL + Coal India JV) is establishing India's first commercial Coal-to-Ammonium Nitrate project at Lakhanpur in Jharsuguda district, Odisha.",
       "hook": "1st Coal-to-Ammonium Nitrate project (BHEL+CIL) = Lakhanpur, Jharsuguda (Odisha)."
+    },
+    {
+      "id": "c1a_q29",
+      "cat": "econ_sci",
+      "catLabel": "Economy, Tech & Defence",
+      "page": "p. 10",
+      "badge": "Numerical",
+      "text": "What record value did India's seafood exports reach in FY 2025–26?",
+      "options": [
+        "$7.12 billion",
+        "$8.46 billion",
+        "$9.25 billion",
+        "$6.80 billion"
+      ],
+      "answer": 1,
+      "explanation": "India's seafood exports reached an all-time high of $8.46 billion in FY 2025–26, with the USA as the largest importer by value.",
+      "hook": "FY 2025–26 Seafood Exports = $8.46 billion (USA #1 by value)."
     }
   ]
 });

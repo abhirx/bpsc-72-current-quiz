@@ -571,6 +571,57 @@ window.BPSC_CHAPTERS.push({
       "answer": 3,
       "explanation": "India's 44th UNESCO World Heritage Site comprises 12 forts: 11 in Maharashtra plus Gingee Fort in Tamil Nadu. Also on pp. 163–164: Tribhuvan Sahkari Univ (Anand, Gujarat); National Turmeric Board HQ = Nizamabad.",
       "hook": "44th UNESCO WHS = Maratha Military Landscapes (11 MH + Gingee Fort TN = 12 forts)."
+    },
+    {
+      "id": "c49b_q33",
+      "cat": "states_firsts",
+      "catLabel": "State Firsts & Governance",
+      "page": "p. 148",
+      "badge": "Core Fact",
+      "text": "Which state ranked 1st nationwide in creating health cards for Anganwadi children (79% coverage)?",
+      "options": [
+        "Rajasthan",
+        "Bihar",
+        "Uttar Pradesh",
+        "Madhya Pradesh"
+      ],
+      "answer": 3,
+      "explanation": "Madhya Pradesh ranked 1st (79%), ahead of Rajasthan (2nd) and Bihar (3rd).",
+      "hook": "Anganwadi Health Cards: #1 Madhya Pradesh (79%) · #2 Rajasthan · #3 Bihar."
+    },
+    {
+      "id": "c49b_q34",
+      "cat": "states_firsts",
+      "catLabel": "State Firsts & Governance",
+      "page": "p. 151",
+      "badge": "High Yield",
+      "text": "Which state presented India's first separate Senior Citizens Budget?",
+      "options": [
+        "Kerala",
+        "Tamil Nadu",
+        "Karnataka",
+        "Maharashtra"
+      ],
+      "answer": 0,
+      "explanation": "Kerala became the first Indian state to present a separate Senior Citizens Budget.",
+      "hook": "1st Separate Senior Citizens Budget = Kerala."
+    },
+    {
+      "id": "c49b_q35",
+      "cat": "states_firsts",
+      "catLabel": "State Firsts & Governance",
+      "page": "p. 158",
+      "badge": "High Yield",
+      "text": "Which district of Chhattisgarh became India's first Child Marriage-Free District?",
+      "options": [
+        "Bastar",
+        "Balod",
+        "Surguja",
+        "Dhamtari"
+      ],
+      "answer": 1,
+      "explanation": "Balod district in Chhattisgarh was declared India's first Child Marriage-Free District.",
+      "hook": "India's 1st Child Marriage-Free District = Balod (Chhattisgarh)."
     }
   ]
 });

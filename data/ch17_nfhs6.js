@@ -376,6 +376,57 @@ window.BPSC_CHAPTERS.push({
       "answer": 2,
       "explanation": "NFHS-6: 18.8% of households have a house or land in a woman's name; 79.2% of women aged 15–24 use hygienic methods during menstruation (and 63.6% use their own mobile phone).",
       "hook": "Women property = 18.8% · Menstrual hygiene (15–24) = 79.2% · Own mobile = 63.6%."
+    },
+    {
+      "id": "ch17_q22",
+      "cat": "fert_mat",
+      "catLabel": "Fertility & Maternal",
+      "page": "p. 39",
+      "badge": "Numerical",
+      "text": "According to NFHS-6 (2023–24), what was India's overall Caesarean-section (C-section) delivery rate?",
+      "options": [
+        "21.5%",
+        "27.2%",
+        "32.8%",
+        "18.4%"
+      ],
+      "answer": 1,
+      "explanation": "Under NFHS-6 (2023–24), overall C-section deliveries rose to 27.2% (compared to 21.5% in NFHS-5), with private health facilities recording 52.8%.",
+      "hook": "NFHS-6 C-section: Overall = 27.2% · Private facilities = 52.8%."
+    },
+    {
+      "id": "ch17_q23",
+      "cat": "nutr_soc",
+      "catLabel": "Nutrition, NCDs & Social",
+      "page": "p. 39",
+      "badge": "Numerical",
+      "text": "According to NFHS-6 (2023–24), what percentage of newborns were breastfed within one hour of birth?",
+      "options": [
+        "41.8%",
+        "46.2%",
+        "50.1%",
+        "58.4%"
+      ],
+      "answer": 2,
+      "explanation": "Early initiation of breastfeeding (within 1 hour of birth) improved from 41.8% in NFHS-5 to 50.1% in NFHS-6.",
+      "hook": "NFHS-6 Breastfeeding within 1 hr = 50.1% (up from 41.8%)."
+    },
+    {
+      "id": "ch17_q24",
+      "cat": "nutr_soc",
+      "catLabel": "Nutrition, NCDs & Social",
+      "page": "p. 39",
+      "badge": "High Yield",
+      "text": "Under Women's Empowerment in NFHS-6 (2023–24), what percentage of women operate a bank or savings account of their own?",
+      "options": [
+        "89.0%",
+        "78.6%",
+        "82.4%",
+        "93.5%"
+      ],
+      "answer": 0,
+      "explanation": "Women operating their own bank or savings account rose sharply from 78.6% (NFHS-5) to 89.0% in NFHS-6.",
+      "hook": "NFHS-6 Women's own bank account = 89.0% (up from 78.6%)."
     }
   ]
 });

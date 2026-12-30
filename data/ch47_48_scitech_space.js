@@ -507,6 +507,40 @@ window.BPSC_CHAPTERS.push({
       "answer": 3,
       "explanation": "The SHANTI Act, 2025 ended the 60-year nuclear monopoly, capped liability at 300M SDR, and gave AERB statutory status. Also on p. 128: 3 new Strategic Petroleum Reserve sites = Chandikhol (OD), Bikaner (RJ), Rajkot (GJ).",
       "hook": "SHANTI Act 2025 = ends nuclear monopoly + 300M SDR cap + statutory AERB."
+    },
+    {
+      "id": "c47_q29",
+      "cat": "ai_india",
+      "catLabel": "Artificial Intelligence & Bihar AI",
+      "page": "p. 119",
+      "badge": "Core Fact",
+      "text": "Which state launched 'Sarbat.AI' to teach Artificial Intelligence as a core subject from Class 1 to 12?",
+      "options": [
+        "Haryana",
+        "Kerala",
+        "Karnataka",
+        "Punjab"
+      ],
+      "answer": 3,
+      "explanation": "Punjab launched 'Sarbat.AI' to integrate AI as a core school subject from Class 1 to 12.",
+      "hook": "Sarbat.AI (Classes 1–12 AI curriculum) = Punjab."
+    },
+    {
+      "id": "c47_q30",
+      "cat": "biotech_health",
+      "catLabel": "Biotech, Vaccines & Health",
+      "page": "p. 120",
+      "badge": "Bihar Special",
+      "text": "Which group of six Indian states achieved 100% target coverage under the National HPV Vaccination Campaign by November 2026?",
+      "options": [
+        "Gujarat, Uttar Pradesh, Madhya Pradesh, Mizoram, Andhra Pradesh, and Bihar",
+        "Gujarat, Rajasthan, Haryana, Punjab, Assam, and Bihar",
+        "Uttar Pradesh, Odisha, West Bengal, Jharkhand, Assam, and Bihar",
+        "Kerala, Tamil Nadu, Maharashtra, Goa, Sikkim, and Bihar"
+      ],
+      "answer": 0,
+      "explanation": "Gujarat, Uttar Pradesh, Madhya Pradesh, Mizoram, Andhra Pradesh, and Bihar achieved 100% coverage under the National HPV Vaccination Campaign by November 2026.",
+      "hook": "100% HPV Vaccination (6 states) = GJ, UP, MP, Mizoram, AP, and Bihar."
     }
   ]
 });

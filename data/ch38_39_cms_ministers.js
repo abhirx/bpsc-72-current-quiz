@@ -219,6 +219,74 @@ window.BPSC_CHAPTERS.push({
       "answer": 3,
       "explanation": "As of December 2026 (p. 104), Pralhad Joshi holds additional charge of the Ministry of Education alongside Consumer Affairs/Food & Public Distribution and MNRE.",
       "hook": "Pralhad Joshi = Additional charge of Education (+ Food & MNRE)."
+    },
+    {
+      "id": "ch38_q13",
+      "cat": "cms_govs",
+      "catLabel": "CMs & Governors (p. 103)",
+      "page": "p. 103",
+      "badge": "High Yield",
+      "text": "Who serves as the Governor of West Bengal as of December 2026?",
+      "options": [
+        "C.V. Ananda Bose",
+        "Om Prakash Mathur",
+        "Rajendra Vishwanath Arlekar",
+        "R.N. Ravi"
+      ],
+      "answer": 3,
+      "explanation": "R.N. Ravi serves as Governor of West Bengal (with Suvendu Adhikari as Chief Minister).",
+      "hook": "West Bengal Governor (Dec 2026) = R.N. Ravi."
+    },
+    {
+      "id": "ch38_q14",
+      "cat": "cms_govs",
+      "catLabel": "CMs & Governors (p. 103)",
+      "page": "p. 103",
+      "badge": "High Yield",
+      "text": "Who serves as the Governor of Tamil Nadu as of December 2026?",
+      "options": [
+        "Rajendra Vishwanath Arlekar",
+        "R.N. Ravi",
+        "Arif Mohammad Khan",
+        "Jishnu Dev Varma"
+      ],
+      "answer": 0,
+      "explanation": "Former Bihar Governor Rajendra Vishwanath Arlekar serves as Governor of Tamil Nadu.",
+      "hook": "Tamil Nadu Governor (Dec 2026) = Rajendra Vishwanath Arlekar."
+    },
+    {
+      "id": "ch38_q15",
+      "cat": "cms_govs",
+      "catLabel": "CMs & Governors (p. 103)",
+      "page": "p. 103",
+      "badge": "Core Fact",
+      "text": "Who serves as the Governor of Keralam as of December 2026?",
+      "options": [
+        "Rajendra Vishwanath Arlekar",
+        "Om Prakash Mathur",
+        "Arif Mohammad Khan",
+        "Dr. Sudha Yadav"
+      ],
+      "answer": 1,
+      "explanation": "Om Prakash Mathur serves as Governor of Keralam (with V.D. Satheesan as Chief Minister).",
+      "hook": "Keralam Governor (Dec 2026) = Om Prakash Mathur."
+    },
+    {
+      "id": "ch38_q16",
+      "cat": "cms_govs",
+      "catLabel": "CMs & Governors (p. 103)",
+      "page": "p. 103",
+      "badge": "Core Fact",
+      "text": "Who serves as the Lieutenant Governor of Delhi as of December 2026?",
+      "options": [
+        "Vinay Kumar Saxena",
+        "Manoj Sinha",
+        "Taranjit Singh Sandhu",
+        "Dinesh Sharma"
+      ],
+      "answer": 2,
+      "explanation": "Former Ambassador Taranjit Singh Sandhu serves as Lieutenant Governor of Delhi (while Vinay Kumar Saxena is LG of Ladakh).",
+      "hook": "Delhi LG (Dec 2026) = Taranjit Singh Sandhu · Ladakh LG = Vinay Kumar Saxena."
     }
   ]
 });

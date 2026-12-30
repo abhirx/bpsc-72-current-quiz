@@ -503,6 +503,23 @@ window.BPSC_CHAPTERS.push({
       "answer": 3,
       "explanation": "Fino Payments Bank became the first Payments Bank approved to convert into a Small Finance Bank. (PNB was the 1st bank to adopt '.bank.in'; Juspay was India's 1st 2026 Unicorn; MP introduced India's 1st 3-year Rolling Budget).",
       "hook": "1st Payments Bank → Small Finance Bank = Fino Payments Bank."
+    },
+    {
+      "id": "c51_q29",
+      "cat": "agri_infra_states",
+      "catLabel": "Agri, Infra, States & Bihar Econ",
+      "page": "p. 188",
+      "badge": "Core Fact",
+      "text": "Which state ranked 1st in India's 2025–26 sugar production?",
+      "options": [
+        "Uttar Pradesh",
+        "Karnataka",
+        "Maharashtra",
+        "Tamil Nadu"
+      ],
+      "answer": 2,
+      "explanation": "Maharashtra ranked 1st in 2025–26 sugar production, ahead of Uttar Pradesh (2nd) and Karnataka (3rd), with Bihar at 7th.",
+      "hook": "2025–26 Sugar Production: #1 Maharashtra · #2 UP · #3 Karnataka · #7 Bihar."
     }
   ]
 });

@@ -643,6 +643,23 @@ window.BPSC_CHAPTERS.push({
       "answer": 2,
       "explanation": "Meghalaya will host the 39th National Games 2027. Also on p. 80: ICC ODI WC 2027 = South Africa, Zimbabwe & Namibia; ODI WC 2031 = India & Bangladesh; Champions Trophy 2029 = India; Thomas & Uber Cup 2028 = New Delhi.",
       "hook": "39th National Games 2027 = Meghalaya · CT 2029 = India · ODI WC 2031 = India–Bangladesh."
+    },
+    {
+      "id": "c30_q37",
+      "cat": "other_bihar",
+      "catLabel": "Athletics, Shooting & Bihar Stars",
+      "page": "p. 79",
+      "badge": "Core Fact",
+      "text": "Which state topped the medal table at the Khelo India Water Sports Festival 2025?",
+      "options": [
+        "Kerala",
+        "Odisha",
+        "Jammu & Kashmir",
+        "Madhya Pradesh"
+      ],
+      "answer": 3,
+      "explanation": "Madhya Pradesh topped the Khelo India Water Sports Festival 2025 (hosted at Dal Lake, Srinagar) with 10 Gold medals.",
+      "hook": "Khelo India Water Sports 2025 #1 = Madhya Pradesh (10 Golds)."
     }
   ]
 });

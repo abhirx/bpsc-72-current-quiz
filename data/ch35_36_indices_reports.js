@@ -495,6 +495,57 @@ window.BPSC_CHAPTERS.push({
       "answer": 3,
       "explanation": "Under PHDI (adjusting for carbon & material footprint), India's rank jumps by 18 places. In the new Nature Relationship Index (NRI), India scored 0.47.",
       "hook": "PHDI 2026 = India jumps +18 places · NRI = 0.47."
+    },
+    {
+      "id": "ch35_q29",
+      "cat": "national_idx",
+      "catLabel": "National & Bihar (p. 100)",
+      "page": "p. 100",
+      "badge": "Bihar Special",
+      "text": "In Swachh Vayu Survekshan 2026 (10 lakh+ population category), what was Patna's national rank?",
+      "options": [
+        "16th",
+        "10th",
+        "12th",
+        "18th"
+      ],
+      "answer": 0,
+      "explanation": "Patna ranked 16th (178 points) in Swachh Vayu Survekshan 2026 (10 lakh+ category, topped by Lucknow with 198 points).",
+      "hook": "Swachh Vayu Survekshan 2026: Patna = 16th (178 pts)."
+    },
+    {
+      "id": "ch35_q30",
+      "cat": "national_idx",
+      "catLabel": "National & Bihar (p. 100)",
+      "page": "p. 100",
+      "badge": "Core Fact",
+      "text": "Which state ranked last among major states in NITI Aayog's Fiscal Health Index 2026?",
+      "options": [
+        "Bihar",
+        "Punjab",
+        "West Bengal",
+        "Kerala"
+      ],
+      "answer": 1,
+      "explanation": "Punjab (score 12.4) ranked last in NITI Aayog's Fiscal Health Index 2026, while Odisha (73.1) ranked 1st.",
+      "hook": "Fiscal Health Index 2026: #1 Odisha (73.1) · Last = Punjab (12.4)."
+    },
+    {
+      "id": "ch35_q31",
+      "cat": "national_idx",
+      "catLabel": "National & Bihar (p. 100)",
+      "page": "p. 100",
+      "badge": "BPSC Trap",
+      "text": "According to MoSPI's Annual Survey of Industries, which state contributes the highest share of industrial Gross Value Added (GVA) in India?",
+      "options": [
+        "Tamil Nadu",
+        "Gujarat",
+        "Maharashtra",
+        "Karnataka"
+      ],
+      "answer": 2,
+      "explanation": "Maharashtra (15.92%) leads India in industrial GVA, ahead of Gujarat (14.10%) and Tamil Nadu (10.90%), whereas Tamil Nadu leads in total number of factories.",
+      "hook": "ASI GVA #1 = Maharashtra (15.92%) · Factories #1 = Tamil Nadu."
     }
   ]
 });

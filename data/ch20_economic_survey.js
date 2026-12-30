@@ -652,6 +652,74 @@ window.BPSC_CHAPTERS.push({
       "answer": 1,
       "explanation": "Chapter 16 frames a three-stage progression: Swadeshi → Strategic Resilience → Strategic Indispensability, paired with a National Input Cost Reduction Strategy.",
       "hook": "Survey Ch. 16 = Swadeshi → Strategic Resilience → Strategic Indispensability."
+    },
+    {
+      "id": "ch20_q38",
+      "cat": "external_inf",
+      "catLabel": "External, FDI & Inflation",
+      "page": "p. 46",
+      "badge": "Numerical",
+      "text": "According to Economic Survey 2025–26, what was India's gross FDI inflow during April–November 2025?",
+      "options": [
+        "$52.4 billion",
+        "$58.9 billion",
+        "$71.2 billion",
+        "$64.7 billion"
+      ],
+      "answer": 3,
+      "explanation": "During April–November 2025, India recorded gross FDI inflows of $64.7 billion.",
+      "hook": "Gross FDI (Apr–Nov 2025) = $64.7 billion."
+    },
+    {
+      "id": "ch20_q39",
+      "cat": "infra_edu",
+      "catLabel": "Infra, Space, Health & Edu",
+      "page": "p. 47",
+      "badge": "Numerical",
+      "text": "According to Economic Survey 2025–26, India's total installed power capacity reached what level by November 2025?",
+      "options": [
+        "509.74 GW",
+        "462.30 GW",
+        "485.10 GW",
+        "540.20 GW"
+      ],
+      "answer": 0,
+      "explanation": "By November 2025, India's total installed power capacity reached 509.74 GW, with the demand–supply gap falling to zero.",
+      "hook": "Economic Survey Power Capacity (Nov 2025) = 509.74 GW (0% deficit)."
+    },
+    {
+      "id": "ch20_q40",
+      "cat": "fiscal_bank",
+      "catLabel": "Fiscal, Banking & Markets",
+      "page": "p. 46",
+      "badge": "Numerical",
+      "text": "According to Economic Survey 2025–26, how many Demat accounts were recorded in India by December 2025?",
+      "options": [
+        "16.4 crore",
+        "21.6 crore",
+        "18.2 crore",
+        "25.8 crore"
+      ],
+      "answer": 1,
+      "explanation": "India's Demat accounts crossed 21.6 crore by December 2025, alongside 12 crore+ unique investors.",
+      "hook": "Demat Accounts (Dec 2025) = 21.6 crore."
+    },
+    {
+      "id": "ch20_q41",
+      "cat": "infra_edu",
+      "catLabel": "Infra, Space, Health & Edu",
+      "page": "p. 49",
+      "badge": "Numerical",
+      "text": "According to Economic Survey 2025–26, total employed persons (aged 15+) in India reached what figure in Q2 FY 2025–26?",
+      "options": [
+        "51.8 crore",
+        "60.4 crore",
+        "56.2 crore",
+        "48.5 crore"
+      ],
+      "answer": 2,
+      "explanation": "Total employed persons (age 15+) reached 56.2 crore in Q2 FY 2025–26, adding 8.7 lakh over Q1.",
+      "hook": "Employed persons (15+, Q2 FY26) = 56.2 crore."
     }
   ]
 });
