@@ -571,6 +571,74 @@ window.BPSC_CHAPTERS.push({
       "answer": 3,
       "explanation": "Khushboo Kumari (Banka) and Pushpa Prasad (Gopalganj) are the two Bihar teachers among 48 National Teachers' Award 2026 recipients. Also on p. 62: Indira Gandhi Peace Prize 2025 = Graça Machel; 44th Lokmanya Tilak Award = NSA Ajit Doval; Republic Day 2026 Best State Tableau = Maharashtra.",
       "hook": "Bihar National Teachers 2026 = Khushboo Kumari (Banka) & Pushpa Prasad (Gopalganj)."
+    },
+    {
+      "id": "ch26_q33",
+      "cat": "sports_sci_civic",
+      "catLabel": "Sports, Science & Civic (pp. 61–62)",
+      "page": "p. 61",
+      "badge": "High Yield",
+      "text": "Who won the Laureus World Sportsman and Sportswoman of the Year awards in 2026?",
+      "options": [
+        "Carlos Alcaraz and Aryna Sabalenka",
+        "Jannik Sinner and Iga Swiatek",
+        "Novak Djokovic and Coco Gauff",
+        "Carlos Alcaraz and Simone Biles"
+      ],
+      "answer": 0,
+      "explanation": "Spain's Carlos Alcaraz and Belarus's Aryna Sabalenka won the 2026 Laureus World Sports Awards. (Ballon d'Or 2026 went to Harry Kane & Alexia Putellas).",
+      "hook": "Laureus 2026 = Carlos Alcaraz & Aryna Sabalenka."
+    },
+    {
+      "id": "ch26_q34",
+      "cat": "sports_sci_civic",
+      "catLabel": "Sports, Science & Civic (pp. 61–62)",
+      "page": "p. 62",
+      "badge": "High Yield",
+      "text": "Who was honoured with the Indira Gandhi Prize for Peace, Disarmament and Development (2025)?",
+      "options": [
+        "Michelle Bachelet",
+        "Graça Machel",
+        "Navanethem Pillay",
+        "Ellen Johnson Sirleaf"
+      ],
+      "answer": 1,
+      "explanation": "Mozambican humanitarian Graça Machel received the Indira Gandhi Peace Prize 2025.",
+      "hook": "Indira Gandhi Peace Prize 2025 = Graça Machel."
+    },
+    {
+      "id": "ch26_q35",
+      "cat": "sports_sci_civic",
+      "catLabel": "Sports, Science & Civic (pp. 61–62)",
+      "page": "p. 62",
+      "badge": "High Yield",
+      "text": "Who received the 44th Lokmanya Tilak National Award in 2026?",
+      "options": [
+        "S. Jaishankar",
+        "Nitin Gadkari",
+        "Ajit Doval",
+        "Rajnath Singh"
+      ],
+      "answer": 2,
+      "explanation": "National Security Advisor (NSA) Ajit Doval received the 44th Lokmanya Tilak National Award 2026.",
+      "hook": "44th Lokmanya Tilak Award 2026 = NSA Ajit Doval."
+    },
+    {
+      "id": "ch26_q36",
+      "cat": "sports_sci_civic",
+      "catLabel": "Sports, Science & Civic (pp. 61–62)",
+      "page": "p. 62",
+      "badge": "Core Fact",
+      "text": "Which state won the Best State Tableau award at the 77th Republic Day Parade (2026)?",
+      "options": [
+        "Uttar Pradesh",
+        "Gujarat",
+        "Uttarakhand",
+        "Maharashtra"
+      ],
+      "answer": 3,
+      "explanation": "Maharashtra won Best State Tableau at the 2026 Republic Day Parade with the theme 'गणेशोत्सव के माध्यम से आत्मनिर्भर भारत'.",
+      "hook": "Republic Day 2026 Best State Tableau = Maharashtra."
     }
   ]
 });

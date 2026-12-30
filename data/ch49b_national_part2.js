@@ -622,6 +622,57 @@ window.BPSC_CHAPTERS.push({
       "answer": 1,
       "explanation": "Balod district in Chhattisgarh was declared India's first Child Marriage-Free District.",
       "hook": "India's 1st Child Marriage-Free District = Balod (Chhattisgarh)."
+    },
+    {
+      "id": "c49b_q36",
+      "cat": "bihar_goldmine",
+      "catLabel": "Bihar National Milestones (pp. 148–164)",
+      "page": "p. 159",
+      "badge": "Bihar Special",
+      "text": "Which Bihar city hosted the 3rd International Literature Festival 'Unmesha' and the National Summit on Technical Textiles?",
+      "options": [
+        "Rajgir",
+        "Bhagalpur",
+        "Gaya",
+        "Patna"
+      ],
+      "answer": 3,
+      "explanation": "Patna hosted both the 3rd International Literature Festival 'Unmesha' and the National Summit on Technical Textiles.",
+      "hook": "3rd Unmesha Literature Festival = Patna."
+    },
+    {
+      "id": "c49b_q37",
+      "cat": "bihar_goldmine",
+      "catLabel": "Bihar National Milestones (pp. 148–164)",
+      "page": "p. 160",
+      "badge": "Bihar Special",
+      "text": "What is the total length of the newly inaugurated Aunta–Simaria Ganga Bridge in Bihar?",
+      "options": [
+        "8.15 km",
+        "5.50 km",
+        "10.20 km",
+        "12.50 km"
+      ],
+      "answer": 0,
+      "explanation": "The 8.15 km Aunta–Simaria Ganga Bridge cuts North–South Bihar travel distance by up to 100 km.",
+      "hook": "Aunta–Simaria Ganga Bridge = 8.15 km."
+    },
+    {
+      "id": "c49b_q38",
+      "cat": "states_firsts",
+      "catLabel": "State Firsts & Governance",
+      "page": "p. 159",
+      "badge": "High Yield",
+      "text": "Which village in Sikkim became India's first 'Digital Nomad Village'?",
+      "options": [
+        "Pelling",
+        "Yakten",
+        "Lachung",
+        "Ravangla"
+      ],
+      "answer": 1,
+      "explanation": "Yakten village in Sikkim became India's first Digital Nomad Village. Also on pp. 159–160: Jharkhand launched India's 1st Mining Tourism; Guwahati got India's 22nd IIM.",
+      "hook": "1st Digital Nomad Village = Yakten (Sikkim) · 22nd IIM = Guwahati."
     }
   ]
 });

@@ -673,6 +673,40 @@ window.BPSC_CHAPTERS.push({
       "answer": 2,
       "explanation": "Surat (Gujarat) ranked 1st nationwide in NSO's first District-Level Labour Market Indicator (while Darbhanga, Bihar ranked lowest).",
       "hook": "NSO 1st District Labour Indicator: #1 Surat · Lowest = Darbhanga."
+    },
+    {
+      "id": "c49a_q39",
+      "cat": "states_firsts",
+      "catLabel": "State Firsts & Governance",
+      "page": "p. 144",
+      "badge": "High Yield",
+      "text": "Which eastern Ladakh village near the India–China border became India's first 'Model Border Village' under the Vibrant Villages Programme?",
+      "options": [
+        "Demchok",
+        "Chumur",
+        "Hanle",
+        "Turtuk"
+      ],
+      "answer": 1,
+      "explanation": "Chumur village in eastern Ladakh became India's first Model Border Village under the Vibrant Villages Programme.",
+      "hook": "1st Model Border Village (Vibrant Villages) = Chumur, Ladakh."
+    },
+    {
+      "id": "c49a_q40",
+      "cat": "infra_econ_sci",
+      "catLabel": "Infra, Tech, Energy & Space",
+      "page": "p. 144",
+      "badge": "Core Fact",
+      "text": "In which offshore Andaman block did Oil India Limited (OIL) confirm major natural gas reserves?",
+      "options": [
+        "Nicobar Basin-1",
+        "Car Nicobar-2",
+        "Sri Vijayapuram-3",
+        "Port Blair-4"
+      ],
+      "answer": 2,
+      "explanation": "Oil India Limited confirmed significant natural gas reserves in the 'Sri Vijayapuram-3' offshore block in the Andaman basin. Also on p. 144: Kolkata became India's 18th Water Metro city.",
+      "hook": "OIL Andaman natural gas block = Sri Vijayapuram-3."
     }
   ]
 });

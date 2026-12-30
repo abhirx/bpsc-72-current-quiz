@@ -520,6 +520,108 @@ window.BPSC_CHAPTERS.push({
       "answer": 2,
       "explanation": "Maharashtra ranked 1st in 2025–26 sugar production, ahead of Uttar Pradesh (2nd) and Karnataka (3rd), with Bihar at 7th.",
       "hook": "2025–26 Sugar Production: #1 Maharashtra · #2 UP · #3 Karnataka · #7 Bihar."
+    },
+    {
+      "id": "c51_q30",
+      "cat": "agri_infra_states",
+      "catLabel": "Agri, Infra, States & Bihar Econ",
+      "page": "p. 192",
+      "badge": "High Yield",
+      "text": "Overtaking China, India became the world's largest rice producer with an annual output of:",
+      "options": [
+        "135.50 million tonnes",
+        "142.80 million tonnes",
+        "150.18 million tonnes",
+        "162.40 million tonnes"
+      ],
+      "answer": 2,
+      "explanation": "India overtook China to become the world's #1 rice producer at 150.18 million tonnes.",
+      "hook": "World's #1 Rice Producer = India (150.18 MT, beat China)."
+    },
+    {
+      "id": "c51_q31",
+      "cat": "trade_indices",
+      "catLabel": "Trade, Forex & Global Rankings",
+      "page": "p. 192",
+      "badge": "High Yield",
+      "text": "What global rank did India achieve in the World Bank's Gini Index 2025 measuring income equality?",
+      "options": [
+        "8th",
+        "10th",
+        "12th",
+        "4th"
+      ],
+      "answer": 3,
+      "explanation": "India ranked 4th most equal globally in the World Bank Gini Index 2025 (#1 Slovakia). Amul (#1) and IFFCO (#2) also ranked as the world's top two cooperatives.",
+      "hook": "World Bank Gini Index 2025 = India 4th (#1 Slovakia)."
+    },
+    {
+      "id": "c51_q32",
+      "cat": "trade_indices",
+      "catLabel": "Trade, Forex & Global Rankings",
+      "page": "p. 191",
+      "badge": "High Yield",
+      "text": "Which state ranked 1st among large states in NITI Aayog's 4th Export Preparedness Index (EPI) 2024?",
+      "options": [
+        "Maharashtra",
+        "Gujarat",
+        "Tamil Nadu",
+        "Karnataka"
+      ],
+      "answer": 0,
+      "explanation": "Maharashtra topped large states in NITI Aayog's 4th Export Preparedness Index 2024.",
+      "hook": "4th Export Preparedness Index (Large States #1) = Maharashtra."
+    },
+    {
+      "id": "c51_q33",
+      "cat": "agri_infra_states",
+      "catLabel": "Agri, Infra, States & Bihar Econ",
+      "page": "p. 192",
+      "badge": "Core Fact",
+      "text": "Which state became the first in India to introduce a 3-year Rolling Budget?",
+      "options": [
+        "Gujarat",
+        "Madhya Pradesh",
+        "Uttar Pradesh",
+        "Maharashtra"
+      ],
+      "answer": 1,
+      "explanation": "Madhya Pradesh became India's first state to introduce a 3-year Rolling Budget. (Tamil Nadu launched India's 1st Deep Tech Startup Policy).",
+      "hook": "1st 3-year Rolling Budget = Madhya Pradesh · 1st Deep Tech Startup Policy = Tamil Nadu."
+    },
+    {
+      "id": "c51_q34",
+      "cat": "markets_fintech",
+      "catLabel": "SEBI, IPOs, UPI & Fintech",
+      "page": "p. 192",
+      "badge": "Core Fact",
+      "text": "Which fintech startup became India's first Unicorn of 2026?",
+      "options": [
+        "Sarvam AI",
+        "Zepto",
+        "Juspay",
+        "Razorpay"
+      ],
+      "answer": 2,
+      "explanation": "Juspay became India's first Unicorn of 2026. (Razorpay became the 1st Indian fintech to integrate Apple Pay).",
+      "hook": "India's 1st Unicorn of 2026 = Juspay."
+    },
+    {
+      "id": "c51_q35",
+      "cat": "agri_infra_states",
+      "catLabel": "Agri, Infra, States & Bihar Econ",
+      "page": "p. 190",
+      "badge": "Numerical",
+      "text": "What is the approved Fair and Remunerative Price (FRP) for Sugarcane for the 2026–27 season?",
+      "options": [
+        "₹340 per quintal",
+        "₹355 per quintal",
+        "₹380 per quintal",
+        "₹365 per quintal"
+      ],
+      "answer": 3,
+      "explanation": "CCEA approved Sugarcane FRP (2026–27) at ₹365/quintal and Kharif Common Paddy MSP at ₹2,441/quintal.",
+      "hook": "2026–27 Sugarcane FRP = ₹365/qtl · Common Paddy MSP = ₹2,441/qtl."
     }
   ]
 });

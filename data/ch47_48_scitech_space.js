@@ -541,6 +541,40 @@ window.BPSC_CHAPTERS.push({
       "answer": 0,
       "explanation": "Gujarat, Uttar Pradesh, Madhya Pradesh, Mizoram, Andhra Pradesh, and Bihar achieved 100% coverage under the National HPV Vaccination Campaign by November 2026.",
       "hook": "100% HPV Vaccination (6 states) = GJ, UP, MP, Mizoram, AP, and Bihar."
+    },
+    {
+      "id": "c47_q31",
+      "cat": "energy_nuclear",
+      "catLabel": "Energy Data, Nuclear & SHANTI Act",
+      "page": "p. 127",
+      "badge": "High Yield",
+      "text": "Which major Indian port became India's first port-based green hydrogen production facility?",
+      "options": [
+        "Deendayal Port, Kandla",
+        "Paradip Port, Odisha",
+        "Jawaharlal Nehru Port, Mumbai",
+        "V.O. Chidambaranar Port, Tuticorin"
+      ],
+      "answer": 3,
+      "explanation": "V.O. Chidambaranar (VOC) Port, Tuticorin became India's first port-based green hydrogen facility. Also on p. 127: India's solar capacity reached 164.59 GW and wind 58.14 GW.",
+      "hook": "1st port-based green hydrogen = VOC Port, Tuticorin."
+    },
+    {
+      "id": "c47_q32",
+      "cat": "energy_nuclear",
+      "catLabel": "Energy Data, Nuclear & SHANTI Act",
+      "page": "p. 127",
+      "badge": "Numerical",
+      "text": "As cited in Edu Teria (p. 127), approximately how many households had been covered under 'PM Surya Ghar: Muft Bijli Yojana'?",
+      "options": [
+        "51.58 lakh households",
+        "25.40 lakh households",
+        "38.20 lakh households",
+        "72.10 lakh households"
+      ],
+      "answer": 0,
+      "explanation": "PM Surya Ghar: Muft Bijli Yojana covered 51.58 lakh households (14.8 GW rooftop solar capacity).",
+      "hook": "PM Surya Ghar coverage = 51.58 lakh households (14.8 GW)."
     }
   ]
 });

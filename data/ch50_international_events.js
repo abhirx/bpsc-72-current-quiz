@@ -639,6 +639,74 @@ window.BPSC_CHAPTERS.push({
       "answer": 3,
       "explanation": "Namibia became the first African nation to adopt UPI. (Russia became the 1st country to formally recognise the Taliban government in Afghanistan; China opened the 625m Huajiang Grand Canyon Bridge).",
       "hook": "1st African nation adopting UPI = Namibia · 1st Taliban recognition = Russia."
+    },
+    {
+      "id": "c50_q37",
+      "cat": "global_firsts_tech",
+      "catLabel": "Global Firsts & Sci-Tech",
+      "page": "p. 174",
+      "badge": "Core Fact",
+      "text": "Which country became the first in the world to launch a U6 GHz wireless network reaching 10 Gbps speed?",
+      "options": [
+        "South Korea",
+        "Japan",
+        "United Arab Emirates",
+        "Singapore"
+      ],
+      "answer": 2,
+      "explanation": "The UAE became the world's first country to launch a 10 Gbps U6 GHz network. Also on p. 174: IIT Kanpur Director Prof. Manindra Agrawal was elected Fellow of the Royal Society (London).",
+      "hook": "1st 10 Gbps U6 GHz network = UAE."
+    },
+    {
+      "id": "c50_q38",
+      "cat": "rankings_heritage_bihar",
+      "catLabel": "Rankings, Heritage & Bihar",
+      "page": "p. 174",
+      "badge": "BPSC Trap",
+      "text": "In Access Now's 2025 Internet Shutdown Report (where India ranked 2nd with 65 shutdowns), which country ranked 1st globally?",
+      "options": [
+        "Iran",
+        "Pakistan",
+        "Russia",
+        "Myanmar"
+      ],
+      "answer": 3,
+      "explanation": "Myanmar topped Access Now's 2025 Internet Shutdown Report with 95 shutdowns, followed by India (65).",
+      "hook": "Internet Shutdowns 2025: #1 Myanmar (95) · #2 India (65)."
+    },
+    {
+      "id": "c50_q39",
+      "cat": "global_firsts_tech",
+      "catLabel": "Global Firsts & Sci-Tech",
+      "page": "p. 180",
+      "badge": "High Yield",
+      "text": "Which bridge opened by China in Guizhou province (625 m above the Beipan River) became the world's highest bridge?",
+      "options": [
+        "Huajiang Grand Canyon Bridge",
+        "Duge Bridge",
+        "Sidu River Bridge",
+        "Beipanjiang Bridge"
+      ],
+      "answer": 0,
+      "explanation": "China's 625m-high Huajiang Grand Canyon Bridge in Guizhou became the world's highest bridge.",
+      "hook": "World's highest bridge (625 m) = Huajiang Grand Canyon Bridge, China."
+    },
+    {
+      "id": "c50_q40",
+      "cat": "world_politics_laws",
+      "catLabel": "World Politics, Bans & Laws",
+      "page": "p. 180",
+      "badge": "High Yield",
+      "text": "Which Gulf country abolished its 50-year-old 'Kafala' labour sponsorship system?",
+      "options": [
+        "Qatar",
+        "Saudi Arabia",
+        "United Arab Emirates",
+        "Oman"
+      ],
+      "answer": 1,
+      "explanation": "Saudi Arabia abolished its 50-year-old Kafala labour sponsorship system. Also on p. 180: India overtook Japan as the world's 3rd largest automobile market and became the 1st nation with exclusive Carlsberg Ridge polymetallic sulphide exploration rights.",
+      "hook": "Abolished 50-yr Kafala system = Saudi Arabia."
     }
   ]
 });

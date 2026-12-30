@@ -507,6 +507,57 @@ window.BPSC_CHAPTERS.push({
       "answer": 3,
       "explanation": "2026 Words of the Year (p. 98): Oxford = Slopaganda, Cambridge = Human, Collins = Mogging, Dictionary.com = Maxxing.",
       "hook": "WOTY 2026: Oxford Slopaganda · Cambridge Human · Collins Mogging · Dict.com Maxxing."
+    },
+    {
+      "id": "c33_q29",
+      "cat": "exercises_bilateral",
+      "catLabel": "Bilateral & Foreign Exercises",
+      "page": "p. 86",
+      "badge": "High Yield",
+      "text": "In which India–USA tri-service exercise held at Visakhapatnam (November 2026) did the NDRF participate for the first time?",
+      "options": [
+        "Tiger Triumph",
+        "Yudh Abhyas",
+        "Vajra Prahar",
+        "Cope India"
+      ],
+      "answer": 0,
+      "explanation": "The 5th edition of Tiger Triumph (Visakhapatnam, Nov 2026) featured NDRF participation for the first time.",
+      "hook": "Tiger Triumph 2026 (India–USA, Vizag) = NDRF joined for 1st time."
+    },
+    {
+      "id": "c33_q30",
+      "cat": "exercises_bilateral",
+      "catLabel": "Bilateral & Foreign Exercises",
+      "page": "p. 86",
+      "badge": "Core Fact",
+      "text": "Where was the 7th edition of the India–Japan joint military exercise 'Dharma Guardian' conducted in 2026?",
+      "options": [
+        "Jodhpur, Rajasthan",
+        "Chaubattia, Uttarakhand",
+        "Mahajan, Rajasthan",
+        "Belagavi, Karnataka"
+      ],
+      "answer": 1,
+      "explanation": "7th Dharma Guardian (India–Japan) was held at Chaubattia, Uttarakhand. (2nd Veer Guardian with Japan was at Jodhpur; 24th Varuna with France was at Toulon).",
+      "hook": "7th Dharma Guardian (Japan) = Chaubattia (UK) · 2nd Veer Guardian = Jodhpur."
+    },
+    {
+      "id": "c33_q31",
+      "cat": "exercises_bilateral",
+      "catLabel": "Bilateral & Foreign Exercises",
+      "page": "p. 86",
+      "badge": "Core Fact",
+      "text": "Where was the 24th edition of the India–France naval exercise 'Varuna' (featuring INS Trishul) held in 2026?",
+      "options": [
+        "Visakhapatnam",
+        "Goa",
+        "Toulon, France",
+        "Marseille, France"
+      ],
+      "answer": 2,
+      "explanation": "The 24th Varuna naval exercise between India and France was held at Toulon, France.",
+      "hook": "24th Varuna (India–France) = Toulon, France (INS Trishul)."
     }
   ]
 });
