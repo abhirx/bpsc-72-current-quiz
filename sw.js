@@ -1,38 +1,38 @@
-const CACHE_NAME = 'bpsc72-quiz-hub-v20';
+const CACHE_NAME = 'bpsc72-quiz-hub-v21';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
-  './data/ch01a_pib_part1.js',
-  './data/ch01b_pib_part2.js',
-  './data/ch02_04_places_names_festivals.js',
-  './data/ch05_08_appointments_women.js',
-  './data/ch09_12_leaders_obits_visits.js',
-  './data/ch13_15_mous_gi_cyclones.js',
-  './data/ch16_volcanoes.js',
-  './data/ch17_nfhs6.js',
-  './data/ch18_union_budget.js',
-  './data/ch19_govt_targets.js',
-  './data/ch20_economic_survey.js',
-  './data/ch21_22_nat_summits_ftas.js',
-  './data/ch23_25_intl_summits_brics.js',
-  './data/ch26_awards.js',
-  './data/ch27_29_env_ramsar.js',
-  './data/ch30_31_sports.js',
-  './data/ch32_operations.js',
-  './data/ch33_34_defence_ambassadors.js',
-  './data/ch35_36_indices_reports.js',
-  './data/ch37_days_themes.js',
-  './data/ch38_39_cms_ministers.js',
-  './data/ch40_41_schemes.js',
-  './data/ch42_43_portals_apps.js',
-  './data/ch44_45_initiatives_campaigns.js',
-  './data/ch46_books_authors.js',
-  './data/ch47_48_scitech_space.js',
-  './data/ch49a_national_part1.js',
-  './data/ch49b_national_part2.js',
-  './data/ch50_international_events.js',
-  './data/ch51_economic_events.js'
+  './data/ch01a_pib_part1.js?v=21',
+  './data/ch01b_pib_part2.js?v=21',
+  './data/ch02_04_places_names_festivals.js?v=21',
+  './data/ch05_08_appointments_women.js?v=21',
+  './data/ch09_12_leaders_obits_visits.js?v=21',
+  './data/ch13_15_mous_gi_cyclones.js?v=21',
+  './data/ch16_volcanoes.js?v=21',
+  './data/ch17_nfhs6.js?v=21',
+  './data/ch18_union_budget.js?v=21',
+  './data/ch19_govt_targets.js?v=21',
+  './data/ch20_economic_survey.js?v=21',
+  './data/ch21_22_nat_summits_ftas.js?v=21',
+  './data/ch23_25_intl_summits_brics.js?v=21',
+  './data/ch26_awards.js?v=21',
+  './data/ch27_29_env_ramsar.js?v=21',
+  './data/ch30_31_sports.js?v=21',
+  './data/ch32_operations.js?v=21',
+  './data/ch33_34_defence_ambassadors.js?v=21',
+  './data/ch35_36_indices_reports.js?v=21',
+  './data/ch37_days_themes.js?v=21',
+  './data/ch38_39_cms_ministers.js?v=21',
+  './data/ch40_41_schemes.js?v=21',
+  './data/ch42_43_portals_apps.js?v=21',
+  './data/ch44_45_initiatives_campaigns.js?v=21',
+  './data/ch46_books_authors.js?v=21',
+  './data/ch47_48_scitech_space.js?v=21',
+  './data/ch49a_national_part1.js?v=21',
+  './data/ch49b_national_part2.js?v=21',
+  './data/ch50_international_events.js?v=21',
+  './data/ch51_economic_events.js?v=21'
 ];
 
 self.addEventListener('install', (e) => {
@@ -52,7 +52,7 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
   e.respondWith(
-    fetch(e.request)
+    fetch(e.request, { cache: 'no-cache' })
       .then((res) => {
         const clone = res.clone();
         caches.open(CACHE_NAME).then((cache) => cache.put(e.request, clone)).catch(() => {});
