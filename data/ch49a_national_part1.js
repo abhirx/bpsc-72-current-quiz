@@ -391,7 +391,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Bihar National Milestones",
       "page": "p. 138",
       "badge": "Bihar Special",
-      "text": "Which Bihar city already hosts one of India's six existing National Postal Training Centres (as Shivpuri, MP becomes the 7th)?",
+      "text": "Which Bihar city hosts one of India's six existing National Postal Training Centres?",
       "options": [
         "Patna",
         "Darbhanga",
@@ -425,7 +425,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Bihar National Milestones",
       "page": "p. 139",
       "badge": "Bihar Special",
-      "text": "In NSO's first-ever District-Level Labour Market Indicator (topped by Surat), which Bihar district ranked lowest in the country?",
+      "text": "In NSO's first-ever District-Level Labour Market Indicator, which Bihar district ranked lowest in the country?",
       "options": [
         "Kishanganj",
         "Sheohar",

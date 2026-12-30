@@ -77,7 +77,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Global Indices (p. 99)",
       "page": "p. 99",
       "badge": "High Yield",
-      "text": "What is India's rank in WIPO's Global Innovation Index 2026 (topped by Switzerland)?",
+      "text": "What is India's rank in WIPO's Global Innovation Index 2026?",
       "options": [
         "44th",
         "40th",
@@ -94,7 +94,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Global Indices (p. 99)",
       "page": "p. 99",
       "badge": "Core Fact",
-      "text": "What is India's rank in IMD's World Competitiveness Index 2026 (topped by Singapore)?",
+      "text": "What is India's rank in IMD's World Competitiveness Index 2026?",
       "options": [
         "44th",
         "38th",
@@ -128,7 +128,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Global Indices (p. 99)",
       "page": "p. 99",
       "badge": "High Yield",
-      "text": "What is India's rank in the World Happiness Index 2026 (topped by Finland)?",
+      "text": "What is India's rank in the World Happiness Index 2026?",
       "options": [
         "126th",
         "118th",
@@ -162,7 +162,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Global Indices (p. 99)",
       "page": "p. 99",
       "badge": "BPSC Trap",
-      "text": "What is India's rank in the Henley Passport Index (October 2026, topped by Singapore)?",
+      "text": "What is India's rank in the Henley Passport Index (October 2026)?",
       "options": [
         "84th",
         "81st",
@@ -179,7 +179,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Global Indices (p. 99)",
       "page": "p. 99",
       "badge": "High Yield",
-      "text": "What is India's rank in the Global Gender Gap Index 2026 (WEF, topped by Iceland)?",
+      "text": "What is India's rank in the WEF Global Gender Gap Index 2026?",
       "options": [
         "127th",
         "131st",
@@ -196,7 +196,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Global Indices (p. 99)",
       "page": "p. 99",
       "badge": "High Yield",
-      "text": "What is India's rank in Reporters Without Borders' World Press Freedom Index 2026 (topped by Norway)?",
+      "text": "What is India's rank in Reporters Without Borders' World Press Freedom Index 2026?",
       "options": [
         "151st",
         "161st",
@@ -213,7 +213,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Global Indices (p. 99)",
       "page": "p. 99",
       "badge": "Core Fact",
-      "text": "What is India's rank in the Global Sustainable Development Report 2026 (SDSN, topped by Finland)?",
+      "text": "What is India's rank in the Global Sustainable Development Report 2026?",
       "options": [
         "109th",
         "99th",
@@ -230,7 +230,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Global Indices (p. 99)",
       "page": "p. 99",
       "badge": "Core Fact",
-      "text": "What is India's rank in the World Economic Forum's Global Energy Transition Index 2026 (topped by Sweden)?",
+      "text": "What is India's rank in the WEF Global Energy Transition Index 2026?",
       "options": [
         "70th",
         "63rd",
@@ -247,7 +247,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Global Indices (p. 99)",
       "page": "p. 99",
       "badge": "Core Fact",
-      "text": "What is India's rank in UNCTAD's World Investment Report 2026 (topped by the USA)?",
+      "text": "What is India's rank in UNCTAD's World Investment Report 2026?",
       "options": [
         "13th",
         "11th",
@@ -264,7 +264,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Global Indices (p. 99)",
       "page": "p. 99",
       "badge": "Core Fact",
-      "text": "What is India's rank in Yale's Environmental Performance Index (EPI) 2026 (topped by Estonia)?",
+      "text": "What is India's rank in Yale's Environmental Performance Index (EPI) 2026?",
       "options": [
         "172nd",
         "180th",
@@ -298,7 +298,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "National & Bihar (p. 100)",
       "page": "p. 100",
       "badge": "Bihar Special",
-      "text": "In Swachh Vayu Survekshan 2026 (10 lakh+ population category), which city ranked 1st overall (while Patna ranked 16th)?",
+      "text": "In Swachh Vayu Survekshan 2026 (10 lakh+ population category), which city ranked 1st overall?",
       "options": [
         "Lucknow",
         "Indore",
@@ -349,7 +349,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "National & Bihar (p. 100)",
       "page": "p. 100",
       "badge": "Core Fact",
-      "text": "Which state ranked 1st overall in NITI Aayog's Fiscal Health Index 2026 (while Punjab ranked last)?",
+      "text": "Which state ranked 1st overall in NITI Aayog's Fiscal Health Index 2026?",
       "options": [
         "Gujarat",
         "Maharashtra",
@@ -366,7 +366,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "National & Bihar (p. 100)",
       "page": "p. 100",
       "badge": "BPSC Trap",
-      "text": "According to MoSPI's Annual Survey of Industries, which state holds the highest number of factories in India (while Maharashtra leads in GVA)?",
+      "text": "According to MoSPI's Annual Survey of Industries, which state has the highest number of factories in India?",
       "options": [
         "Tamil Nadu",
         "Gujarat",

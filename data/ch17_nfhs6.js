@@ -43,7 +43,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Demographics & Access",
       "page": "p. 39",
       "badge": "BPSC Trap",
-      "text": "Under NFHS-6, health insurance coverage jumped sharply from 41.0% (NFHS-5) to 60.2%. Which statement about its rural–urban split is CORRECT?",
+      "text": "Under NFHS-6 (2023–24), which statement about the rural–urban split of health insurance coverage (60.2% overall) is CORRECT?",
       "options": [
         "Both rural and urban coverage are equal at 60.2%",
         "Urban coverage (62.0%) is higher than rural coverage (56.4%)",
@@ -145,7 +145,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Fertility & Maternal",
       "page": "p. 39",
       "badge": "BPSC Trap",
-      "text": "In NFHS-6 (2023–24), while overall C-section deliveries stood at 27.2%, what was the C-section rate in private health facilities?",
+      "text": "According to NFHS-6 (2023–24), what was the Caesarean-section (C-section) delivery rate in private health facilities?",
       "options": [
         "47.8%",
         "61.2%",
@@ -196,7 +196,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Nutrition, NCDs & Social",
       "page": "p. 39",
       "badge": "Numerical",
-      "text": "In NFHS-6, breastfeeding within 1 hour of birth improved from 41.8% to 50.1%, while adequate diet for children aged 6–23 months reached:",
+      "text": "According to NFHS-6 (2023–24), what percentage of children aged 6–23 months receive an adequate diet?",
       "options": [
         "37.8%",
         "15.3%",
@@ -247,7 +247,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Nutrition, NCDs & Social",
       "page": "p. 39",
       "badge": "Core Fact",
-      "text": "Under Women's Empowerment in NFHS-6, women operating their own bank account rose from 78.6% to 89.0%, and spousal domestic violence (age 18–49) declined from 29.2% to:",
+      "text": "According to NFHS-6 (2023–24), spousal domestic violence among women aged 18–49 declined from 29.2% to:",
       "options": [
         "15.9%",
         "22.3%",

@@ -73,7 +73,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "CMs & Governors (p. 103)",
       "page": "p. 103",
       "badge": "High Yield",
-      "text": "Who assumed office as Chief Minister of West Bengal (with R.N. Ravi as Governor) in 2026?",
+      "text": "Who assumed office as Chief Minister of West Bengal in 2026?",
       "options": [
         "Mamata Banerjee",
         "Dilip Ghosh",
@@ -90,7 +90,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "CMs & Governors (p. 103)",
       "page": "p. 103",
       "badge": "High Yield",
-      "text": "Who assumed office as Chief Minister of Tamil Nadu (with Rajendra Vishwanath Arlekar as Governor) in 2026?",
+      "text": "Who assumed office as Chief Minister of Tamil Nadu in 2026?",
       "options": [
         "C. Joseph Vijay",
         "M.K. Stalin",
@@ -107,7 +107,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "CMs & Governors (p. 103)",
       "page": "p. 103",
       "badge": "High Yield",
-      "text": "Who assumed office as Chief Minister of Keralam (with Om Prakash Mathur as Governor) in 2026?",
+      "text": "Who assumed office as Chief Minister of Keralam in 2026?",
       "options": [
         "Pinarayi Vijayan",
         "V.D. Satheesan",
@@ -124,7 +124,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "CMs & Governors (p. 103)",
       "page": "p. 103",
       "badge": "High Yield",
-      "text": "Who serves as Chief Minister of Karnataka (with Dr. Sudha Yadav as Governor) as of December 2026?",
+      "text": "Who serves as Chief Minister of Karnataka as of December 2026?",
       "options": [
         "Siddaramaiah",
         "Basavaraj Bommai",
@@ -141,7 +141,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "CMs & Governors (p. 103)",
       "page": "p. 103",
       "badge": "Core Fact",
-      "text": "Who serves as the Chief Minister of Delhi (with Taranjit Singh Sandhu as Lieutenant Governor)?",
+      "text": "Who serves as the Chief Minister of Delhi as of December 2026?",
       "options": [
         "Atishi",
         "Parvesh Verma",
@@ -209,7 +209,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "18th LS Ministers (p. 104)",
       "page": "p. 104",
       "badge": "BPSC Trap",
-      "text": "Which Union Minister holds additional charge of the Ministry of Education (alongside Consumer Affairs, Food & Public Distribution and MNRE) as of December 2026?",
+      "text": "Which Union Minister holds additional charge of the Ministry of Education as of December 2026?",
       "options": [
         "Dharmendra Pradhan",
         "Ashwini Vaishnaw",

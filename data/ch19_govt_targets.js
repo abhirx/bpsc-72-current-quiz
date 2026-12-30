@@ -111,7 +111,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "2027–2030 Targets",
       "page": "p. 44",
       "badge": "Core Fact",
-      "text": "By 2030, India aims to eliminate which two diseases/conditions listed on p. 44?",
+      "text": "By 2030, India aims to eliminate which two diseases?",
       "options": [
         "Dengue and Sickle Cell Anaemia",
         "Malaria and Tuberculosis",
@@ -230,7 +230,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "2047–2070 Targets",
       "page": "p. 44",
       "badge": "BPSC Trap",
-      "text": "By which target year does Mumbai aim to achieve Net-Zero Carbon Emissions (ahead of India's 2070 target)?",
+      "text": "By which target year does Mumbai aim to achieve Net-Zero Carbon Emissions?",
       "options": [
         "2045",
         "2040",

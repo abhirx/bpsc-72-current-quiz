@@ -6,10 +6,22 @@ window.BPSC_CHAPTERS.push({
   "subtitle": "24 single-fact 72nd BPSC MCQs with strong distractors: Top Constitutional/Defence Heads, Bihar Appointments, BPSC 1st Woman Chair & Global Firsts",
   "source": "Edu Teria डेढ़ वार्षिकी 2026 · pp. 30–32",
   "categories": [
-    { "id": "office_bearers", "label": "Key Office-Bearers (p. 30)" },
-    { "id": "nat_appt", "label": "National & Bihar Appts (p. 31)" },
-    { "id": "intl_appt", "label": "Intl Appointments (p. 32)" },
-    { "id": "first_women", "label": "First Women (p. 32)" }
+    {
+      "id": "office_bearers",
+      "label": "Key Office-Bearers (p. 30)"
+    },
+    {
+      "id": "nat_appt",
+      "label": "National & Bihar Appts (p. 31)"
+    },
+    {
+      "id": "intl_appt",
+      "label": "Intl Appointments (p. 32)"
+    },
+    {
+      "id": "first_women",
+      "label": "First Women (p. 32)"
+    }
   ],
   "questions": [
     {
@@ -239,7 +251,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "National & Bihar Appts (p. 31)",
       "page": "p. 31",
       "badge": "BPSC Trap",
-      "text": "Who chairs the High-level Task Force on Examination Reforms listed on p. 31?",
+      "text": "Who chairs India's High-level Task Force on Examination Reforms?",
       "options": [
         "K. Radhakrishnan",
         "K. Kasturirangan",

@@ -68,7 +68,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Bihar National Milestones (pp. 148–164)",
       "page": "p. 148",
       "badge": "Bihar Special",
-      "text": "In creating health cards for Anganwadi children nationwide (topped by Madhya Pradesh and Rajasthan), what rank did Bihar achieve?",
+      "text": "In creating health cards for Anganwadi children nationwide, what rank did Bihar achieve?",
       "options": [
         "5th in India",
         "8th in India",
@@ -255,7 +255,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "State Firsts & Governance",
       "page": "p. 151",
       "badge": "Core Fact",
-      "text": "Which district became India's first 100% insured district (while Kerala presented India's first separate Senior Citizens Budget)?",
+      "text": "Which district became India's first 100% insured district?",
       "options": [
         "Surat, Gujarat",
         "Alwar, Rajasthan",
@@ -493,7 +493,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "State Firsts & Governance",
       "page": "p. 158",
       "badge": "High Yield",
-      "text": "Which state became the first in India to eliminate extreme poverty (while Balod, Chhattisgarh became the first Child Marriage-Free District)?",
+      "text": "Which state became the first in India to eliminate extreme poverty?",
       "options": [
         "Goa",
         "Sikkim",

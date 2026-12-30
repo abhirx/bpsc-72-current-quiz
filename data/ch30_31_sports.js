@@ -565,7 +565,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Athletics, Shooting & Bihar Stars",
       "page": "p. 79",
       "badge": "Core Fact",
-      "text": "Where was the Khelo India Water Sports Festival 2025 hosted (topped by Madhya Pradesh)?",
+      "text": "Where was the Khelo India Water Sports Festival 2025 hosted?",
       "options": [
         "Chilika Lake, Odisha",
         "Vembanad Lake, Kerala",

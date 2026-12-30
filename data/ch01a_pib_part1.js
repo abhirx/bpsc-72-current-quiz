@@ -6,11 +6,26 @@ window.BPSC_CHAPTERS.push({
   "subtitle": "28 single-fact 72nd BPSC MCQs with strong distractors: NHTS, UPI@10, IEMI (Bihar 18th), Art. 371(K), Sarnath 45th UNESCO, Bills & Summits",
   "source": "Edu Teria Ch. 1 (pp. 3–12)",
   "categories": [
-    { "id": "governance", "label": "Governance, Bills & Schemes" },
-    { "id": "infra_econ", "label": "Economy, Infra & Surveys" },
-    { "id": "sci_ai_def", "label": "Sci-Tech, AI & Defence" },
-    { "id": "env_energy", "label": "Environment, Energy & Water" },
-    { "id": "global_culture", "label": "Global Ties, UNESCO & Culture" }
+    {
+      "id": "governance",
+      "label": "Governance, Bills & Schemes"
+    },
+    {
+      "id": "infra_econ",
+      "label": "Economy, Infra & Surveys"
+    },
+    {
+      "id": "sci_ai_def",
+      "label": "Sci-Tech, AI & Defence"
+    },
+    {
+      "id": "env_energy",
+      "label": "Environment, Energy & Water"
+    },
+    {
+      "id": "global_culture",
+      "label": "Global Ties, UNESCO & Culture"
+    }
   ],
   "questions": [
     {
@@ -461,7 +476,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Economy, Infra & Surveys",
       "page": "p. 11",
       "badge": "BPSC Trap",
-      "text": "In FY 2025–26, India's seafood exports hit a record $8.46 billion. Which country was the largest importer by VALUE?",
+      "text": "In FY 2025–26, which country was the largest importer of Indian seafood by value?",
       "options": [
         "United States",
         "China",

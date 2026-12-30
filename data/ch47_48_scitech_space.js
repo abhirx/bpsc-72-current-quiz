@@ -191,7 +191,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Artificial Intelligence & Bihar AI",
       "page": "pp. 119–120",
       "badge": "BPSC Trap",
-      "text": "Which state announced India's first Government AI University (while Punjab launched 'Sarbat.AI' for Classes 1–12)?",
+      "text": "Which state announced India's first Government AI University?",
       "options": [
         "Andhra Pradesh",
         "Karnataka",
@@ -225,7 +225,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Biotech, Vaccines & Health",
       "page": "p. 120",
       "badge": "Bihar Special",
-      "text": "Which state launched India's first Tribal Genome Project (while Bihar was among 6 states achieving 100% National HPV Vaccination coverage)?",
+      "text": "Which state launched India's first Tribal Genome Project?",
       "options": [
         "Odisha",
         "Jharkhand",

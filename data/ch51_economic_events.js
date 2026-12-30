@@ -170,7 +170,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Macro, GDP, PLFS, GST & Tax",
       "page": "p. 185",
       "badge": "BPSC Trap",
-      "text": "Among major institutions cited in Edu Teria (p. 185), which institution projected the highest real GDP growth for India in FY 2026–27 at 7.5%?",
+      "text": "Among major institutions, which projected the highest real GDP growth for India in FY 2026–27 at 7.5%?",
       "options": [
         "Reserve Bank of India",
         "World Bank",
@@ -323,7 +323,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Agri, Infra, States & Bihar Econ",
       "page": "p. 188",
       "badge": "Bihar Special",
-      "text": "In India's 2025–26 sugar production (led by Maharashtra, UP, and Karnataka), what was Bihar's rank?",
+      "text": "In India's 2025–26 sugar production, what was Bihar's national rank?",
       "options": [
         "5th",
         "7th",

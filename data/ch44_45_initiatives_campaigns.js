@@ -43,7 +43,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Initiatives (p. 112)",
       "page": "p. 112",
       "badge": "High Yield",
-      "text": "Under the updated national target cited in Edu Teria (p. 112), how many women are targeted under the 'Lakhpati Didi' initiative by 2029?",
+      "text": "Under the updated national target, how many women are targeted under the 'Lakhpati Didi' initiative by 2029?",
       "options": [
         "3 crore women",
         "6 crore women",
@@ -128,7 +128,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Initiatives (p. 113)",
       "page": "p. 113",
       "badge": "Core Fact",
-      "text": "Which state launched 'Nari Adalat' as a community-based dispute resolution initiative for women (p. 113)?",
+      "text": "Which state launched 'Nari Adalat' as a community-based dispute resolution initiative for women?",
       "options": [
         "Assam",
         "Manipur",

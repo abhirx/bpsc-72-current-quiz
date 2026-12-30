@@ -34,7 +34,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Overview & Deficits",
       "page": "p. 40",
       "badge": "Core Fact",
-      "text": "Union Budget 2026–27 was presented on 1 February 2026 by Finance Minister Nirmala Sitharaman on the auspicious occasion of Magh Purnima and Guru Ravidas Jayanti. What is the central theme of this Budget?",
+      "text": "What is the central theme of Union Budget 2026–27?",
       "options": [
         "Garib Kalyan & Sabka Vikas Budget",
         "Viksit Bharat–Atmanirbhar Budget",
@@ -595,7 +595,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Infra, MSME & Energy",
       "page": "p. 41",
       "badge": "Core Fact",
-      "text": "Which three infrastructure financing & waterways initiatives were announced on p. 41 of Budget 2026–27?",
+      "text": "Which three infrastructure financing and waterways initiatives were announced in Union Budget 2026–27?",
       "options": [
         "PM Gati Shakti Phase-3, Coal Waterway Fund, and Air Taxi Subsidy",
         "Infrastructure Risk Guarantee Fund, Dedicated REITs for CPSE real estate, and Seaplane VGF scheme",
@@ -697,7 +697,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Direct & Indirect Tax",
       "page": "p. 43",
       "badge": "Core Fact",
-      "text": "Under Cooperatives (सहकारिता) in Part-B (p. 43), primary cooperative societies' existing deduction (milk, oilseeds, fruits, vegetables) has been extended to suppliers of which two items?",
+      "text": "In Union Budget 2026–27, the tax deduction for primary cooperative societies has been extended to suppliers of which two items?",
       "options": [
         "Cattle feed (पशुचारे) and Cotton seed (बिनौले)",
         "Fertilizers and Pesticides",
@@ -714,7 +714,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Direct & Indirect Tax",
       "page": "p. 43",
       "badge": "Numerical",
-      "text": "Under Budget 2026–27 TCS rationalisation (p. 43), TCS on sellers of alcoholic liquor, scrap, and minerals is unified at what rate, and TCS on Tendu leaves is cut from 5% to:",
+      "text": "Under Union Budget 2026–27 TCS rationalisation, TCS on alcoholic liquor, scrap, minerals, and tendu leaves has been unified at what rate?",
       "options": [
         "1% (and Tendu leaves cut from 5% to 1%)",
         "3% (and Tendu leaves cut from 5% to 3%)",
@@ -782,7 +782,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Overview & Deficits",
       "page": "p. 40",
       "badge": "Core Fact",
-      "text": "How many Pillars of Growth & Progress (विकास और प्रगति के स्तंभ) are identified in Union Budget 2026–27 (p. 40)?",
+      "text": "How many Pillars of Growth & Progress (विकास और प्रगति के स्तंभ) are identified in Union Budget 2026–27?",
       "options": [
         "9 pillars",
         "4 pillars",

@@ -30,7 +30,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "GDP & Fiscal",
       "page": "p. 45",
       "badge": "Core Fact",
-      "text": "Economic Survey 2025–26 was tabled on 29 January 2026 under the guidance of Chief Economic Adviser V. Anantha Nageswaran. Since which year has the Economic Survey been presented separately one day BEFORE the Union Budget?",
+      "text": "Since which year has the Economic Survey of India been presented separately one day before the Union Budget?",
       "options": [
         "1950–51",
         "1964",
@@ -183,7 +183,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Banking & External",
       "page": "p. 47",
       "badge": "Core Fact",
-      "text": "During April–November 2025, India's gross FDI inflow was $64.7 billion. In Calendar Year 2024, where did India rank globally in Greenfield investment announcements (1,000+ projects)?",
+      "text": "According to Economic Survey 2025–26, where did India rank globally in Greenfield investment announcements in 2024?",
       "options": [
         "4th globally",
         "6th globally",
@@ -319,7 +319,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Infra, Health & Jobs",
       "page": "p. 48",
       "badge": "BPSC Trap",
-      "text": "In the Power sector (Nov 2025), India's total installed power capacity reached 509.74 GW with the demand–supply gap falling to ZERO. What historic milestone did DISCOMs achieve in FY 2025?",
+      "text": "According to Economic Survey 2025–26, what historic financial milestone did India's power distribution companies (DISCOMs) achieve in FY 2025?",
       "options": [
         "Achieved 100% smart metering across every rural and urban feeder",
         "Eliminated all cross-subsidies across agricultural electricity tariffs",
@@ -353,7 +353,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Infra, Health & Jobs",
       "page": "p. 48",
       "badge": "Numerical",
-      "text": "Under Higher Education (p. 48), India currently has 23 IITs, 21 IIMs, and 20 AIIMS. In which two foreign locations have international IIT campuses been established?",
+      "text": "According to Economic Survey 2025–26, in which two foreign locations have international IIT campuses been established?",
       "options": [
         "Zanzibar and Abu Dhabi",
         "Mauritius and Doha",
@@ -387,7 +387,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Infra, Health & Jobs",
       "page": "p. 49",
       "badge": "Core Fact",
-      "text": "Under the National Scheme for Modernisation of ITIs (p. 49), how many government ITIs are proposed to be upgraded, and in what Hub-and-Spoke split?",
+      "text": "Under the National Scheme for Modernisation of ITIs, how many government ITIs are proposed to be upgraded and in what Hub-and-Spoke split?",
       "options": [
         "1,500 ITIs (300 Hub + 1,200 Spoke)",
         "500 ITIs (100 Hub + 400 Spoke)",
@@ -489,7 +489,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Banking & External",
       "page": "p. 46",
       "badge": "Numerical",
-      "text": "In India's capital markets (Economic Survey p. 46), Demat accounts crossed 21.6 crore (Dec 2025) and unique investors crossed 12 crore (~1/4th women). How many unique Mutual Fund investors were recorded by end-Dec 2025?",
+      "text": "According to Economic Survey 2025–26, approximately how many unique Mutual Fund investors were recorded in India by December 2025?",
       "options": [
         "12.0 crore",
         "5.9 crore",
@@ -506,7 +506,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Banking & External",
       "page": "p. 46",
       "badge": "Core Fact",
-      "text": "According to UNCTAD's Trade and Development Report 2025 cited in Economic Survey p. 46, where did India rank in the 'Global South' for trade-partner diversification?",
+      "text": "According to UNCTAD's Trade and Development Report 2025 cited in Economic Survey 2025–26, where did India rank in the Global South for trade-partner diversification?",
       "options": [
         "5th",
         "2nd",
@@ -591,7 +591,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Infra, Health & Jobs",
       "page": "p. 49",
       "badge": "Numerical",
-      "text": "According to Economic Survey 2025–26 (Ch. 12 Employment), total employed persons (15+ age) in Q2 FY26 reached 56.2 crore (+8.7 lakh over Q1). What did the Annual Survey of Industries (ASI FY24) show for organised manufacturing jobs?",
+      "text": "According to the Annual Survey of Industries (ASI FY24) cited in Economic Survey 2025–26, how much did organised manufacturing employment grow?",
       "options": [
         "10% YoY job growth, adding 25 lakh jobs",
         "2% YoY job growth, adding 3 lakh jobs",

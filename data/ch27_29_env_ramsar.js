@@ -6,9 +6,18 @@ window.BPSC_CHAPTERS.push({
   "subtitle": "24 single-fact 72nd BPSC MCQs with strong distractors: 18th Forest Report, Mangroves, Wildlife Firsts & Bihar's 5 New Ramsar Sites",
   "source": "Edu Teria डेढ़ वार्षिकी 2026 · pp. 63–68",
   "categories": [
-    { "id": "isfr_2023", "label": "ISFR 2023 & Mangroves (p. 63)" },
-    { "id": "env_points", "label": "Environment To The Point (pp. 64–68)" },
-    { "id": "ramsar_103", "label": "103 Ramsar Sites & Bihar (p. 68)" }
+    {
+      "id": "isfr_2023",
+      "label": "ISFR 2023 & Mangroves (p. 63)"
+    },
+    {
+      "id": "env_points",
+      "label": "Environment To The Point (pp. 64–68)"
+    },
+    {
+      "id": "ramsar_103",
+      "label": "103 Ramsar Sites & Bihar (p. 68)"
+    }
   ],
   "questions": [
     {
@@ -204,7 +213,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Environment To The Point (pp. 64–68)",
       "page": "p. 66",
       "badge": "Numerical",
-      "text": "According to the 2025 census figures cited on p. 66, India's Asiatic Lion population rose from 523 (in 2015) to:",
+      "text": "According to the 2025 census, India's Asiatic Lion population rose from 523 (in 2015) to:",
       "options": [
         "674 lions",
         "742 lions",
