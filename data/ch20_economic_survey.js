@@ -268,16 +268,16 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Inflation, Agri & Industry",
       "page": "pp. 47–48",
       "badge": "Core Fact",
-      "text": "Consider the following Industry & Innovation figures from Economic Survey 2025–26:\n1. PLI schemes across 14 sectors attracted >₹2.0 lakh cr actual investment and created >12.6 lakh jobs (Sep 2025).\n2. India's Global Innovation Index rank improved from 66th (2019) to 38th (2025).\n3. India Semiconductor Mission approved 10 projects across 6 states (~₹1.60 lakh cr investment).\n\nWhich statements are correct?",
+      "text": "According to Economic Survey 2025–26, how many sectors are covered under India's Production-Linked Incentive (PLI) schemes?",
       "options": [
-        "1 and 2 only",
-        "2 and 3 only",
-        "1 and 3 only",
-        "1, 2 and 3"
+        "10 sectors",
+        "12 sectors",
+        "14 sectors",
+        "18 sectors"
       ],
-      "answer": 3,
-      "explanation": "All three are verbatim figures on pp. 47–48 (PLI also generated ₹18.7+ lakh cr incremental production/sales).",
-      "hook": "PLI = 14 sectors · ₹2L cr inv · 12.6L jobs; GII = 38th; Semiconductors = 10 projects / 6 states."
+      "answer": 2,
+      "explanation": "India's PLI schemes span 14 strategic sectors, having attracted over ₹2.0 lakh crore in actual investment and created over 12.6 lakh jobs.",
+      "hook": "PLI Schemes = 14 sectors (>₹2L cr investment, >12.6L jobs)."
     },
     {
       "id": "ch20_q16",
@@ -607,17 +607,17 @@ window.BPSC_CHAPTERS.push({
       "cat": "gdp_fiscal",
       "catLabel": "GDP & Fiscal",
       "page": "p. 45",
-      "badge": "Numerical",
-      "text": "During April–December 2025 (Economic Survey 2025–26), India's cumulative gross GST collections reached:",
+      "badge": "Core Fact",
+      "text": "According to Economic Survey 2025–26, how many projects had been approved under the India Semiconductor Mission across six states?",
       "options": [
-        "₹17.4 lakh crore",
-        "₹16.5 lakh crore",
-        "₹18.8 lakh crore",
-        "₹15.6 lakh crore"
+        "6 projects",
+        "10 projects",
+        "14 projects",
+        "8 projects"
       ],
-      "answer": 0,
-      "explanation": "Apr–Dec 2025 high-frequency indicators: E-way bill volume rose +21% YoY; gross GST hit ₹17.4 lakh crore (+6.7% YoY).",
-      "hook": "Apr–Dec 2025: E-way bills +21% · GST ₹17.4L cr (+6.7%)."
+      "answer": 1,
+      "explanation": "The India Semiconductor Mission had approved 10 projects across 6 states with ~₹1.60 lakh crore investment.",
+      "hook": "India Semiconductor Mission = 10 projects across 6 states."
     },
     {
       "id": "ch20_q36",

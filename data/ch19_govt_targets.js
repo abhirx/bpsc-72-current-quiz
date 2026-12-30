@@ -213,16 +213,16 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "2047–2070 Targets",
       "page": "p. 44",
       "badge": "BPSC Trap",
-      "text": "Which of the following are ALL 2047 targets of the Government of India?\n1. Making India a Developed Nation (Viksit Bharat)\n2. Reducing Hydrofluorocarbon (HFC) usage by 85%\n3. Making India Energy Independent / Self-Reliant\n\nSelect the correct answer:",
+      "text": "Which of the following is NOT a 2047 target of the Government of India?",
       "options": [
-        "1 and 3 only",
-        "1 and 2 only",
-        "2 and 3 only",
-        "1, 2 and 3"
+        "Achieving Viksit Bharat (Developed Nation)",
+        "Achieving Energy Independence",
+        "Achieving 100 GW Nuclear Power Capacity",
+        "Achieving Net-Zero Carbon Emissions"
       ],
       "answer": 3,
-      "explanation": "All three — Viksit Bharat, 85% reduction in HFC usage, Energy Independence, and 100 GW Nuclear Power — are 2047 targets.",
-      "hook": "2047 Quartet = Viksit Bharat · Energy Independent · 100 GW Nuclear · 85% HFC cut."
+      "explanation": "India's Net-Zero Carbon Emissions target is 2070, whereas Viksit Bharat, Energy Independence, and 100 GW Nuclear Power Capacity are 2047 targets.",
+      "hook": "2047 = Viksit Bharat, Energy Independence, 100 GW Nuclear · Net-Zero = 2070."
     },
     {
       "id": "ch19_q13",

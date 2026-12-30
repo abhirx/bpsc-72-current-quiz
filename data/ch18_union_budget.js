@@ -152,17 +152,17 @@ window.BPSC_CHAPTERS.push({
       "cat": "kartavya1",
       "catLabel": "Infra, MSME & Energy",
       "page": "p. 40",
-      "badge": "BPSC Trap",
-      "text": "Consider the following manufacturing initiatives in Budget 2026–27:\n1. Electronics Component Manufacturing Scheme (started April 2025) outlay raised to ₹40,000 crore.\n2. Dedicated Rare Earth Corridors proposed in Odisha, Kerala, Andhra Pradesh, and Tamil Nadu.\n3. Three dedicated Chemical Parks to be set up on a cluster-based plug-and-play model.\n\nWhich of the above statements are correct?",
+      "badge": "Core Fact",
+      "text": "In Union Budget 2026–27, how many dedicated Chemical Parks are proposed on a cluster-based plug-and-play model?",
       "options": [
-        "1 and 2 only",
-        "2 and 3 only",
-        "1 and 3 only",
-        "1, 2 and 3"
+        "2 Chemical Parks",
+        "3 Chemical Parks",
+        "5 Chemical Parks",
+        "4 Chemical Parks"
       ],
-      "answer": 3,
-      "explanation": "All three are exact Budget 2026–27 proposals on p. 40: Electronics Component Manufacturing raised to ₹40,000 cr, Rare Earth Corridors in 4 coastal states (Odisha, Kerala, AP, TN), and 3 dedicated Chemical Parks.",
-      "hook": "Electronics = ₹40k cr; Rare Earth = 4 coastal states (OK-AT); Chemical Parks = 3."
+      "answer": 1,
+      "explanation": "Union Budget 2026–27 proposes setting up 3 dedicated Chemical Parks on a cluster-based plug-and-play model.",
+      "hook": "Budget 2026–27 Dedicated Chemical Parks = 3."
     },
     {
       "id": "ch18_q9",
@@ -203,17 +203,17 @@ window.BPSC_CHAPTERS.push({
       "cat": "kartavya1",
       "catLabel": "Infra, MSME & Energy",
       "page": "p. 41",
-      "badge": "BPSC Trap",
-      "text": "In Union Budget 2026–27, what 5-year outlay has been earmarked for Carbon Capture, Utilization and Storage (CCUS) technologies?",
+      "badge": "High Yield",
+      "text": "In Union Budget 2026–27, Dedicated Rare Earth Corridors are proposed across which four coastal states?",
       "options": [
-        "₹20,000 crore",
-        "₹15,000 crore",
-        "₹25,000 crore",
-        "₹10,000 crore"
+        "Odisha, Kerala, Andhra Pradesh, and Tamil Nadu",
+        "Gujarat, Maharashtra, Goa, and Karnataka",
+        "Odisha, West Bengal, Andhra Pradesh, and Kerala",
+        "Tamil Nadu, Kerala, Karnataka, and Maharashtra"
       ],
       "answer": 0,
-      "explanation": "Budget 2026–27 allocates ₹20,000 crore over 5 years for CCUS technologies, and ₹5,000 crore over 5 years for each City Economic Region (CER).",
-      "hook": "5-Yr Ladder: ₹5k (CER) → ₹10k (Biopharma / MSME / Containers) → ₹20k (CCUS) → ₹40k (Electronics)."
+      "explanation": "Budget 2026–27 proposes Dedicated Rare Earth Corridors in four mineral-rich coastal states: Odisha, Kerala, Andhra Pradesh, and Tamil Nadu.",
+      "hook": "Rare Earth Corridors (4 states) = Odisha, Kerala, Andhra Pradesh, Tamil Nadu (OK-AT)."
     },
     {
       "id": "ch18_q12",
@@ -305,17 +305,17 @@ window.BPSC_CHAPTERS.push({
       "cat": "kartavya23",
       "catLabel": "Health, Agri & 16th FC",
       "page": "pp. 41–42",
-      "badge": "Statement",
-      "text": "Consider the following Health, AYUSH, and Tourism proposals in Budget 2026–27:\n1. 1 lakh Allied Health Professionals (AHPs) to be added in 5 years, and 1.5 lakh elderly caregivers trained.\n2. Three new All India Institutes of Ayurveda to be set up, and WHO Global Traditional Medicine Centre in Jamnagar upgraded.\n3. 10,000 tourist guides at 20 sites will be trained via a 12-week hybrid course in collaboration with IIMs.\n\nWhich of the statements are correct?",
+      "badge": "Core Fact",
+      "text": "Which city's WHO Global Traditional Medicine Centre is proposed to be upgraded under Union Budget 2026–27?",
       "options": [
-        "1 and 2 only",
-        "2 and 3 only",
-        "1 and 3 only",
-        "1, 2 and 3"
+        "Jaipur, Rajasthan",
+        "Varanasi, Uttar Pradesh",
+        "Jamnagar, Gujarat",
+        "Haridwar, Uttarakhand"
       ],
-      "answer": 3,
-      "explanation": "All three are verbatim proposals on pp. 41–42. Also note: NCHMCT upgraded to National Institute of Hospitality, and 15 archaeological sites (Lothal, Dholavira, Rakhigarhi, Sarnath, Hastinapur, Leh Palace, etc.) developed.",
-      "hook": "Health: 1L AHP + 1.5L caregivers + 3 AIIA + Jamnagar WHO; Tourism: 10k guides (IIMs) + 15 sites."
+      "answer": 2,
+      "explanation": "Budget 2026–27 proposes upgrading the WHO Global Traditional Medicine Centre in Jamnagar (Gujarat), alongside establishing 3 new All India Institutes of Ayurveda.",
+      "hook": "WHO Global Traditional Medicine Centre = Jamnagar, Gujarat."
     },
     {
       "id": "ch18_q18",
@@ -458,17 +458,17 @@ window.BPSC_CHAPTERS.push({
       "cat": "tax",
       "catLabel": "Direct & Indirect Tax",
       "page": "pp. 43–44",
-      "badge": "Statement",
-      "text": "Which of the following Customs & Export facilitation measures were announced in Budget 2026–27?\n1. Duty deferral period for AEO Tier-2 and Tier-3 entities doubled from 15 days to 30 days.\n2. Validity of Customs Advance Rulings extended from 3 years to 5 years.\n3. The ₹10 lakh per consignment value cap on courier exports has been completely removed.\n\nSelect the correct answer:",
+      "badge": "Core Fact",
+      "text": "Under Union Budget 2026–27 Customs facilitation reforms, the validity of Customs Advance Rulings has been extended from 3 years to:",
       "options": [
-        "1 and 2 only",
-        "2 and 3 only",
-        "1 and 3 only",
-        "1, 2 and 3"
+        "4 years",
+        "7 years",
+        "10 years",
+        "5 years"
       ],
       "answer": 3,
-      "explanation": "All three are exact measures on pp. 43–44: AEO Tier 2 & 3 deferral 15→30 days, Advance Ruling validity 3→5 years, and complete removal of the ₹10 lakh per consignment cap on courier exports.",
-      "hook": "Customs upgrades: AEO 15→30 days · Advance Ruling 3→5 yrs · Courier ₹10L cap = GONE."
+      "explanation": "Budget 2026–27 extends the validity of Customs Advance Rulings from 3 years to 5 years, and doubles AEO Tier-2 & Tier-3 duty deferral from 15 days to 30 days.",
+      "hook": "Customs Advance Ruling validity = 3 yrs → 5 yrs · AEO deferral = 15 → 30 days."
     },
     {
       "id": "ch18_q27",
@@ -526,17 +526,17 @@ window.BPSC_CHAPTERS.push({
       "cat": "allocations",
       "catLabel": "Schemes & Ministries",
       "page": "p. 44",
-      "badge": "Numerical",
-      "text": "What is the budget allocation for PM-KISAN in Union Budget 2026–27?",
+      "badge": "BPSC Trap",
+      "text": "What is the Primary Deficit projected in Union Budget 2026–27 (BE) as a percentage of GDP?",
       "options": [
-        "₹63,500 crore",
-        "₹72,500 crore",
-        "₹60,000 crore",
-        "₹68,000 crore"
+        "0.7% of GDP",
+        "1.5% of GDP",
+        "0.3% of GDP",
+        "1.1% of GDP"
       ],
       "answer": 0,
-      "explanation": "Agriculture & Allied Activities receives ₹1,62,671 crore (5th major head), while PM-KISAN receives ₹63,500 crore (3rd highest scheme).",
-      "hook": "Agri Head = ₹1.62L cr (1,62,671); PM-KISAN = ₹63,500 cr."
+      "explanation": "In BE 2026–27, Primary Deficit is projected at 0.7% of GDP (down from 0.8% in RE 2025–26). Fiscal Deficit = 4.3%, Revenue Deficit = 1.5%, Effective Revenue Deficit = 0.3%.",
+      "hook": "BE 2026–27 (% of GDP): FD 4.3% · RD 1.5% · PD 0.7% · ERD 0.3%."
     },
     {
       "id": "ch18_q31",
@@ -560,17 +560,17 @@ window.BPSC_CHAPTERS.push({
       "cat": "overview",
       "catLabel": "Overview & Deficits",
       "page": "p. 40",
-      "badge": "Numerical",
-      "text": "In Union Budget 2026–27 (BE), the Effective Revenue Deficit (ERD) has been projected below ₹1 lakh crore at:",
+      "badge": "BPSC Trap",
+      "text": "What is the Effective Revenue Deficit (ERD) projected in Union Budget 2026–27 (BE) as a percentage of GDP?",
       "options": [
-        "₹94,310 crore",
-        "₹99,642 crore",
-        "₹78,420 crore",
-        "₹89,150 crore"
+        "0.6% of GDP",
+        "0.3% of GDP",
+        "0.7% of GDP",
+        "1.5% of GDP"
       ],
       "answer": 1,
-      "explanation": "BE 2026–27 rupee amounts: Fiscal Deficit ₹16,95,768 cr (4.3%), Revenue Deficit ₹5,92,344 cr (1.5%), Effective Revenue Deficit ₹99,642 cr (0.3%), Primary Deficit ₹2,91,796 cr (0.7%). Option B lists the 2025–26 RE figures!",
-      "hook": "BE 2026–27 Cr: FD 16.95L · RD 5.92L · PD 2.91L · ERD 0.99L (<1 lakh cr!)."
+      "explanation": "Effective Revenue Deficit (ERD) is halved from 0.6% of GDP (RE 2025–26) to 0.3% of GDP in BE 2026–27.",
+      "hook": "BE 2026–27 Effective Revenue Deficit = 0.3% of GDP (halved from 0.6%)."
     },
     {
       "id": "ch18_q33",
@@ -578,16 +578,16 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Infra, MSME & Energy",
       "page": "p. 40",
       "badge": "Core Fact",
-      "text": "To strengthen domestic capital goods capacity, Budget 2026–27 proposes:\n1. Two hi-tech tool rooms set up by CPSEs as digitally enabled automated service bureaus.\n2. Construction and Infrastructure Equipment (CIE) domestic manufacturing scheme.\n3. Container Manufacturing Scheme with ₹10,000 crore over 5 years.\n\nWhich of these are correct?",
+      "text": "Under Union Budget 2026–27 export facilitation reforms, the ₹10 lakh per consignment value cap has been completely removed for:",
       "options": [
-        "1 and 2 only",
-        "2 and 3 only",
-        "1 and 3 only",
-        "1, 2 and 3"
+        "Handloom exports",
+        "Gems and jewellery exports",
+        "Courier exports",
+        "Agricultural exports"
       ],
-      "answer": 3,
-      "explanation": "All three are verbatim Capital Goods proposals on p. 40 (alongside India Semiconductor Mission 2.0, National Fibre Scheme, Textile Expansion & Employment Scheme, and Mega Textile Parks in challenge mode).",
-      "hook": "Capital Goods trio: 2 CPSE Tool Rooms · CIE Scheme · ₹10,000 cr Container Scheme."
+      "answer": 2,
+      "explanation": "Budget 2026–27 completely removes the ₹10 lakh per consignment value cap on courier exports to boost e-commerce and MSME exports.",
+      "hook": "Budget 2026–27: ₹10 lakh per-consignment cap REMOVED for Courier Exports."
     },
     {
       "id": "ch18_q34",
@@ -629,16 +629,16 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Health, Agri & 16th FC",
       "page": "p. 42",
       "badge": "Core Fact",
-      "text": "Which of the following Education, Tourism & Heritage proposals on p. 42 are CORRECT?\n1. One girls' hostel in every district via VGF/capital support.\n2. National Destination Digital Knowledge Grid to digitally document all cultural, spiritual, and heritage sites.\n3. Upgrading NCHMCT into the National Institute of Hospitality.\n4. Next phase of Khelo India Mission over the next decade.",
+      "text": "In Union Budget 2026–27, the National Council for Hotel Management and Catering Technology (NCHMCT) is proposed to be upgraded into the:",
       "options": [
-        "1, 2 and 3 only",
-        "2, 3 and 4 only",
-        "1, 3 and 4 only",
-        "1, 2, 3 and 4"
+        "Indian Institute of Tourism Management",
+        "National Academy of Culinary Arts",
+        "Central University of Hospitality",
+        "National Institute of Hospitality"
       ],
       "answer": 3,
-      "explanation": "All four are exact Budget 2026–27 proposals on p. 42!",
-      "hook": "p. 42 Social/Tourism: 1 Girls' Hostel/district · Digital Knowledge Grid · NCHMCT → National Inst. of Hospitality · Khelo India next phase."
+      "explanation": "NCHMCT will be upgraded into the National Institute of Hospitality, alongside training 10,000 tourist guides at 20 sites in collaboration with IIMs.",
+      "hook": "NCHMCT upgraded to = National Institute of Hospitality."
     },
     {
       "id": "ch18_q37",
@@ -680,16 +680,16 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Direct & Indirect Tax",
       "page": "p. 42",
       "badge": "Core Fact",
-      "text": "Which of the following Direct Tax administrative reliefs were announced on p. 42?\n1. Depositories to act as a single window for accepting Form 15G and 15H.\n2. Resident buyers of immovable property from non-residents can pay TDS via PAN-based challan (removing TAN requirement).\n3. One-time 6-month foreign asset disclosure scheme for small taxpayers.",
+      "text": "Under Union Budget 2026–27 Direct Tax ease-of-living reforms, which entities will act as a single window for accepting Form 15G and Form 15H?",
       "options": [
-        "1 and 2 only",
-        "2 and 3 only",
-        "1 and 3 only",
-        "1, 2 and 3"
+        "Depositories",
+        "Regional Rural Banks",
+        "Post Offices",
+        "Insurance Repositories"
       ],
-      "answer": 3,
-      "explanation": "All three are verbatim Direct Tax ease-of-living proposals on p. 42.",
-      "hook": "p. 42 Tax Relief: 15G/15H via Depositories · NRI property TDS via PAN (no TAN) · 6-month foreign asset disclosure."
+      "answer": 0,
+      "explanation": "Depositories (NSDL/CDSL) will act as a single window for accepting Form 15G and 15H from investors.",
+      "hook": "Single window for Form 15G/15H = Depositories."
     },
     {
       "id": "ch18_q40",
@@ -748,16 +748,16 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Direct & Indirect Tax",
       "page": "p. 43",
       "badge": "Core Fact",
-      "text": "Which of the following sectors received Basic Customs Duty (BCD) exemptions on key parts/inputs in Budget 2026–27 (p. 43)?\n1. Parts for manufacturing civil, training, and other aircraft, plus raw materials for defence aviation MRO.\n2. Capital goods for critical mineral processing.\n3. Specific parts used in manufacturing microwave ovens.",
+      "text": "In Union Budget 2026–27, the Basic Customs Duty (BCD) exemption on capital goods for Nuclear Power projects has been extended until which year?",
       "options": [
-        "1 and 2 only",
-        "2 and 3 only",
-        "1 and 3 only",
-        "1, 2 and 3"
+        "2030",
+        "2035",
+        "2040",
+        "2047"
       ],
-      "answer": 3,
-      "explanation": "All three (civil/defence aviation parts, critical mineral processing capital goods, and microwave oven parts) received BCD exemption on p. 43. Also: one-time concessional sale from SEZs to Domestic Tariff Area (DTA) permitted for eligible manufacturing units.",
-      "hook": "BCD Exempt list (p. 43): Aviation parts · Critical mineral cap goods · Microwave parts · Li-ion cells · Sodium Antimonate · Nuclear till 2035."
+      "answer": 1,
+      "explanation": "BCD exemption on capital goods for Nuclear Power projects has been extended until 2035.",
+      "hook": "Nuclear Power capital goods BCD exemption extended till = 2035."
     },
     {
       "id": "ch18_q44",

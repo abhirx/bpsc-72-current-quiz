@@ -128,16 +128,16 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Fertility & Maternal",
       "page": "p. 39",
       "badge": "BPSC Trap",
-      "text": "Consider the following Family Planning findings from NFHS-6 (2023–24):\n1. Overall contraceptive use among married women (15–49) rose from 66.7% to 69.1%.\n2. Use of MODERN contraceptive methods fell from 56.4% to 52.7%.\n3. Female sterilisation is 36.5%, whereas male sterilisation is only 0.5%.\n\nWhich statements are correct?",
+      "text": "According to NFHS-6 (2023–24), the use of modern contraceptive methods among currently married women (15–49) declined from 56.4% to:",
       "options": [
-        "1 and 3 only",
-        "2 and 3 only",
-        "1 and 2 only",
-        "1, 2 and 3"
+        "52.7%",
+        "58.9%",
+        "49.4%",
+        "55.1%"
       ],
-      "answer": 3,
-      "explanation": "All three are exact NFHS-6 findings on p. 39! Notice the counterintuitive trap: overall contraception rose to 69.1%, yet MODERN method use dipped from 56.4% to 52.7% (unmet need fell from 9.4% to 8.5%).",
-      "hook": "NFHS-6 Contraception: Total UP (69.1%) · Modern DOWN (52.7%) · Female sterilisation 36.5% vs Male 0.5%."
+      "answer": 0,
+      "explanation": "While overall contraceptive use rose from 66.7% to 69.1%, modern contraceptive use actually declined from 56.4% (NFHS-5) to 52.7% in NFHS-6.",
+      "hook": "NFHS-6 Trap: Overall contraception rose (69.1%), but MODERN methods fell (56.4% → 52.7%)."
     },
     {
       "id": "ch17_q8",
@@ -427,6 +427,23 @@ window.BPSC_CHAPTERS.push({
       "answer": 0,
       "explanation": "Women operating their own bank or savings account rose sharply from 78.6% (NFHS-5) to 89.0% in NFHS-6.",
       "hook": "NFHS-6 Women's own bank account = 89.0% (up from 78.6%)."
+    },
+    {
+      "id": "ch17_q25",
+      "cat": "fert_mat",
+      "catLabel": "Fertility & Maternal",
+      "page": "p. 39",
+      "badge": "Numerical",
+      "text": "According to NFHS-6 (2023–24), while female sterilisation stood at 36.5%, what was the rate of male sterilisation in India?",
+      "options": [
+        "2.5%",
+        "1.8%",
+        "0.5%",
+        "3.2%"
+      ],
+      "answer": 2,
+      "explanation": "Under NFHS-6 (2023–24), male sterilisation remained extremely low at just 0.5%, compared to 36.5% for female sterilisation.",
+      "hook": "NFHS-6 Sterilisation: Female 36.5% vs Male 0.5%."
     }
   ]
 });

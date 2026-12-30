@@ -76,17 +76,17 @@ window.BPSC_CHAPTERS.push({
       "cat": "asia",
       "catLabel": "Asia & Pacific",
       "page": "p. 38",
-      "badge": "BPSC Trap",
-      "text": "Match the following Indonesian volcanoes with their exact features from Edu Teria p. 38:\n1. Lewotobi Laki-Laki — Twin volcano system on Flores Island\n2. Mount Dempo — Highest & most active in South Sumatra with 7 crater lakes\n3. Mount Dukono — Continuously spewing ash on Halmahera Island since 1933\n\nWhich pairs are correctly matched?",
+      "badge": "Core Fact",
+      "text": "Mount Lewotobi Laki-Laki, a twin stratovolcano system that erupted repeatedly in 2025–26, is located on which Indonesian island?",
       "options": [
-        "1 and 2 only",
-        "2 and 3 only",
-        "1 and 3 only",
-        "1, 2 and 3"
+        "Java",
+        "Sumatra",
+        "Flores",
+        "Sulawesi"
       ],
-      "answer": 3,
-      "explanation": "All three Indonesian volcanoes are accurately matched: Lewotobi Laki-Laki (Flores, twin volcano), Dempo (South Sumatra, 7 crater lakes), and Dukono (Halmahera, ash since 1933).",
-      "hook": "Indonesia trio: Lewotobi (Flores twin) · Dempo (Sumatra 7 lakes) · Dukono (Halmahera since 1933)."
+      "answer": 2,
+      "explanation": "Mount Lewotobi Laki-Laki is a twin volcano system located on Flores Island in Indonesia's East Nusa Tenggara province.",
+      "hook": "Lewotobi Laki-Laki = Flores Island, Indonesia."
     },
     {
       "id": "ch16_q5",
@@ -291,6 +291,23 @@ window.BPSC_CHAPTERS.push({
       "answer": 3,
       "explanation": "Both are on Luzon Island, Philippines: Mayon is famous for its nearly perfect symmetrical cone, and Taal is an island volcano inside a lake (2nd most active in Philippines).",
       "hook": "Mayon = symmetrical cone · Taal = island inside a lake (both Luzon, Philippines)."
+    },
+    {
+      "id": "ch16_q17",
+      "cat": "asia_pacific",
+      "catLabel": "Asia & Pacific Ring",
+      "page": "p. 38",
+      "badge": "Core Fact",
+      "text": "Mount Ibu, one of Indonesia's most persistently active stratovolcanoes, is located on which island?",
+      "options": [
+        "Halmahera",
+        "Bali",
+        "Lombok",
+        "Sumbawa"
+      ],
+      "answer": 0,
+      "explanation": "Mount Ibu is an active stratovolcano on the northwest coast of Halmahera Island in Indonesia's North Maluku province.",
+      "hook": "Mount Ibu = Halmahera Island, Indonesia."
     }
   ]
 });
