@@ -121,12 +121,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Governance, Bills & Schemes",
       "page": "p. 4",
       "badge": null,
-      "text": "At the 3rd Anti-Narcotics Task Force (ANTF) Conference in New Delhi, what target date was set to eradicate the illegal drug trade in India?",
+      "text": "At the 3rd Anti-Narcotics Task Force (ANTF) Conference in New Delhi, by which target year did India resolve to eradicate the illegal drug trade?",
       "options": [
-        "15 August 2028",
-        "31 December 2029",
-        "31 March 2030",
-        "26 January 2027"
+        "2028",
+        "2029",
+        "2030",
+        "2032"
       ],
       "answer": 1,
       "explanation": "The 3rd ANTF Conference (NCB, New Delhi) set 31 December 2029 as the target date to end the illegal drug trade, backed by the 100-week 'Nasha Mukt Yuva' drive.",
@@ -174,10 +174,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "High Yield",
       "text": "Where is India's first world-class Geological Museum being developed under Swadesh Darshan 2.0?",
       "options": [
-        "Kutch, Gujarat",
-        "Nalanda, Bihar",
-        "Bhedaghat–Lametaghat, Jabalpur",
-        "Hampi, Karnataka"
+        "Bhuj, Gujarat",
+        "Jaisalmer, Rajasthan",
+        "Jabalpur, Madhya Pradesh",
+        "Tiruchirappalli, Tamil Nadu"
       ],
       "answer": 2,
       "explanation": "India's first world-class Geological Museum is coming up at Bhedaghat–Lametaghat in Jabalpur (MP), where dinosaur fossils were discovered in 1828.",
