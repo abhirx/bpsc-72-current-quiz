@@ -208,14 +208,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Biotech, Vaccines & Health",
       "page": "p. 120",
       "badge": "High Yield",
-      "text": "What is 'BIRSA-101', developed under the Ministry of Tribal Affairs and CSIR-IGIB?",
-      "options": [
-        "A malaria recombinant vaccine",
-        "An AI-based tribal language tool",
-        "India's first indigenous CRISPR therapy for Sickle Cell Disease",
-        "A portable thalassemia screening kit"
-      ],
-      "answer": 2,
+      "text": "What is the name of India's first indigenous CRISPR therapy for Sickle Cell Disease developed under the Ministry of Tribal Affairs and CSIR-IGIB?",
+      "options": ["BIRSA-101", "SICKLE-VAX", "INDIGENE-1", "GENO-IND"],
+      "answer": 0,
       "explanation": "BIRSA-101 is India's first indigenous CRISPR-based gene therapy for Sickle Cell Disease.",
       "hook": "BIRSA-101 (CSIR-IGIB) = 1st indigenous CRISPR Sickle Cell therapy."
     },
@@ -242,14 +237,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Biotech, Vaccines & Health",
       "page": "p. 120",
       "badge": "Core Fact",
-      "text": "What is 'AdFalciVax', jointly developed by ICMR and DBT-NII?",
-      "options": [
-        "India's first indigenous chimeric malaria vaccine",
-        "India's first indigenous dengue vaccine",
-        "India's first mRNA tuberculosis vaccine",
-        "A once-weekly basal insulin injection"
-      ],
-      "answer": 0,
+      "text": "What is the name of India's first indigenous chimeric malaria vaccine jointly developed by ICMR and DBT-NII?",
+      "options": ["MalVax-IN", "AdFalciVax", "PlasmoShield", "IndMal-2"],
+      "answer": 1,
       "explanation": "AdFalciVax is India's first indigenous multi-stage chimeric malaria vaccine. (Awiqli is the once-weekly basal insulin launched in India).",
       "hook": "AdFalciVax = 1st indigenous chimeric malaria vaccine (ICMR+NII)."
     },
@@ -565,7 +555,7 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Energy Data, Nuclear & SHANTI Act",
       "page": "p. 127",
       "badge": "Numerical",
-      "text": "As cited in Edu Teria (p. 127), approximately how many households had been covered under 'PM Surya Ghar: Muft Bijli Yojana'?",
+      "text": "How many Indian households have been covered under the 'PM Surya Ghar: Muft Bijli Yojana'?",
       "options": [
         "51.58 lakh households",
         "25.40 lakh households",

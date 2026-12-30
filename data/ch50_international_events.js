@@ -480,7 +480,7 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Qatar",
         "Kuwait",
-        "United Arab Emirates",
+        "UAE",
         "Oman"
       ],
       "answer": 2,
@@ -650,7 +650,7 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "South Korea",
         "Japan",
-        "United Arab Emirates",
+        "UAE",
         "Singapore"
       ],
       "answer": 2,

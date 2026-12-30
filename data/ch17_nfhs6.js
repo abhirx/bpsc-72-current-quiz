@@ -111,13 +111,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Fertility & Maternal",
       "page": "p. 39",
       "badge": "Numerical",
-      "text": "Under NFHS-6, what happened to child marriage among women aged 20–24 (married before age 18)?",
-      "options": [
-        "Fell to 11.4% nationally",
-        "Fell from 26.8% to 15.2% overall",
-        "Fell from 23.3% (NFHS-5) to 20.1% overall",
-        "Rose from 23.3% to 25.0%"
-      ],
+      "text": "Under NFHS-6 (2023–24), child marriage among women aged 20–24 (married before age 18) declined from 23.3% in NFHS-5 to:",
+      "options": ["15.2%", "17.8%", "20.1%", "21.9%"],
       "answer": 2,
       "explanation": "Child marriage among women (20–24) declined from 23.3% to 20.1%, though Rural (23.3%) remains double Urban (11.4%). Among men (25–29), marriage before 21 fell from 17.7% to 15.9%.",
       "hook": "Child marriage (women) = 23.3% → 20.1% (Rural 23.3% = 2× Urban 11.4%)."

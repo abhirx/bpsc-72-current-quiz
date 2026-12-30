@@ -145,14 +145,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Global Indices (p. 99)",
       "page": "p. 99",
       "badge": "BPSC Trap",
-      "text": "In which two 2026 global indices did India hold the exact same rank of 127th?",
-      "options": [
-        "Global Hunger Index and World Happiness Index",
-        "Rule of Law Index and Global Peace Index",
-        "Global Gender Gap Index and Global Women Safety Index",
-        "Global Peace Index and Human Development Index"
-      ],
-      "answer": 3,
+      "text": "What is India's rank in the Global Peace Index 2026?",
+      "options": ["116th", "121st", "127th", "134th"],
+      "answer": 2,
       "explanation": "India ranked 127th in both the Global Peace Index 2026 (Iceland 1st) and UNDP's Human Development Index 2026. (India ranked 131st in both Global Gender Gap and Global Women Safety Index).",
       "hook": "Twin Ranks 2026: 127th = Peace + HDI · 131st = Gender Gap + Women Safety."
     },

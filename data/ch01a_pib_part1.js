@@ -272,14 +272,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Sci-Tech, AI & Defence",
       "page": "p. 6",
       "badge": null,
-      "text": "What is 'VIHAAN', developed by Chennai-based Aheesa Digital Innovations using the VEGA RISC-V architecture?",
-      "options": [
-        "India's first indigenous broadband networking chip",
-        "India's first indigenous quantum encryption processor",
-        "India's first indigenous satellite navigation receiver",
-        "India's first indigenous electric vehicle inverter chip"
-      ],
-      "answer": 0,
+      "text": "What is the name of India's first indigenous broadband networking chip developed by Chennai-based Aheesa Digital Innovations using the VEGA RISC-V architecture?",
+      "options": ["SHAKTI-9", "VIHAAN", "DHHRUVA", "AJEYA"],
+      "answer": 1,
       "explanation": "VIHAAN is India's first indigenous broadband networking semiconductor chip. On the same page: AIKosh is MeitY's national AI datasets/models platform, and RK-251 (IASST + IIT Guwahati) targets triple-negative breast cancer.",
       "hook": "VIHAAN = 1st indigenous broadband chip (Aheesa + VEGA) · AIKosh = IndiaAI platform · RK-251 = breast cancer drug."
     },
@@ -357,13 +352,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Governance, Bills & Schemes",
       "page": "p. 8",
       "badge": "High Yield",
-      "text": "What is 'Bharat Taxi', launched by Union Cooperation Minister Amit Shah in February 2026?",
-      "options": [
-        "An electric fleet for railway stations",
-        "A zero-commission cooperative ride-hailing platform",
-        "A women-only urban cab aggregator",
-        "An interstate highway ambulance network"
-      ],
+      "text": "What is the name of the zero-commission cooperative ride-hailing platform launched by Union Cooperation Minister Amit Shah in February 2026?",
+      "options": ["Sahakar Cab", "Bharat Taxi", "Jan Yatra", "Gram Rath"],
       "answer": 1,
       "explanation": "Registered under the Multi-State Cooperative Societies Act 2002 (backed by NCDC/IFFCO/NABARD), Bharat Taxi is India's first zero-commission cooperative ride-hailing platform, calling its drivers 'Sarathi'.",
       "hook": "Bharat Taxi = 1st zero-commission cooperative ride-hailing platform (drivers = 'Sarathi')."
@@ -376,7 +366,7 @@ window.BPSC_CHAPTERS.push({
       "badge": "High Yield",
       "text": "Who invented the Santhali 'Ol Chiki' script in 1925, whose centenary celebrations President Droupadi Murmu inaugurated in February 2026?",
       "options": [
-        "Pandit Raghunath Murmu",
+        "Raghunath Murmu",
         "Jaipal Singh Munda",
         "Tilka Manjhi",
         "Sidhu Murmu"
@@ -478,7 +468,7 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "In FY 2025–26, which country was the largest importer of Indian seafood by value?",
       "options": [
-        "United States",
+        "USA",
         "China",
         "Japan",
         "Vietnam"

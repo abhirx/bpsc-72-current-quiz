@@ -226,7 +226,7 @@ window.BPSC_CHAPTERS.push({
         "Bihta, Patna",
         "Rajgir, Nalanda",
         "Danapur, Patna",
-        "Jaitiya village, Fatuha"
+        "Fatuha, Patna"
       ],
       "answer": 3,
       "explanation": "Bihar's first Fintech City is being established at Jaitiya village, Fatuha (Patna). Bihar accounts for 5.5% of India's total road network and 4.2% of National Highways.",
@@ -344,7 +344,7 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Nohkalikai Falls",
         "Mawlynnong Village",
-        "Living Root Bridges (Jingkieng Jri)",
+        "Living Root Bridges",
         "Mawsmai Caves"
       ],
       "answer": 2,

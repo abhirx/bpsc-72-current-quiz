@@ -226,7 +226,7 @@ window.BPSC_CHAPTERS.push({
         "NABFINS",
         "NABVENTURES",
         "NABSAMRUDDHI",
-        "NABKISAN Finance Limited"
+        "NABKISAN"
       ],
       "answer": 3,
       "explanation": "NABKISAN Finance Limited listed India's first WASH Social Bond (₹180 crore) on NSE.",

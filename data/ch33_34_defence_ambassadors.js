@@ -157,14 +157,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Missiles, BMD & Air Defence",
       "page": "p. 89",
       "badge": "High Yield",
-      "text": "What is DRDO's 'TARA' (Tactical Advanced Range Augmentation) system tested in 2026?",
-      "options": [
-        "Hypersonic cruise missile",
-        "Anti-radiation radar missile",
-        "Submarine-launched ballistic missile",
-        "India's first indigenous glide weapon"
-      ],
-      "answer": 3,
+      "text": "What is the name of India's first indigenous glide weapon (Tactical Advanced Range Augmentation) tested by DRDO in 2026?",
+      "options": ["RUDRAM", "GANDIVA", "TARA", "PRALAY"],
+      "answer": 2,
       "explanation": "TARA (developed by DRDO RCI Hyderabad) is India's first indigenous glide weapon system (150–180 km range). Pinaka LRGR-120 has a 120 km range.",
       "hook": "TARA (DRDO) = India's 1st indigenous glide weapon (150–180 km)."
     },

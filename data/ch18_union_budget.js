@@ -323,13 +323,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Health, Agri & 16th FC",
       "page": "p. 42",
       "badge": "Core Fact",
-      "text": "What is \"Bharat-VISTAAR\" proposed in Budget 2026–27?",
-      "options": [
-        "An indigenous satellite constellation for crop insurance surveys",
-        "A multilingual AI tool integrating AgriStack with ICAR packages",
-        "A high-speed rural broadband network connecting 2.5 lakh Gram Panchayats",
-        "A national cold-chain logistics grid for coastal fisheries and horticulture"
-      ],
+      "text": "Which multilingual AI tool integrating AgriStack with ICAR agricultural packages was proposed in Union Budget 2026–27?",
+      "options": ["Kisan-MITRA", "Bharat-VISTAAR", "Agri-SANKALP", "Krishi-DRISHTI"],
       "answer": 1,
       "explanation": "Bharat-VISTAAR stands for Virtually Integrated System to Access Agricultural Resources — a multilingual AI tool integrated as an AgriStack portal with ICAR agricultural packages.",
       "hook": "VISTAAR = Virtually Integrated System To Access Agricultural Resources (AgriStack + ICAR + Multilingual AI)."
@@ -699,7 +694,7 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "In Union Budget 2026–27, the tax deduction for primary cooperative societies has been extended to suppliers of which two items?",
       "options": [
-        "Cattle feed (पशुचारे) and Cotton seed (बिनौले)",
+        "Cattle feed and Cotton seed",
         "Fertilizers and Pesticides",
         "Pulses and Millets",
         "Sugarcane and Jute"

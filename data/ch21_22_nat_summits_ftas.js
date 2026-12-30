@@ -358,7 +358,7 @@ window.BPSC_CHAPTERS.push({
       "badge": null,
       "text": "Which Ministry/Department organised the 1st All-India Official Language (Rajbhasha) Conference 2026 in New Delhi?",
       "options": [
-        "Department of Telecommunications (DoT)",
+        "Department of Telecommunications",
         "Ministry of Home Affairs",
         "Ministry of Education",
         "Ministry of Culture"

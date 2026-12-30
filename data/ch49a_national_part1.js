@@ -140,7 +140,7 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Madhubani Painting",
         "Kalaripayattu",
-        "Henna (Mehndi) tradition",
+        "Henna tradition",
         "Garba of Gujarat"
       ],
       "answer": 2,
@@ -276,7 +276,7 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Indore",
         "Bhubaneswar",
-        "GIFT City, Gandhinagar",
+        "Gandhinagar",
         "Amaravati"
       ],
       "answer": 2,

@@ -53,14 +53,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Sci-Tech, AI & Defence",
       "page": "p. 13",
       "badge": null,
-      "text": "What is 'Bhavasagar', established by CMLRE in Kochi in 2026?",
-      "options": [
-        "National Deep-Sea Biodiversity Repository",
-        "Coastal Tsunami Early Warning Grid",
-        "Autonomous Marine Patrol Network",
-        "National Offshore Wind Data Hub"
-      ],
-      "answer": 0,
+      "text": "What is the name of India's National Deep-Sea Biodiversity Repository established by CMLRE in Kochi in 2026?",
+      "options": ["Samudra Nidhi", "Sagarika", "Bhavasagar", "Matsya Kosh"],
+      "answer": 2,
       "explanation": "'Bhavasagar' is India's National Deep-Sea Biodiversity Repository set up by CMLRE in Kochi. Also on p. 13: Mission MITRA (ISRO + IAM analog space mission in Leh) and Nyaya Setu (22-language AI legal platform, mascot 'Dishika').",
       "hook": "Bhavasagar = National Deep-Sea Repository (CMLRE, Kochi) · Nyaya Setu mascot = Dishika."
     },
@@ -172,13 +167,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Sci-Tech, AI & Defence",
       "page": "p. 15",
       "badge": null,
-      "text": "What is the objective of the Indian Navy's 'Operation Urja Suraksha' launched in 2026?",
-      "options": [
-        "Escorting Indian oil tankers in the Strait of Hormuz",
-        "Protecting undersea internet cables in the Arabian Sea",
-        "Anti-piracy patrolling off the coast of Somalia",
-        "Securing offshore gas rigs in the Bay of Bengal"
-      ],
+      "text": "Which operation was launched by the Indian Navy in 2026 to escort Indian oil tankers in the Strait of Hormuz?",
+      "options": ["Operation Urja Suraksha", "Operation Sankalp", "Operation Samudra Setu", "Operation Sagar Kavach"],
       "answer": 0,
       "explanation": "Operation Urja Suraksha is the Indian Navy's mission escorting Indian energy vessels and oil tankers through the Strait of Hormuz.",
       "hook": "Operation Urja Suraksha (Indian Navy) = Escorting Indian oil tankers in Strait of Hormuz."
@@ -461,13 +451,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Governance, Law & Schemes",
       "page": "p. 22",
       "badge": "High Yield",
-      "text": "What is 'Samadhan Didi', jointly developed by DARPG and BHASHINI?",
-      "options": [
-        "A rural women banking correspondent app",
-        "An AI voice chatbot for CPGRAMS citizen grievances",
-        "A multilingual maternal healthcare helpline",
-        "A legal-aid portal for domestic violence survivors"
-      ],
+      "text": "What is the name of the AI voice chatbot jointly developed by DARPG and BHASHINI for CPGRAMS citizen grievances?",
+      "options": ["Seva Sakhi", "Samadhan Didi", "Nyay Mitra", "Jan Vaani"],
       "answer": 1,
       "explanation": "'Samadhan Didi' is an AI-powered multilingual voice chatbot integrated with CPGRAMS (by DARPG + BHASHINI) to file and track public grievances.",
       "hook": "Samadhan Didi = CPGRAMS AI voice chatbot (DARPG + BHASHINI)."

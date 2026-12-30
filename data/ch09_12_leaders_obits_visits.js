@@ -159,7 +159,7 @@ window.BPSC_CHAPTERS.push({
         "Pravind Jugnauth",
         "Dharambeer Gokhool",
         "Paul Bérenger",
-        "Dr. Navinchandra Ramgoolam"
+        "Navinchandra Ramgoolam"
       ],
       "answer": 3,
       "explanation": "Dr. Navinchandra Ramgoolam is Prime Minister of Mauritius, and Dharambeer Gokhool is President of Mauritius.",
@@ -191,7 +191,7 @@ window.BPSC_CHAPTERS.push({
       "text": "Ravindra Kishore Sinha, who passed away recently, was a former BJP Rajya Sabha MP from Bihar and the founder of:",
       "options": [
         "Baidyanath Group",
-        "SIS Limited (Security & Intelligence Services)",
+        "SIS Limited",
         "Bihar State Cooperative Bank",
         "Patna Dairy Project"
       ],

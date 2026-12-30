@@ -77,14 +77,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Web Portals (pp. 110–111)",
       "page": "p. 110",
       "badge": "High Yield",
-      "text": "What is the Ministry of Tribal Affairs' 'Aadi Vaani' platform?",
-      "options": [
-        "A tribal handicraft e-commerce portal",
-        "A forest rights claim tracking portal",
-        "A tribal scholarship disbursement portal",
-        "India's first AI-based tribal language translation platform"
-      ],
-      "answer": 3,
+      "text": "What is the name of India's first AI-based tribal language translation platform launched by the Ministry of Tribal Affairs?",
+      "options": ["Janjati Setu", "Van Bhasha", "Aadi Vaani", "Adi Samvad"],
+      "answer": 2,
       "explanation": "Aadi Vaani is India's first AI-based tribal language translation and preservation platform. The Ministry also launched TribeX (digital learning repository for tribal art, culture & skills).",
       "hook": "Aadi Vaani = 1st AI tribal language translator · TribeX = tribal culture/skills repository."
     },
@@ -111,14 +106,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Web Portals (pp. 110–111)",
       "page": "p. 110",
       "badge": "Core Fact",
-      "text": "What is the objective of MNRE's 'WT-MARUT' portal?",
-      "options": [
-        "Achieving 100 GW solar energy by 2030",
-        "Achieving 100 GW wind energy by 2030",
-        "Developing 100 green hydrogen hubs",
-        "Promoting 100 GW pumped hydro storage"
-      ],
-      "answer": 1,
+      "text": "Which portal was launched by MNRE to accelerate achieving 100 GW of wind energy by 2030?",
+      "options": ["WT-MARUT", "VAYU-SETU", "PAVAN-NET", "URJA-DRISHTI"],
+      "answer": 0,
       "explanation": "WT-MARUT (MNRE) supports India's target of 100 GW wind energy by 2030. Also on p. 110: AI Kosh (MeitY AI datasets), BHAVYA Portal (Commerce — 100 plug-and-play industrial parks).",
       "hook": "WT-MARUT (MNRE) = 100 GW wind energy by 2030 · BHAVYA = 100 industrial parks."
     },
@@ -162,14 +152,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Web Portals (pp. 110–111)",
       "page": "p. 111",
       "badge": "Core Fact",
-      "text": "What is the purpose of the MoRTH and Railways 'PRISM-SG Portal'?",
-      "options": [
-        "Faster approval of steel girders for railway overbridges",
-        "Online booking of freight wagons",
-        "Automated highway toll reconciliation",
-        "Real-time railway safety audits"
-      ],
-      "answer": 0,
+      "text": "Which joint portal was launched by MoRTH and Indian Railways for faster approval of steel girders for railway overbridges?",
+      "options": ["GATI-SETU", "PRISM-SG", "RAIL-SHAKTI", "BHARAT-SETU"],
+      "answer": 1,
       "explanation": "PRISM-SG speeds up approval of steel girders for ROBs/rail bridges. Also on p. 111: e-Prapti (EPFO), JANANI (MoHFW maternal care), PM-AJAY (Social Justice).",
       "hook": "PRISM-SG (MoRTH+Railways) = Faster ROB steel girder approvals."
     },

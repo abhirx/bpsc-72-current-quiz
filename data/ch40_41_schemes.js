@@ -81,14 +81,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Central Schemes (p. 105)",
       "page": "p. 105",
       "badge": "High Yield",
-      "text": "What is the primary objective of the Ministry of Skill Development & Entrepreneurship's 'PM-SETU Yojana'?",
-      "options": [
-        "Building 500 rural suspension bridges",
-        "Providing rural broadband connectivity",
-        "Setting up 100 new polytechnic colleges",
-        "Modernising 1,000 ITIs and 5 NSTIs"
-      ],
-      "answer": 3,
+      "text": "Which scheme was launched by the Ministry of Skill Development & Entrepreneurship to modernise 1,000 ITIs and 5 NSTIs?",
+      "options": ["PM-KAUSHAL 2.0", "PM-SETU Yojana", "PM-VIKAS Yojana", "PM-SHILP Yojana"],
+      "answer": 1,
       "explanation": "PM-SETU Yojana aims to modernise 1,000 Industrial Training Institutes (ITIs) and 5 National Skill Training Institutes (NSTIs).",
       "hook": "PM-SETU (MSDE) = Modernise 1,000 ITIs + 5 NSTIs."
     },
@@ -115,14 +110,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Central Schemes (p. 105)",
       "page": "p. 105",
       "badge": "High Yield",
-      "text": "What is the primary objective of the Ministry of Social Justice & Empowerment and MoHUA's 'NAMASTE Yojana'?",
-      "options": [
-        "Free skill training for rural youth",
-        "Ending manual sewer and septic tank cleaning",
-        "Providing healthcare to senior citizens",
-        "Training heritage tourism guides"
-      ],
-      "answer": 1,
+      "text": "Which joint scheme of the Ministry of Social Justice & Empowerment and MoHUA aims to end manual sewer and septic tank cleaning?",
+      "options": ["GARIMA Yojana", "SWACHH-SURAKSHA", "NAMASTE Yojana", "SAFAI-MITRA"],
+      "answer": 2,
       "explanation": "NAMASTE Yojana aims to eliminate manual scavenging and mechanise sewer and septic tank cleaning.",
       "hook": "NAMASTE Yojana = Mechanised sewer cleaning (end manual scavenging)."
     },
@@ -149,13 +139,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Central Schemes (p. 106)",
       "page": "p. 106",
       "badge": "BPSC Trap",
-      "text": "What is the core purpose of MoSPI's 'VISTAR' scheme (distinct from Agriculture's Bharat-VISTAAR)?",
-      "options": [
-        "Multilingual AI advisory for farmers",
-        "Expanding rural broadband networks",
-        "Digitising national railway timetables",
-        "Modernising India's statistical system and 8th Economic Census"
-      ],
+      "text": "Which scheme was launched by MoSPI to modernise India's statistical system and conduct the 8th Economic Census?",
+      "options": ["SANKHYA", "PRAGATI", "DRISHTI", "VISTAR"],
       "answer": 3,
       "explanation": "VISTAR (MoSPI) modernises India's statistical system using AI, covering 59 surveys and the 8th Economic Census. (Bharat-VISTAAR is the Agriculture multilingual AI tool).",
       "hook": "VISTAR (MoSPI) = 59 surveys + 8th Economic Census · Bharat-VISTAAR = Agri AI."
@@ -183,14 +168,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Central Schemes (p. 106)",
       "page": "p. 106",
       "badge": "Core Fact",
-      "text": "What is the focus of the 'Biovigilance Programme of India (BvPI)'?",
-      "options": [
-        "Monitoring wildlife sanctuaries",
-        "Ensuring organ and tissue transplant safety",
-        "Tracking vaccine cold-chain storage",
-        "Regulating generic drug pricing"
-      ],
-      "answer": 1,
+      "text": "Which national programme was launched to ensure organ and tissue transplant safety in India?",
+      "options": ["Biovigilance Programme of India", "Hemovigilance Programme of India", "Pharmacovigilance Programme of India", "National Organ Registry Programme"],
+      "answer": 0,
       "explanation": "BvPI ensures safety and vigilance in organ and tissue transplantation. Also on p. 106: EPFO's Vishwas & Amnesty 2026 resolves PF penalty disputes; Grid-Scale Energy Storage VGF targets 92 GWh.",
       "hook": "BvPI = Organ & tissue transplant safety."
     },
@@ -251,13 +231,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Bihar State Schemes (p. 108)",
       "page": "p. 108",
       "badge": "Bihar Special",
-      "text": "What is the primary objective of Bihar's 'Mukhyamantri Samagra Chaur Vikas Yojana'?",
-      "options": [
-        "Building check-dams on the Kosi river",
-        "Converting waterlogged Chaur lowlands into aquaculture and agroforestry",
-        "Providing solar pumps to small farmers",
-        "Constructing rural cold-storage units"
-      ],
+      "text": "Which Bihar scheme focuses on converting waterlogged Chaur lowlands into aquaculture and agroforestry?",
+      "options": ["Mukhyamantri Matsya Sampada Yojana", "Mukhyamantri Samagra Chaur Vikas Yojana", "Mukhyamantri Jal-Jeevan-Hariyali Yojana", "Mukhyamantri Talab Samvardhan Yojana"],
       "answer": 1,
       "explanation": "Samagra Chaur Vikas Yojana converts waterlogged Chaur lowlands into productive aquaculture ponds and agroforestry.",
       "hook": "Samagra Chaur Vikas = Waterlogged Chaur lowlands → aquaculture & agroforestry."

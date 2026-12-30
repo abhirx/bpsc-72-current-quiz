@@ -60,13 +60,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Initiatives (p. 112)",
       "page": "p. 112",
       "badge": "Core Fact",
-      "text": "What is the objective of the Ministry of Panchayati Raj's 'Daanveer' initiative (via the Meri Panchayat app)?",
-      "options": [
-        "Crowdfunding village solar microgrids",
-        "Donating agricultural land for panchayats",
-        "Donating computers to Gram Panchayats",
-        "Funding rural sports complexes"
-      ],
+      "text": "Which initiative was launched by the Ministry of Panchayati Raj (via the Meri Panchayat app) for donating computers to Gram Panchayats?",
+      "options": ["Gram-Setu", "Digital Gram", "Daanveer", "Panchayat Mitra"],
       "answer": 2,
       "explanation": "Daanveer enables citizens and organisations to donate computers to Gram Panchayats through the 'Meri Panchayat' app.",
       "hook": "Daanveer (MoPR) = Donate computers to Gram Panchayats via Meri Panchayat."
@@ -145,14 +140,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Initiatives (p. 113)",
       "page": "p. 113",
       "badge": "Core Fact",
-      "text": "What is the objective of the Ministry of Finance's 'Aapki Poonji, Aapka Adhikar' initiative?",
-      "options": [
-        "Simplifying income tax refund claims",
-        "Promoting retail sovereign gold bonds",
-        "Providing collateral-free MSME credit",
-        "Helping citizens recover unclaimed financial assets"
-      ],
-      "answer": 3,
+      "text": "Which initiative was launched by the Ministry of Finance to help citizens recover unclaimed financial assets?",
+      "options": ["Jan Dhan Suraksha", "Aapki Poonji, Aapka Adhikar", "Nivesh Mitra Abhiyan", "Sampatti Wapsi Yojana"],
+      "answer": 1,
       "explanation": "Aapki Poonji, Aapka Adhikar helps citizens reclaim unclaimed bank deposits, shares, and insurance assets. (I&B launched Wave X for media startups; MHA/I4C launched e-Zero FIR).",
       "hook": "Aapki Poonji, Aapka Adhikar = Recover unclaimed financial assets."
     },
@@ -196,14 +186,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Campaigns (pp. 113–114)",
       "page": "p. 113",
       "badge": "Core Fact",
-      "text": "What is the focus of the Ministry of Health & Family Welfare's 'JOSH Campaign'?",
-      "options": [
-        "Polio eradication",
-        "Anaemia elimination",
-        "Accelerating tuberculosis elimination",
-        "Maternal nutrition awareness"
-      ],
-      "answer": 2,
+      "text": "Which campaign was launched by the Ministry of Health & Family Welfare to accelerate tuberculosis elimination?",
+      "options": ["PRANA Campaign", "KSHAY-MUKT Drive", "SWASTH-BHARAT Drive", "JOSH Campaign"],
+      "answer": 3,
       "explanation": "MoHFW's JOSH Campaign accelerates tuberculosis (TB) elimination. (Income Tax Dept launched Prarambh 2026; Gujarat launched Samaras Vidya Setu).",
       "hook": "JOSH Campaign (MoHFW) = Accelerate TB elimination."
     },

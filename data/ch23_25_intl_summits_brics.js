@@ -340,14 +340,9 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "18th BRICS Summit 2026 (p. 55)",
       "page": "p. 55",
       "badge": null,
-      "text": "At the 18th BRICS Summit 2026, what is the 'Jaipur Consensus' primarily aimed at?",
-      "options": [
-        "Invoice discounting to unlock MSME working capital",
-        "Cross-border UPI and CBDC settlement standards",
-        "Joint climate adaptation funding for arid regions",
-        "Mutual recognition of university degrees across BRICS"
-      ],
-      "answer": 0,
+      "text": "Which consensus adopted at the 18th BRICS Summit 2026 focuses on invoice discounting to unlock MSME working capital?",
+      "options": ["Varanasi Consensus", "Surat Consensus", "Indore Consensus", "Jaipur Consensus"],
+      "answer": 3,
       "explanation": "The Jaipur Consensus promotes invoice discounting for MSME working capital. (GIFT City was proposed as BRICS Financial Cooperation Hub & Risk Lab; BRICS AGRIN = agri/seed network; BRICS CONNECT = gig workers' social security).",
       "hook": "Jaipur Consensus (BRICS 2026) = Invoice discounting for MSME working capital."
     },

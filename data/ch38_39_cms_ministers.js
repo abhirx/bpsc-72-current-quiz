@@ -158,13 +158,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "18th LS Ministers (p. 104)",
       "page": "p. 104",
       "badge": "Bihar Special",
-      "text": "Which portfolio does Bihar's Union Cabinet Minister Rajiv Ranjan Singh (Lalan Singh) hold in the 18th Lok Sabha Council of Ministers?",
-      "options": [
-        "Panchayati Raj and Fisheries, Animal Husbandry & Dairying",
-        "Rural Development and Agriculture",
-        "Food Processing Industries",
-        "Micro, Small and Medium Enterprises"
-      ],
+      "text": "Who holds the Union Cabinet portfolio of Panchayati Raj and Fisheries, Animal Husbandry & Dairying in the 18th Lok Sabha?",
+      "options": ["Rajiv Ranjan Singh", "Giriraj Singh", "Chirag Paswan", "Jitan Ram Manjhi"],
       "answer": 0,
       "explanation": "Rajiv Ranjan Singh (Lalan Singh) holds Panchayati Raj and Fisheries, Animal Husbandry & Dairying. Bihar's 4th Cabinet Minister Giriraj Singh holds Textiles.",
       "hook": "Lalan Singh = Panchayati Raj + Fisheries, Animal Husbandry & Dairying."
@@ -175,13 +170,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "18th LS Ministers (p. 104)",
       "page": "p. 104",
       "badge": "Bihar Special",
-      "text": "Which portfolio does Bihar's Union Cabinet Minister Jitan Ram Manjhi hold?",
-      "options": [
-        "Textiles",
-        "Micro, Small and Medium Enterprises",
-        "Food Processing Industries",
-        "Social Justice and Empowerment"
-      ],
+      "text": "Who holds the Union Cabinet portfolio of Micro, Small and Medium Enterprises (MSME) in the 18th Lok Sabha?",
+      "options": ["Giriraj Singh", "Jitan Ram Manjhi", "Chirag Paswan", "Rajiv Ranjan Singh"],
       "answer": 1,
       "explanation": "Jitan Ram Manjhi is the Union Minister for Micro, Small and Medium Enterprises (MSME).",
       "hook": "Jitan Ram Manjhi = Union Minister of MSME."
@@ -192,13 +182,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "18th LS Ministers (p. 104)",
       "page": "p. 104",
       "badge": "Bihar Special",
-      "text": "Which portfolio does Bihar's Union Cabinet Minister Chirag Paswan hold?",
-      "options": [
-        "Textiles",
-        "Youth Affairs and Sports",
-        "Food Processing Industries",
-        "Civil Aviation"
-      ],
+      "text": "Who holds the Union Cabinet portfolio of Food Processing Industries in the 18th Lok Sabha?",
+      "options": ["Giriraj Singh", "Nityanand Rai", "Chirag Paswan", "Ram Nath Thakur"],
       "answer": 2,
       "explanation": "Chirag Paswan is the Union Minister for Food Processing Industries.",
       "hook": "Chirag Paswan = Food Processing Industries · Giriraj Singh = Textiles."

@@ -237,7 +237,7 @@ window.BPSC_CHAPTERS.push({
       "text": "Who chairs the Economic Advisory Council to the Prime Minister (EAC-PM) in 2026?",
       "options": [
         "Sanjeev Sanyal",
-        "Prof. S. Mahendra Dev",
+        "S. Mahendra Dev",
         "Bibek Debroy",
         "Shamika Ravi"
       ],
@@ -270,10 +270,10 @@ window.BPSC_CHAPTERS.push({
       "badge": null,
       "text": "Who was appointed the first Chief Executive Officer (CEO) of the Shri Ram Janmabhoomi Teerth Kshetra Trust?",
       "options": [
-        "Retd. Air Marshal Jitendra Mishra",
+        "Jitendra Mishra",
         "Nripendra Misra",
         "Champat Rai",
-        "Retd. Lt. Gen. Anil Chauhan"
+        "Anil Chauhan"
       ],
       "answer": 0,
       "explanation": "Retd. Air Marshal Jitendra Mishra became the first CEO of the Ram Mandir Trust (Nripendra Misra chairs the Construction Committee).",

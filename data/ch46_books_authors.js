@@ -42,7 +42,7 @@ window.BPSC_CHAPTERS.push({
       "text": "Who authored the memoir 'The Second Orbit: Belief of a man... Dream of 1.4 Billion Hearts'?",
       "options": [
         "Rakesh Sharma",
-        "Group Captain Shubhanshu Shukla",
+        "Shubhanshu Shukla",
         "S. Somanath",
         "K. Sivan"
       ],
@@ -194,9 +194,9 @@ window.BPSC_CHAPTERS.push({
       "badge": "High Yield",
       "text": "Who authored 'Operation Sindoor: The Untold Stories of India's Deep Strikes Inside Pakistan'?",
       "options": [
-        "Gen. Manoj Mukund Naravane",
+        "M.M. Naravane",
         "Arjun Subramaniam",
-        "Lt. Gen. Kanwal Jeet Singh Dhillon",
+        "K.J.S. Dhillon",
         "Swapnil Pandey"
       ],
       "answer": 2,

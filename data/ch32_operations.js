@@ -39,13 +39,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Operations (p. 82)",
       "page": "p. 82",
       "badge": "High Yield",
-      "text": "What was the objective of the Government of India's 'Operation Swadesh'?",
-      "options": [
-        "Evacuating Indians stranded in Sudan",
-        "Evacuating Indians stranded in Iran",
-        "Evacuating Indians stranded in Ukraine",
-        "Evacuating Indians stranded in Yemen"
-      ],
+      "text": "Which operation was launched by the Government of India in January 2026 to evacuate Indian nationals stranded in Iran?",
+      "options": ["Operation Ajay", "Operation Swadesh", "Operation Kaveri", "Operation Ganga"],
       "answer": 1,
       "explanation": "Under Operation Swadesh (January 2026), the Government of India safely evacuated Indian nationals stranded in Iran during violent protests.",
       "hook": "Operation Swadesh = Safe evacuation of Indians from Iran."
@@ -192,13 +187,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Operations (p. 81)",
       "page": "p. 81",
       "badge": "Core Fact",
-      "text": "What was the focus of the Armed Forces Medical Services' (AFMS) 'Operation Drishti'?",
-      "options": [
-        "Border satellite surveillance",
-        "Anti-drone radar deployment",
-        "Free mega eye-surgery camps",
-        "High-altitude rescue drills"
-      ],
+      "text": "Which operation was launched by the Armed Forces Medical Services (AFMS) to conduct free mega eye-surgery camps?",
+      "options": ["Operation Jyoti", "Operation Netra", "Operation Drishti", "Operation Aarogya"],
       "answer": 2,
       "explanation": "AFMS organised free mega eye-surgery camps under Operation Drishti. (Project Hawk Eye by J&K Police provided modern surveillance for the Amarnath Yatra).",
       "hook": "Operation Drishti (AFMS) = Free mega eye-surgery camps."

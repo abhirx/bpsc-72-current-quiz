@@ -43,13 +43,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "2027–2030 Targets",
       "page": "p. 44",
       "badge": "Core Fact",
-      "text": "Which two targets are both set for the year 2028?",
-      "options": [
-        "Samudrayaan & 100% indigenous solar cell manufacturing",
-        "Chandrayaan-4 & 500 GW Renewable Energy",
-        "Indian Space Station & 300 MT Steel capacity",
-        "Green Railways & HIV/AIDS elimination"
-      ],
+      "text": "By which target year does India plan to complete the Samudrayaan Mission and achieve 100% indigenous solar cell manufacturing?",
+      "options": ["2028", "2027", "2030", "2032"],
       "answer": 0,
       "explanation": "Both sending 3 aquanauts to 6,000 m depth under Samudrayaan and achieving 100% indigenous solar cell manufacturing & self-reliance are targeted for 2028.",
       "hook": "2028 Pair = Samudrayaan (6,000 m) + 100% Indigenous Solar Cells."
@@ -111,13 +106,8 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "2027–2030 Targets",
       "page": "p. 44",
       "badge": "Core Fact",
-      "text": "By 2030, India aims to eliminate which two diseases?",
-      "options": [
-        "Dengue and Sickle Cell Anaemia",
-        "Malaria and Tuberculosis",
-        "HIV/AIDS and Foot-and-Mouth Disease (FMD)",
-        "Kala-Azar and Polio"
-      ],
+      "text": "By which target year does India aim to eliminate HIV/AIDS and Foot-and-Mouth Disease (FMD)?",
+      "options": ["2027", "2028", "2030", "2035"],
       "answer": 2,
       "explanation": "Edu Teria p. 44 lists both eliminating HIV/AIDS and eradicating Foot-and-Mouth Disease (FMD / खुरपका-मुँहपका रोग) as 2030 targets.",
       "hook": "2030 Health = End HIV/AIDS + End FMD (Foot & Mouth Disease)."
