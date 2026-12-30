@@ -2,26 +2,14 @@ window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
 window.BPSC_CHAPTERS.push({
   "id": "ch09_12_leaders_obits_visits",
   "chapterNumber": 9,
-  "title": "Indian-Origin Leaders, World Heads, Obituaries & Visits",
-  "subtitle": "Ch. 9–12: Champaran's Neelkanth Mishra, 21 World Leaders, Major Obituaries & PM/President Visits",
+  "title": "Indian-Origin Leaders, World Heads, Obituaries & Visits (BPSC Standard)",
+  "subtitle": "20 single-fact 72nd BPSC MCQs with strong distractors: Champaran's Neelkanth Mishra, 2026 World Leaders, Key Obituaries & PM/President Visits",
   "source": "Edu Teria डेढ़ वार्षिकी 2026 · pp. 33–35",
   "categories": [
-    {
-      "id": "indian_origin",
-      "label": "Indian-Origin Global (p. 33)"
-    },
-    {
-      "id": "world_heads",
-      "label": "Presidents & PMs (p. 33)"
-    },
-    {
-      "id": "obituaries",
-      "label": "Obituaries (p. 34)"
-    },
-    {
-      "id": "foreign_visits",
-      "label": "Foreign Visits (p. 35)"
-    }
+    { "id": "indian_origin", "label": "Indian-Origin Global (p. 33)" },
+    { "id": "world_heads", "label": "Presidents & PMs (p. 33)" },
+    { "id": "obituaries", "label": "Obituaries (p. 34)" },
+    { "id": "foreign_visits", "label": "Foreign Visits (p. 35)" }
   ],
   "questions": [
     {
@@ -29,153 +17,340 @@ window.BPSC_CHAPTERS.push({
       "cat": "indian_origin",
       "catLabel": "Indian-Origin Global (p. 33)",
       "page": "p. 33",
-      "badge": "BPSC Trap",
-      "text": "BIHAR GEM! Which economist from CHAMPARAN (Bihar) was appointed Executive Director for India at the World Bank (Ch. 9, p. 33)?",
+      "badge": "Bihar Special",
+      "text": "Which economist from Champaran (Bihar) was appointed Executive Director for India at the World Bank?",
       "options": [
         "Ajay Bhushan Pandey",
         "Neelkanth Mishra",
         "Kartik Muralidharan",
-        "Raghuram Rajan"
+        "Krishnamurthy Subramanian"
       ],
       "answer": 1,
-      "explanation": "Neelkanth Mishra (from Champaran, Bihar!) was appointed Executive Director for India at the World Bank! Also on p. 33: ADB Chief Economist = Kartik Muralidharan; AIIB Vice President = Ajay Bhushan Pandey; IMF Senior Advisor = Rahul Jain; US Fed Review Task Force = Dr. Raghuram Rajan.",
-      "hook": "World Bank ED (India) = Neelkanth Mishra (Champaran, Bihar!) · ADB Chief Econ = Kartik Muralidharan · AIIB VP = Ajay Bhushan Pandey."
+      "explanation": "Neelkanth Mishra (Champaran, Bihar) became India's Executive Director at the World Bank. (Kartik Muralidharan = ADB Chief Economist; Ajay Bhushan Pandey = AIIB VP).",
+      "hook": "World Bank ED (India) = Neelkanth Mishra (Champaran, Bihar!)."
     },
     {
       "id": "ch09_q2",
       "cat": "indian_origin",
       "catLabel": "Indian-Origin Global (p. 33)",
       "page": "p. 33",
-      "badge": "Core Fact",
-      "text": "Match these top Indian-Origin Global Appointments on p. 33:\n• New Global Head of WhatsApp & OpenAI Asia-Pacific/Japan MD\n• FBI Director & Canada's 1st Hindu woman Foreign Minister\n• 1st Indian-origin woman Lieutenant Governor of Virginia (USA)\n• International Solar Alliance (ISA) DG & India's Permanent Rep to UN (NY)",
+      "badge": "High Yield",
+      "text": "Who serves as the Director-General of the International Solar Alliance (ISA)?",
       "options": [
-        "WhatsApp: Arvind KC | FBI: Sriram Krishnan | Virginia: Krishangi Meshram | ISA: Ajay Mathur",
-        "WhatsApp: Kunal Shah | FBI: Kash Patel; Canada: Nithya Raman | ISA: Ashish Khanna",
-        "WhatsApp: Kunal Shah; OpenAI APAC: Kiran Mani | FBI: Kash Patel; Canada FM: Anita Anand | Virginia Lt. Gov: Ghazala Hashmi | ISA DG: Ashish Khanna; UN Rep: Parvathaneni Harish",
-        "WhatsApp: Sanjog Gupta | FBI: Bhanu Atri | Virginia: Ghazala Hashmi | UN Rep: Ruchira Kamboj"
+        "Ajay Mathur",
+        "Ashish Khanna",
+        "Parvathaneni Harish",
+        "Upendra Tripathy"
       ],
-      "answer": 2,
-      "explanation": "All verified on p. 33! Also on p. 33: ICC CEO = Sanjog Gupta; OICA 1st Indian/Asian Pres = Shailesh Chandra (Tata Motors); AMA 1st Indian-origin Pres = Dr. Srinivas Mukkamala; ITLOS Judge = Dr. Vimal N. Patel; UN Internal Justice Council = Justice Madan B. Lokur; White House AI Policy Advisor = Sriram Krishnan; UK Royal Navy 1st Hindu chaplain = Bhanu Atri; FIDE Interim Pres = Viswanathan Anand; NASA PUFFINS PI = Dr. Ramya Anche; UNESCO IOCINDIO Chair = Dr. T.M. Balakrishnan Nair.",
-      "hook": "p. 33 Global Indians: WhatsApp Kunal Shah · FBI Kash Patel · Canada FM Anita Anand · ISA Ashish Khanna · ICC CEO Sanjog Gupta · OICA Shailesh Chandra."
+      "answer": 1,
+      "explanation": "Ashish Khanna is Director-General of the International Solar Alliance (ISA), and Parvathaneni Harish is India's Permanent Representative to the UN (New York).",
+      "hook": "ISA Director-General = Ashish Khanna · UN Permanent Rep = Parvathaneni Harish."
     },
     {
       "id": "ch09_q3",
-      "cat": "world_heads",
-      "catLabel": "Presidents & PMs (p. 33)",
+      "cat": "indian_origin",
+      "catLabel": "Indian-Origin Global (p. 33)",
       "page": "p. 33",
-      "badge": "BPSC Trap",
-      "text": "Match the newly appointed leaders of India's key neighbours & partners in Ch. 10 (p. 33):\n• Bangladesh (President & PM)\n• Nepal (President & PM)\n• United Kingdom (PM)\n• Germany (Chancellor) & South Korea (President)",
+      "badge": null,
+      "text": "Who became Canada's first Hindu woman Foreign Minister?",
       "options": [
-        "Bangladesh: Tarique Rahman | Nepal: Pushpa Kamal Dahal | UK: Rishi Sunak | South Korea: Yoon Suk Yeol",
-        "Bangladesh: Mirza Fakhrul | Nepal: Balendra Shah | UK: Keir Starmer | Germany: Frank-Walter Steinmeier",
-        "Bangladesh: Pres Mirza Fakhrul Islam Alamgir, PM Tarique Rahman | Nepal: Pres Ram Chandra Poudel, PM Balendra Shah | UK PM: Andy Burnham | Germany: Friedrich Merz; South Korea: Lee Jae-myung",
-        "Bangladesh: Muhammad Yunus | Nepal: K.P. Sharma Oli | UK: Keir Starmer | Germany: Olaf Scholz"
+        "Anita Anand",
+        "Ghazala Hashmi",
+        "Nithya Raman",
+        "Shabana Mahmood"
       ],
-      "answer": 2,
-      "explanation": "CRITICAL 2026 UPDATES (p. 33)! Bangladesh: Pres Mirza Fakhrul Islam Alamgir, PM Tarique Rahman; Nepal: Pres Ram Chandra Poudel, PM Balendra Shah; UK PM: Andy Burnham; Germany Chancellor: Friedrich Merz; South Korea Pres: Lee Jae-myung (PM Han Seong-sook).",
-      "hook": "2026 Neighbours/Majors: Bangladesh (Tarique Rahman) · Nepal (PM Balendra Shah!) · UK (Andy Burnham) · Germany (Friedrich Merz) · S. Korea (Lee Jae-myung)."
+      "answer": 0,
+      "explanation": "Anita Anand became Canada's first Hindu woman Foreign Minister. (Ghazala Hashmi = 1st Indian-origin woman Lt. Gov of Virginia; Nithya Raman = LA Mayor; Shabana Mahmood = UK Home Sec).",
+      "hook": "Canada's 1st Hindu Woman Foreign Minister = Anita Anand."
     },
     {
       "id": "ch09_q4",
-      "cat": "world_heads",
-      "catLabel": "Presidents & PMs (p. 33)",
+      "cat": "indian_origin",
+      "catLabel": "Indian-Origin Global (p. 33)",
       "page": "p. 33",
-      "badge": "Core Fact",
-      "text": "Match these other World Leaders & Capitals from p. 33:\n• Mauritius (Port Louis) — President & PM\n• Ireland (Dublin) — President & PM\n• Australia (Canberra) — PM\n• Vietnam (Hanoi) — President & PM",
+      "badge": null,
+      "text": "Who was appointed Chief Executive Officer (CEO) of the International Cricket Council (ICC)?",
       "options": [
-        "Mauritius: Pres Dharambeer Gokhool, PM Dr. Navinchandra Ramgoolam | Ireland: Pres Catherine Connolly, PM Micheál Martin | Australia: Anthony Albanese | Vietnam: Pres To Lam, PM Le Minh Hung",
-        "Mauritius: Navin Ramgoolam | Ireland: Simon Harris | Australia: Scott Morrison | Vietnam: Luong Cuong",
-        "Mauritius: Dharambeer Gokhool | Ireland: Leo Varadkar | Australia: Anthony Albanese | Vietnam: To Lam",
-        "Mauritius: Pravind Jugnauth | Ireland: Michael Higgins | Australia: Peter Dutton | Vietnam: Pham Minh Chinh"
+        "Jay Shah",
+        "Geoff Allardice",
+        "Sanjog Gupta",
+        "Sourav Ganguly"
       ],
-      "answer": 0,
-      "explanation": "All verified on p. 33! Also on p. 33: Colombia (Bogotá) Pres Abelardo de la Espriella; Lithuania PM Mindaugas Sinkevičius; Iran Pres Masoud Pezeshkian; Venezuela Acting Pres Delcy Rodríguez; Ukraine PM Serhiy Koretskyi; Bolivia (Sucre/La Paz) Pres Rodrigo Paz; Cameroon Pres Paul Biya; Tanzania (Dodoma) Pres Samia Suluhu Hassan; Moldova Pres Maia Sandu; Portugal Pres António José Seguro & PM Luís Montenegro; Suriname Pres Jennifer Geerlings-Simons; Jamaica PM Andrew Holness.",
-      "hook": "Mauritius (Gokhool / Ramgoolam) · Ireland (Catherine Connolly / Micheál Martin) · Bolivia (Rodrigo Paz) · Portugal (António José Seguro)."
+      "answer": 2,
+      "explanation": "Sanjog Gupta became ICC CEO (while Jay Shah is ICC Chairman). Also on p. 33: Kash Patel = FBI Director; Kunal Shah = Global Head of WhatsApp; Shailesh Chandra = 1st Indian/Asian OICA President.",
+      "hook": "ICC CEO = Sanjog Gupta (ICC Chair = Jay Shah) · FBI = Kash Patel."
     },
     {
       "id": "ch09_q5",
-      "cat": "obituaries",
-      "catLabel": "Obituaries (p. 34)",
-      "page": "p. 34",
-      "badge": "BPSC Trap",
-      "text": "Match these BIHAR & JHARKHAND-linked personalities who passed away in 2025–26 (Ch. 11, p. 34):\n• Ravindra Kishore Sinha\n• Satyapal Malik\n• Shibu Soren",
+      "cat": "indian_origin",
+      "catLabel": "Indian-Origin Global (p. 33)",
+      "page": "p. 33",
+      "badge": null,
+      "text": "Who was appointed to the United Nations Internal Justice Council from India?",
       "options": [
-        "R.K. Sinha: Supreme Court Judge | Satyapal Malik: Former Bihar CM | Shibu Soren: Padma Vibhushan 2026",
-        "R.K. Sinha: SIS Founder | Satyapal Malik: Former RBI Gov | Shibu Soren: 2nd CM of Jharkhand",
-        "R.K. Sinha: Former Bihar CM | Satyapal Malik: Former UP Governor | Shibu Soren: 1st CM of Jharkhand",
-        "R.K. Sinha: Former BJP Rajya Sabha MP & founder of SIS Ltd (Bihar)| Satyapal Malik: Former Governor of Bihar, Goa, Meghalaya & J&K| Shibu Soren: 3rd CM of Jharkhand"
+        "Justice Dalveer Bhandari",
+        "Justice Dipak Misra",
+        "Justice Ranjan Gogoi",
+        "Justice Madan B. Lokur"
       ],
       "answer": 3,
-      "explanation": "All three exact p. 34 obituaries with strong Bihar/Jharkhand BPSC relevance!",
-      "hook": "Bihar/JH Obits: R.K. Sinha (SIS founder) · Satyapal Malik (ex-Bihar Gov) · Shibu Soren (3rd JH CM, Padma Bhushan 2026)."
+      "explanation": "Former Supreme Court judge Justice Madan B. Lokur was appointed to the UN Internal Justice Council. (Dr. Vimal N. Patel = ITLOS Judge).",
+      "hook": "UN Internal Justice Council = Justice Madan B. Lokur · ITLOS Judge = Dr. Vimal N. Patel."
     },
     {
       "id": "ch09_q6",
-      "cat": "obituaries",
-      "catLabel": "Obituaries (p. 34)",
-      "page": "p. 34",
-      "badge": "Core Fact",
-      "text": "Match these legendary Indian Arts, Science & Literature figures who passed away in 2025–26 (p. 34):\n• Teejan Bai (Padma Vibhushan) & Zubeen Garg\n• Cheruvayal Raman (\"Living Rice Gene Bank\" / Nellachan, Kerala) & Madhav Gadgil\n• Vinod Kumar Shukla (59th Jnanpith, \"Deewar Mein Ek Khidki Rehti Thi\") & Ramdarash Mishra (Padma Shri 2025)\n• Vummidi Ethiraj & Subhash Kashyap",
+      "cat": "world_heads",
+      "catLabel": "Presidents & PMs (p. 33)",
+      "page": "p. 33",
+      "badge": "BPSC Trap",
+      "text": "Who became the Prime Minister of Bangladesh in 2026?",
       "options": [
-        "Teejan Bai: Pandavani | Zubeen Garg: Bengali actor | Vummidi Ethiraj: Painter",
-        "Teejan Bai: Kathak dancer | Cheruvayal Raman: Filmmaker | Subhash Kashyap: Former CJI",
-        "Teejan Bai: Lavani singer | Madhav Gadgil: Economist | Vummidi Ethiraj: Architect",
-        "Teejan Bai: Pandavani folk singer (CG); Zubeen Garg: Assamese singer| Cheruvayal Raman: Tribal rice conservationist; Madhav Gadgil: Eminent ecologist| Vinod Kr Shukla & Ramdarash Mishra: Hindi litterateurs| Vummidi Ethiraj: Master jeweller who crafted Parliament's Sengol; Subhash Kashyap: Constitutional expert & ex-LS Sec-Gen"
+        "Muhammad Yunus",
+        "Mirza Fakhrul Islam Alamgir",
+        "Tarique Rahman",
+        "Sheikh Hasina"
       ],
-      "answer": 3,
-      "explanation": "All verified on p. 34! Also Indian obits on p. 34: Asha Bhosle (Dadasaheb Phalke 2000), Dharmendra, Nana Patekar, Manoj Kumar (\"Bharat Kumar\"), Asrani, Satish Shah, B.P. Singh (CID creator), Suman Kalyanpur, Singeetam Srinivasa Rao (Pushpak), Col. Sonam Wangchuk (MVC, Kargil), Jaspal Rana (shooting coach), Fauja Singh (114-yr marathoner), C.D. Gopinath (last surviving member of India's 1st Test win 1951–52), Ajit Pawar (MH Dy CM), Vijay Rupani (ex-Gujarat CM), Shivraj Patil, B.C. Khanduri, Bashir Badr (Urdu poet), Prof. Sumit Sarkar (historian), Meghnad Desai (economist), Girija Vyas.",
-      "hook": "Key Obits (p. 34): Teejan Bai (Pandavani) · Cheruvayal Raman (Nellachan) · Madhav Gadgil · Vummidi Ethiraj (Sengol) · Subhash Kashyap · Fauja Singh (114)."
+      "answer": 2,
+      "explanation": "In Bangladesh, Tarique Rahman became Prime Minister and Mirza Fakhrul Islam Alamgir became President.",
+      "hook": "Bangladesh (2026): PM = Tarique Rahman · President = Mirza Fakhrul Islam Alamgir."
     },
     {
       "id": "ch09_q7",
-      "cat": "obituaries",
-      "catLabel": "Obituaries (p. 34)",
-      "page": "p. 34",
-      "badge": "Core Fact",
-      "text": "Match these Global icons who passed away in 2025–26 (p. 34):\n• Warren Buffett & Ted Turner\n• François Englert (2013 Physics Nobel — Higgs Boson) & James Watson (DNA double helix)\n• Margaret Hamilton & John Craig Venter\n• Pope Francis (Jorge Mario Bergoglio), Khaleda Zia & Ayatollah Ali Khamenei",
+      "cat": "world_heads",
+      "catLabel": "Presidents & PMs (p. 33)",
+      "page": "p. 33",
+      "badge": "BPSC Trap",
+      "text": "Who took office as the Prime Minister of Nepal in 2026?",
       "options": [
-        "Ted Turner: CNN | Englert: Chemistry Nobel | Margaret Hamilton: Astronaut",
-        "Buffett: Berkshire Hathaway; Ted Turner: CNN Founder| Englert & Watson: Nobel physicists/biologists| Margaret Hamilton: NASA Apollo flight software; Craig Venter: 1st human genome decoder| Pope Francis, Bangladesh's 1st woman PM Khaleda Zia & Iran's Supreme Leader Khamenei",
-        "Ted Turner: BBC Founder | Margaret Hamilton: SpaceX | Khaleda Zia: Pakistan PM",
-        "Warren Buffett: Amazon | Craig Venter: Penicillin | Pope Francis: Benedict XVI"
+        "Balendra Shah",
+        "K.P. Sharma Oli",
+        "Pushpa Kamal Dahal",
+        "Sher Bahadur Deuba"
       ],
-      "answer": 1,
-      "explanation": "All verified on p. 34! Also global obits: Sir Garfield Sobers (1st to hit 6 sixes in an over in 1968), King Harald V of Norway (succeeded by King Haakon VIII), Dr. Gunther von Hagens (Plastination inventor), Jeffrey Archer, Chandrika Prasad Santokhi (ex-Suriname Pres), Kirtida Mekani (\"Tree Lady of Singapore\").",
-      "hook": "Global Obits: Buffett · Ted Turner (CNN) · Englert (Higgs) · James Watson (DNA) · Margaret Hamilton (Apollo) · Craig Venter (Genome) · Sobers · Pope Francis · Khaleda Zia."
+      "answer": 0,
+      "explanation": "Former Kathmandu Mayor Balendra Shah became Prime Minister of Nepal (with Ram Chandra Poudel as President).",
+      "hook": "Nepal (2026): PM = Balendra Shah · President = Ram Chandra Poudel."
     },
     {
       "id": "ch09_q8",
-      "cat": "foreign_visits",
-      "catLabel": "Foreign Visits (p. 35)",
-      "page": "p. 35",
-      "badge": "BPSC Trap",
-      "text": "During PM Narendra Modi's 2026 foreign visits (Ch. 12, p. 35), match these landmark milestones:\n• New Zealand (10–11 Jul 2026)\n• Australia (8–10 Jul 2026, Melbourne)\n• Indonesia (6–8 Jul 2026)\n• Uzbekistan (29–30 Aug 2026)",
+      "cat": "world_heads",
+      "catLabel": "Presidents & PMs (p. 33)",
+      "page": "p. 33",
+      "badge": "High Yield",
+      "text": "Who took office as the Chancellor of Germany in 2025–26?",
       "options": [
-        "NZ: 1st Indian PM visit in 40 years| Australia: Big Bash League (BBL) official match announced for Chennai (Chepauk) for 1st time!| Indonesia: Prambanan Temple restoration + Bintang Adipurna| Uzbekistan: LoI to conserve ancient Buddhist sites Fayaz Tepe & Kara Tepe",
-        "NZ: 40 years | Australia: BBL in Mumbai | Indonesia: Prambanan | Uzbekistan: Tashkent Metro",
-        "NZ: 1st visit ever | Australia: Ashes in India | Indonesia: Bali Temple | Uzbekistan: Bukhara Fort",
-        "NZ: 1st visit in 10 years | Australia: IPL in Melbourne | Indonesia: Borobudur only | Uzbekistan: Samarkand Mosque"
+        "Olaf Scholz",
+        "Friedrich Merz",
+        "Frank-Walter Steinmeier",
+        "Boris Pistorius"
       ],
-      "answer": 0,
-      "explanation": "All four exact p. 35 PM Modi visit highlights! Also: Norway (18–19 May 2026 — 3rd India–Nordic Summit, Oslo); Sweden (LeadIT 3.0 for COP-31); Oman (Dec 2025 — Duqm Port naval logistics); Bhutan (Nov 2025 — Sacred Piprahwa Buddha relics exhibition in Thimphu).",
-      "hook": "PM Visits 2026: NZ (1st in 40 yrs) · Aus (BBL at Chennai Chepauk!) · Indonesia (Prambanan) · Uzbekistan (Fayaz & Kara Tepe Buddhist sites) · Norway (3rd India–Nordic, Oslo)."
+      "answer": 1,
+      "explanation": "Friedrich Merz became Chancellor of Germany. Also on p. 33: South Korea President = Lee Jae-myung; UK PM = Andy Burnham.",
+      "hook": "Germany Chancellor = Friedrich Merz · South Korea Pres = Lee Jae-myung · UK PM = Andy Burnham."
     },
     {
       "id": "ch09_q9",
+      "cat": "world_heads",
+      "catLabel": "Presidents & PMs (p. 33)",
+      "page": "p. 33",
+      "badge": null,
+      "text": "Who serves as the Prime Minister of Mauritius (2025–26)?",
+      "options": [
+        "Pravind Jugnauth",
+        "Dharambeer Gokhool",
+        "Paul Bérenger",
+        "Dr. Navinchandra Ramgoolam"
+      ],
+      "answer": 3,
+      "explanation": "Dr. Navinchandra Ramgoolam is Prime Minister of Mauritius, and Dharambeer Gokhool is President of Mauritius.",
+      "hook": "Mauritius: PM = Dr. Navinchandra Ramgoolam · President = Dharambeer Gokhool."
+    },
+    {
+      "id": "ch09_q10",
+      "cat": "world_heads",
+      "catLabel": "Presidents & PMs (p. 33)",
+      "page": "p. 33",
+      "badge": null,
+      "text": "Who was elected President of Ireland (Dublin) in 2025–26?",
+      "options": [
+        "Catherine Connolly",
+        "Micheál Martin",
+        "Michael D. Higgins",
+        "Simon Harris"
+      ],
+      "answer": 0,
+      "explanation": "Catherine Connolly became President of Ireland (with Micheál Martin as Prime Minister).",
+      "hook": "Ireland: President = Catherine Connolly · PM = Micheál Martin."
+    },
+    {
+      "id": "ch09_q11",
+      "cat": "obituaries",
+      "catLabel": "Obituaries (p. 34)",
+      "page": "p. 34",
+      "badge": "Bihar Special",
+      "text": "Ravindra Kishore Sinha, who passed away recently, was a former BJP Rajya Sabha MP from Bihar and the founder of:",
+      "options": [
+        "Baidyanath Group",
+        "SIS Limited (Security & Intelligence Services)",
+        "Bihar State Cooperative Bank",
+        "Patna Dairy Project"
+      ],
+      "answer": 1,
+      "explanation": "R.K. Sinha was a former BJP Rajya Sabha MP from Bihar and founder of SIS Ltd. Also on p. 34: Satyapal Malik (former Governor of Bihar, J&K, Goa & Meghalaya) and Shibu Soren (3rd CM of Jharkhand) passed away.",
+      "hook": "R.K. Sinha = Former Bihar RS MP & SIS Ltd founder · Satyapal Malik = ex-Bihar/J&K Governor."
+    },
+    {
+      "id": "ch09_q12",
+      "cat": "obituaries",
+      "catLabel": "Obituaries (p. 34)",
+      "page": "p. 34",
+      "badge": "High Yield",
+      "text": "Padma Vibhushan awardee Teejan Bai, who passed away recently, was globally renowned for which traditional folk art form?",
+      "options": [
+        "Lavani",
+        "Chhau",
+        "Pandavani",
+        "Bidesia"
+      ],
+      "answer": 2,
+      "explanation": "Teejan Bai (Chhattisgarh) was the legendary exponent of Pandavani folk singing.",
+      "hook": "Teejan Bai (Padma Vibhushan) = Pandavani folk art (Chhattisgarh)."
+    },
+    {
+      "id": "ch09_q13",
+      "cat": "obituaries",
+      "catLabel": "Obituaries (p. 34)",
+      "page": "p. 34",
+      "badge": "BPSC Trap",
+      "text": "Cheruvayal Raman ('Nellachan'), who passed away recently in Kerala, was famously known as India's:",
+      "options": [
+        "Waterman of South India",
+        "Forest Man of Kerala",
+        "Birdman of Malabar",
+        "Living Rice Gene Bank"
+      ],
+      "answer": 3,
+      "explanation": "Tribal farmer Cheruvayal Raman (Wayanad, Kerala) conserved over 50 traditional rice varieties and was celebrated as the 'Living Rice Gene Bank' ('Nellachan').",
+      "hook": "Cheruvayal Raman ('Nellachan', Kerala) = Living Rice Gene Bank."
+    },
+    {
+      "id": "ch09_q14",
+      "cat": "obituaries",
+      "catLabel": "Obituaries (p. 34)",
+      "page": "p. 34",
+      "badge": "High Yield",
+      "text": "59th Jnanpith Award winner Vinod Kumar Shukla, who passed away recently, was the acclaimed Hindi author of which novel?",
+      "options": [
+        "Deewar Mein Ek Khidki Rehti Thi",
+        "Raag Darbari",
+        "Maila Aanchal",
+        "Tamas"
+      ],
+      "answer": 0,
+      "explanation": "59th Jnanpith awardee Vinod Kumar Shukla wrote 'Deewar Mein Ek Khidki Rehti Thi' and 'Naukar Ki Kameez'.",
+      "hook": "Vinod Kumar Shukla (59th Jnanpith) = 'Deewar Mein Ek Khidki Rehti Thi'."
+    },
+    {
+      "id": "ch09_q15",
+      "cat": "obituaries",
+      "catLabel": "Obituaries (p. 34)",
+      "page": "p. 34",
+      "badge": null,
+      "text": "Vummidi Ethiraj, who passed away recently, was the master craftsman associated with making which iconic symbol installed in India's New Parliament?",
+      "options": [
+        "The Ashoka Pillar bronze emblem",
+        "The historical golden Sengol",
+        "The Foucault Pendulum",
+        "The Constitution Hall mural"
+      ],
+      "answer": 1,
+      "explanation": "Vummidi Ethiraj (of Vummidi Bangaru Chetty jewellers, Chennai) was one of the craftsmen who made the historic golden Sengol in 1947.",
+      "hook": "Vummidi Ethiraj = Master jeweller who crafted Parliament's golden Sengol."
+    },
+    {
+      "id": "ch09_q16",
+      "cat": "obituaries",
+      "catLabel": "Obituaries (p. 34)",
+      "page": "p. 34",
+      "badge": null,
+      "text": "Margaret Hamilton, who passed away recently, was the pioneering computer scientist who led the flight software team for:",
+      "options": [
+        "SpaceX Falcon 9 landings",
+        "Voyager Interstellar Mission",
+        "NASA's Apollo Moon Mission",
+        "Hubble Space Telescope"
+      ],
+      "answer": 2,
+      "explanation": "Margaret Hamilton led NASA's Apollo flight software engineering team and coined the term 'software engineering'.",
+      "hook": "Margaret Hamilton = NASA Apollo flight software pioneer."
+    },
+    {
+      "id": "ch09_q17",
+      "cat": "foreign_visits",
+      "catLabel": "Foreign Visits (p. 35)",
+      "page": "p. 35",
+      "badge": "High Yield",
+      "text": "During PM Narendra Modi's July 2026 visit to Australia, an official Big Bash League (BBL) match was announced to be hosted for the first time in which Indian city?",
+      "options": [
+        "Mumbai",
+        "Bengaluru",
+        "Ahmedabad",
+        "Chennai"
+      ],
+      "answer": 3,
+      "explanation": "During PM Modi's Melbourne visit (8–10 Jul 2026), Cricket Australia announced hosting an official BBL match at Chepauk, Chennai for the first time.",
+      "hook": "1st official Big Bash League (BBL) match in India = Chennai (Chepauk)."
+    },
+    {
+      "id": "ch09_q18",
+      "cat": "foreign_visits",
+      "catLabel": "Foreign Visits (p. 35)",
+      "page": "p. 35",
+      "badge": "High Yield",
+      "text": "During PM Modi's August 2026 visit to Uzbekistan, India signed a Letter of Intent to conserve which ancient Buddhist archaeological sites?",
+      "options": [
+        "Fayaz Tepe and Kara Tepe",
+        "Bamiyan and Mes Aynak",
+        "Taxila and Takht-i-Bahi",
+        "Anuradhapura and Polonnaruwa"
+      ],
+      "answer": 0,
+      "explanation": "India and Uzbekistan signed a Letter of Intent to conserve the ancient Kushan-era Buddhist monastic sites of Fayaz Tepe and Kara Tepe (Termez).",
+      "hook": "PM Modi Uzbekistan visit (Aug 2026) = Conservation of Fayaz Tepe & Kara Tepe Buddhist sites."
+    },
+    {
+      "id": "ch09_q19",
+      "cat": "foreign_visits",
+      "catLabel": "Foreign Visits (p. 35)",
+      "page": "p. 35",
+      "badge": null,
+      "text": "Which Nordic country hosted the 3rd India–Nordic Summit attended by PM Narendra Modi in May 2026?",
+      "options": [
+        "Denmark",
+        "Norway",
+        "Sweden",
+        "Finland"
+      ],
+      "answer": 1,
+      "explanation": "The 3rd India–Nordic Summit was held in Oslo, Norway (18–19 May 2026). (1st = Stockholm 2018; 2nd = Copenhagen 2022).",
+      "hook": "3rd India–Nordic Summit (May 2026) = Oslo, Norway."
+    },
+    {
+      "id": "ch09_q20",
       "cat": "foreign_visits",
       "catLabel": "Foreign Visits (p. 35)",
       "page": "p. 35",
       "badge": "BPSC Trap",
-      "text": "Which THREE European countries did President Droupadi Murmu visit in July 2026 (marking the FIRST-ever visit by an Indian President to two of them)?",
+      "text": "Which three European countries did President Droupadi Murmu visit during her historic July 2026 state tour?",
       "options": [
         "Croatia, Serbia, and Bulgaria",
-        "Moldova, North Macedonia, and Romania",
         "Moldova, Ukraine, and Romania",
-        "Poland, Hungary, and Slovakia"
+        "Poland, Hungary, and Slovakia",
+        "Moldova, North Macedonia, and Romania"
       ],
-      "answer": 1,
-      "explanation": "President Droupadi Murmu's July 2026 historic European tour: Moldova (1st-ever Indian Head of State), North Macedonia (1st-ever Indian President), and Romania (1st in 30+ years, focusing on trade via Constanța Port).",
-      "hook": "President Murmu (Jul 2026) = Moldova (1st ever) · North Macedonia (1st ever) · Romania (Constanța Port)."
+      "answer": 3,
+      "explanation": "President Murmu visited Moldova (1st-ever Indian Head of State), North Macedonia (1st-ever Indian President), and Romania (1st in 30+ years).",
+      "hook": "President Murmu (Jul 2026) = Moldova, North Macedonia & Romania."
     }
   ]
 });
