@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bpsc72-quiz-hub-v32';
+const CACHE_NAME = 'bpsc72-quiz-hub-v33';
 const ASSETS = [
   './',
   './index.html',
@@ -51,6 +51,7 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
+  if (new URL(e.request.url).pathname.startsWith('/api/')) return;
   e.respondWith(
     fetch(e.request, { cache: 'no-cache' })
       .then((res) => {
