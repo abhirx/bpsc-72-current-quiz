@@ -304,7 +304,7 @@
         <div class="brand-icon">72</div>
         <div>
           <div class="brand-title">BPSC 72nd Current Affairs</div>
-          <div class="brand-sub">Edu Teria डेढ़ वार्षिकी 2026 · SRS &amp; Exam Hub · v33</div>
+          <div class="brand-sub">Edu Teria डेढ़ वार्षिकी 2026 · SRS &amp; Exam Hub · v34</div>
         </div>
       </div>
       <div class="row">
@@ -680,36 +680,36 @@
   </div>
 
   <!-- Load Chapter Data Files (Add new chapters right below this line!) -->
-  <script src="data/ch01a_pib_part1.js?v=33"></script>
-  <script src="data/ch01b_pib_part2.js?v=33"></script>
-  <script src="data/ch02_04_places_names_festivals.js?v=33"></script>
-  <script src="data/ch05_08_appointments_women.js?v=33"></script>
-  <script src="data/ch09_12_leaders_obits_visits.js?v=33"></script>
-  <script src="data/ch13_15_mous_gi_cyclones.js?v=33"></script>
-  <script src="data/ch16_volcanoes.js?v=33"></script>
-  <script src="data/ch17_nfhs6.js?v=33"></script>
-  <script src="data/ch18_union_budget.js?v=33"></script>
-  <script src="data/ch19_govt_targets.js?v=33"></script>
-  <script src="data/ch20_economic_survey.js?v=33"></script>
-  <script src="data/ch21_22_nat_summits_ftas.js?v=33"></script>
-  <script src="data/ch23_25_intl_summits_brics.js?v=33"></script>
-  <script src="data/ch26_awards.js?v=33"></script>
-  <script src="data/ch27_29_env_ramsar.js?v=33"></script>
-  <script src="data/ch30_31_sports.js?v=33"></script>
-  <script src="data/ch32_operations.js?v=33"></script>
-  <script src="data/ch33_34_defence_ambassadors.js?v=33"></script>
-  <script src="data/ch35_36_indices_reports.js?v=33"></script>
-  <script src="data/ch37_days_themes.js?v=33"></script>
-  <script src="data/ch38_39_cms_ministers.js?v=33"></script>
-  <script src="data/ch40_41_schemes.js?v=33"></script>
-  <script src="data/ch42_43_portals_apps.js?v=33"></script>
-  <script src="data/ch44_45_initiatives_campaigns.js?v=33"></script>
-  <script src="data/ch46_books_authors.js?v=33"></script>
-  <script src="data/ch47_48_scitech_space.js?v=33"></script>
-  <script src="data/ch49a_national_part1.js?v=33"></script>
-  <script src="data/ch49b_national_part2.js?v=33"></script>
-  <script src="data/ch50_international_events.js?v=33"></script>
-  <script src="data/ch51_economic_events.js?v=33"></script>
+  <script src="data/ch01a_pib_part1.js?v=34"></script>
+  <script src="data/ch01b_pib_part2.js?v=34"></script>
+  <script src="data/ch02_04_places_names_festivals.js?v=34"></script>
+  <script src="data/ch05_08_appointments_women.js?v=34"></script>
+  <script src="data/ch09_12_leaders_obits_visits.js?v=34"></script>
+  <script src="data/ch13_15_mous_gi_cyclones.js?v=34"></script>
+  <script src="data/ch16_volcanoes.js?v=34"></script>
+  <script src="data/ch17_nfhs6.js?v=34"></script>
+  <script src="data/ch18_union_budget.js?v=34"></script>
+  <script src="data/ch19_govt_targets.js?v=34"></script>
+  <script src="data/ch20_economic_survey.js?v=34"></script>
+  <script src="data/ch21_22_nat_summits_ftas.js?v=34"></script>
+  <script src="data/ch23_25_intl_summits_brics.js?v=34"></script>
+  <script src="data/ch26_awards.js?v=34"></script>
+  <script src="data/ch27_29_env_ramsar.js?v=34"></script>
+  <script src="data/ch30_31_sports.js?v=34"></script>
+  <script src="data/ch32_operations.js?v=34"></script>
+  <script src="data/ch33_34_defence_ambassadors.js?v=34"></script>
+  <script src="data/ch35_36_indices_reports.js?v=34"></script>
+  <script src="data/ch37_days_themes.js?v=34"></script>
+  <script src="data/ch38_39_cms_ministers.js?v=34"></script>
+  <script src="data/ch40_41_schemes.js?v=34"></script>
+  <script src="data/ch42_43_portals_apps.js?v=34"></script>
+  <script src="data/ch44_45_initiatives_campaigns.js?v=34"></script>
+  <script src="data/ch46_books_authors.js?v=34"></script>
+  <script src="data/ch47_48_scitech_space.js?v=34"></script>
+  <script src="data/ch49a_national_part1.js?v=34"></script>
+  <script src="data/ch49b_national_part2.js?v=34"></script>
+  <script src="data/ch50_international_events.js?v=34"></script>
+  <script src="data/ch51_economic_events.js?v=34"></script>
 
   <script>
     const CHAPTERS = window.BPSC_CHAPTERS || [];
@@ -1860,7 +1860,7 @@
         swReloading = true;
         location.reload();
       });
-      navigator.serviceWorker.register('./sw.js?v=33').then((reg) => {
+      navigator.serviceWorker.register('./sw.js?v=34').then((reg) => {
         reg.update().catch(() => {});
       }).catch(() => {});
     }
@@ -1868,6 +1868,11 @@
 
     // === USERNAME-BASED CLOUD SYNC (Cloudflare KV, Zero Login) ===
     const USER_STORAGE_KEY = 'bpsc72_username';
+    const CLOUD_HUB_ID = 'ca';
+    function getCloudApiUrl(u) {
+      const base = location.hostname.endsWith('.workers.dev') ? '' : ('https:' + '//' + 'bpsc-72-current-quiz.abhirx99.workers.dev');
+      return `${base}/api/progress?hub=${CLOUD_HUB_ID}&user=${encodeURIComponent(u)}`;
+    }
     const USER_RE = /^[a-z0-9_-]{2,24}$/;
     let cloudState = { user: '', status: 'idle', timer: null, lastSynced: 0, configured: true };
 
@@ -1951,7 +1956,7 @@
       cloudState.status = 'syncing';
       updateUserUI();
       try {
-        const res = await fetch('/api/progress?user=' + encodeURIComponent(cloudState.user), { cache: 'no-store' });
+        const res = await fetch(getCloudApiUrl(cloudState.user), { cache: 'no-store' });
         if (res.status === 503) {
           cloudState.status = 'unconfigured';
           updateUserUI();
@@ -1980,7 +1985,7 @@
       if (!cloudState.user) return;
       try {
         const body = replace ? { ...store, replace: true } : store;
-        const res = await fetch('/api/progress?user=' + encodeURIComponent(cloudState.user), {
+        const res = await fetch(getCloudApiUrl(cloudState.user), {
           method: 'PUT',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(body)
@@ -2099,7 +2104,7 @@
         if (document.visibilityState === 'hidden' && cloudState.user && navigator.sendBeacon) {
           clearTimeout(cloudState.timer);
           const blob = new Blob([JSON.stringify(store)], { type: 'application/json' });
-          navigator.sendBeacon('/api/progress?user=' + encodeURIComponent(cloudState.user), blob);
+          navigator.sendBeacon(getCloudApiUrl(cloudState.user), blob);
         }
       });
     }
